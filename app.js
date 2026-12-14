@@ -12,15 +12,15 @@ const PORTFOLIO = {
       toggleLabel: "English"
     },
     hero: {
-      badge: "القاهرة · متاح للشركات والمصانع والمتاجر (حضوري أو عن\u00A0بُعد)",
-      titleHtml: 'محتوى وفيديوهات <span class="ltr-num">Reels</span> <span class="accent">بتجيبلك استفسارات شراء حقيقية.</span>',
-      subHtml: 'أخصائي تسويق بالمحتوى وكاتب محتوى بيعي أشتغل مع الشركات، المصانع، والعلامات الاستهلاكية في مصر والخليج. أبحث في أسئلة العملاء، أكتب بوستات وسكريبتات واضحة، وأبني مسارات تواصل بالعربية والإنجليزية تحوّل المتابع لعميل جاد.',
+      badge: "القاهرة · متاح لدوام كامل (حضوري أو عن\u00A0بُعد) أو تعاقدات شهرية",
+      titleHtml: 'استراتيجية سوشيال ميديا ومحتوى <span class="accent">بتجيبلك استفسارات شراء حقيقية.</span>',
+      subHtml: 'أخصائي تسويق بالمحتوى وكاتب محتوى بيعي للمؤسسات الناشئة والقائمة في مصر والخليج، سواء في تأسيس حضورها من الصفر أو تطوير الحسابات الحالية. أبدأ من أسئلة العملاء ودراسة المنافسين لبناء استراتيجية السوشيال ميديا وخطة المحتوى، ثم أترجمها لبوستات وسكريبتات <span class="ltr-num">Reels</span> بالعربية والإنجليزية ومسارات تواصل تحوّل التفاعل لعملاء جادين.',
       primaryCta: "شوف دراسات الحالة",
       secondaryCta: "نماذج الكتابة والريلز",
       meta: [
-        "تجربة في B2B و B2C داخل مصر والخليج",
-        "العربية (المصرية والخليجية والفصحى) والإنجليزية",
-        "حضوري أو عن بُعد مع الشركات والفرق"
+        "بناء استراتيجيات لتأسيس الحضور الجديد أو إعادة تنشيط الحسابات القائمة",
+        "خبرة فعلية مع شركات ناشئة، مصانع B2B، ومؤسسات كبرى بمصر والخليج",
+        "متاح لدوام كامل (حضوري أو عن بُعد) أو تعاقدات شهرية"
       ],
       portraitName: "محمود حسني عياد",
       portraitTitle: "Content Marketer · Copywriter"
@@ -43,8 +43,8 @@ const PORTFOLIO = {
       },
       {
         num: "5",
-        label: "حسابات سعودية أدرت خططها ومحتواها عن بُعد بالرياض",
-        source: "@damalmashru والأداء المنتظم وGeoDrill (مايو إلى نوفمبر)"
+        label: "حسابات سعودية بنيت استراتيجيتها وأدرت محتواها بالرياض",
+        source: "DAM، دعم المشروع، الأداء المنتظم، وGeoDrill (جيوتكنيك ومقاولات) · + مقترح MAK"
       }
     ],
     casesHeader: {
@@ -68,24 +68,24 @@ const PORTFOLIO = {
           { text: "منذ يوليو 2026 (مستمر حتى الآن) | 100% Organic", style: "neutral" }
         ],
         title: "مصنع طيبة جروب TG (Tiba Group)",
-        subtitle: "بناء الحضور الرقمي ومسار استفسارات الجملة لمصنع كرات بلاستيك من الصفر بالاعتماد على النمو العضوي لبناء الثقة أولاً.",
+        subtitle: "تأسيس الحضور الرقمي لمصنع كرات بلاستيك من البداية، وإدارة الاستراتيجية والمحتوى العضوي لتوليد طلبات الجملة.",
         metrics: [
           { val: "1,450+", lbl: "استفسار ومحادثة Messenger" },
           { val: "460K+", lbl: "مشاهدة Organic (مستمر)" },
-          { val: "~64", lbl: "حوالي 64 قطعة (36 Reels)" }
+          { val: "138.2K", lbl: "مشاهدة تخطت أول 3 ثواني (~64 قطعة)" }
         ],
         stages: [
           {
-            label: "المشكلة في البداية",
-            text: "اعتمد المصنع على التوزيع التقليدي بدون حضور رقمي منظم، مع تكرار أسئلة التجار حول السعر والعدد الصافي من غير مسار يرد ويحول لطلب شراء."
+            label: "البداية: تأسيس الحساب",
+            text: "بدأ المصنع حضوره الرقمي من الصفر تقريبا من غير خطة نشر أو مسار يحول أسئلة التجار المتكررة في التعليقات عن السعر والعدد الصافي لطلبات شراء."
           },
           {
-            label: "اللي اشتغلت عليه",
-            text: "بنيت الهوية وخطة من <strong>حوالي 64 قطعة (36 Reels و 28 منشور)</strong> وفتحت قنوات TikTok و Instagram و LinkedIn، وكتبت سكريبتات حققت <strong>+41% احتفاظ</strong> في أول 3 ثواني مع مسار ردود من 6 خطوات لفرز التجار."
+            label: "الاستراتيجية وبناء الهوية",
+            text: "بنيت الاستراتيجية التسويقية الكاملة ونظام المحتوى (~<strong>64 قطعة: 36 Reels و 28 منشور</strong>) وشاركت مع فريق التصميم في بناء وتوجيه الهوية البصرية المناسبة للمصنع، مع إطلاق قنوات TikTok و Instagram و LinkedIn ومسار ردود من 6 خطوات لفرز التجار."
           },
           {
             label: "النتائج حتى الآن (منذ يوليو 2026 · مستمر)",
-            text: "صعد الحساب من <strong>61K+ مشاهدة في الشهر الأول</strong> إلى <strong>460K+ مشاهدة</strong> و<strong>1,450+ جهة اتصال رسائل</strong> بدون إعلانات، وحققت أعلى 3 منشورات <strong>61.7K+</strong> و<strong>53.7K+</strong> و<strong>50.7K+ مشاهدة</strong> بوصول <strong>93%+ لغير المتابعين</strong> (مستمر).",
+            text: "صعد الحساب من <strong>61K+ مشاهدة في الشهر الأول</strong> إلى <strong>460K+ مشاهدة</strong>، منها <strong>138.2K مشاهدة تخطت أول 3 ثواني</strong> و<strong>26 يوم و7 ساعات وقت مشاهدة</strong> مع <strong>1,450+ جهة اتصال رسائل</strong> بدون إعلانات، وتصدرت أعلى 3 منشورات بأرقام <strong>61.7K+</strong> و<strong>53.7K+</strong> و<strong>50.7K+ مشاهدة</strong> (<strong>93%+ لغير المتابعين</strong>، مستمر).",
             amber: true
           }
         ],
@@ -107,7 +107,7 @@ const PORTFOLIO = {
             tab: "100% نمو عضوي",
             img: "assets/img/tg-organic.jpg",
             light: true,
-            note: "توزيع المصادر: 460K+ مشاهدة Organic مقابل 0 من الإعلانات الممولة."
+            note: "توزيع المصادر من Meta Insights: 460.9K مشاهدة Organic، 138.2K مشاهدة تخطت أول 3 ثواني، و26 يوم و7 ساعات وقت مشاهدة مقابل 0 إعلانات."
           },
           {
             tab: "1,450+ عميل رسائل",
@@ -131,7 +131,7 @@ const PORTFOLIO = {
           { text: "منذ نوفمبر 2026 (مستمر حتى الآن)", style: "neutral" }
         ],
         title: "المتحدة للطباعة (United Print)",
-        subtitle: "إعادة إطلاق حساب مصنع طباعة أقمشة سبليميشن، وبناء استراتيجية الشرائح وقمع 5 قنوات، وإخراج أول Reel جاب عملاء واتساب.",
+        subtitle: "إعادة إطلاق حساب مصنع طباعة أقمشة سبليميشن، وبناء استراتيجية الشرائح ومسار مبيعات من 5 قنوات، وإخراج أول Reel جاب عملاء واتساب.",
         metrics: [
           { val: "5 قنوات", lbl: "مسار B2B من TikTok إلى WhatsApp" },
           { val: "35.9%", lbl: "من الجمهور صنّاع قرار (35 إلى 44 سنة)" },
@@ -140,7 +140,7 @@ const PORTFOLIO = {
         stages: [
           {
             label: "قبل vs بعد التدخل",
-            text: "<strong>قبل:</strong> صفحة متوقفة بدون هوية واضحة لأصحاب مصانع الملابس أو مسار لحجز عينات. <strong>بعد:</strong> بناء استراتيجية الشرائح الثلاث، نظام محتوى شهري وتوزيع 5 قنوات بنظام Funnel، وضبط الردود وتوثيق خرائط Google."
+            text: "<strong>قبل:</strong> حساب قائم متوقف التفاعل بدون تموضع واضح لأصحاب مصانع الملابس أو مسار طلب عينات. <strong>بعد:</strong> وضع استراتيجية جديدة لثلاث شرائح عملاء، نظام محتوى شهري وتوزيع 5 قنوات بيع (Funnel)، وتوجيه التصوير وضبط الردود وتوثيق خرائط Google."
           },
           {
             label: "التصوير وصياغة العرض",
@@ -186,11 +186,11 @@ const PORTFOLIO = {
           { text: "مايو إلى نوفمبر 2026 | عن بُعد", style: "neutral" }
         ],
         title: "تطوير أعمال DAM وشركات المقاولات والهندسة السعودية",
-        subtitle: "استراتيجيات وخطط محتوى متعددة المنصات وسكريبتات Reels بلهجة سعودية عملية لخمسة حسابات في تطوير الأعمال والمقاولات والجيوتكنيك.",
+        subtitle: "إطلاق استراتيجيات وخطط محتوى متعددة المنصات وسكريبتات Reels بلهجة سعودية لخمسة حسابات بالرياض في تطوير الأعمال والمقاولات والجيوتكنيك.",
         metrics: [
           { val: "39x", lbl: "تفوق Reels على الصور الثابتة" },
           { val: "97.2%", lbl: "وصول عضوي لغير المتابعين" },
-          { val: "5", lbl: "حسابات بالرياض أدير محتواها" }
+          { val: "5", lbl: "حسابات بالرياض بنيت استراتيجيتها" }
         ],
         stages: [
           {
@@ -199,7 +199,7 @@ const PORTFOLIO = {
           },
           {
             label: "الاستراتيجية والكتابة",
-            text: "مع فريق DAM كتبت خطط المحتوى متعددة المنصات <span class=\"ltr-num\">(Instagram, Facebook, LinkedIn, X, IG Highlights)</span> وسكريبتات Reels وتوجيهات المخرج لحساب <strong>دعم المشروع</strong>، و<strong>3 خطط شهرية متتالية</strong> بأقماع <span class=\"ltr-num\">TOF / MOF / BOF</span> لحساب <strong>الأداء المنتظم</strong>، وحسابي <strong>GeoDrill</strong>."
+            text: "مع فريق DAM بنيت الاستراتيجيات من الصفر وعلى أساسها كتبت خطط المحتوى متعددة المنصات <span class=\"ltr-num\">(Instagram, Facebook, LinkedIn, X, IG Highlights)</span> وسكريبتات Reels وتوجيهات الإخراج لحسابي <strong>دعم الأعمال (DAM)</strong> و<strong>دعم المشروع</strong>، و<strong>3 خطط شهرية متتالية</strong> وفق مراحل المحتوى <span class=\"ltr-num\">TOF / MOF / BOF</span> لحساب <strong>الأداء المنتظم</strong>، وحسابي <strong>GeoDrill</strong> لقطاعي الجيوتكنيك والمقاولات."
           },
           {
             label: "المخرجات الموثقة (مايو إلى نوفمبر 2026)",
@@ -255,7 +255,7 @@ const PORTFOLIO = {
           { text: "أخشاب ومواد بناء B2B & Retail | السعودية", style: "neutral" }
         ],
         title: "شركة MAK (مقبل الخلف وأبناؤه للأخشاب ومواد البناء)",
-        subtitle: "استراتيجية رقمية ومبيعية تم إعدادها وعرضها واعتمادها كخارطة عمل تفصل بين التوريد للشركات وبيع الديكور.",
+        subtitle: "استراتيجية رقمية ومبيعية لمؤسسة توريد كبرى قائمة منذ 1975، تم إعدادها واعتمادها كخارطة عمل تفصل بين التوريد للشركات وبيع الديكور.",
         metrics: [
           { val: "منذ 1975", lbl: "خبرة وتوريد بالسعودية" },
           { val: "4 منصات", lbl: "توزيع B2B ومشاريع الديكور" },
@@ -384,31 +384,31 @@ const PORTFOLIO = {
         copy: "بمناسبة اليوم الوطني.. الفحص الهندسي علينا\nكل شركة اليوم تعلن خصم.. احنا قررنا نعلن شيء ثاني..\nلو عندك مشروع تحت الإنشاء وتبي رأي هندسي قبل لا تتورط في مشكلة.. أو مشروع قائم وظهرت فيه مشاكل معمارية أو إنشائية ولا تعرف وين تبدأ..\nفريق دعم المشروع ينزل موقعك ويشخص المشكلة من جذورها.. مجاناً، وبدون أي التزام.\nالعرض محدود لأول 10 عملاء بس.\nأو اكتب «استشارة» في التعليقات، وبتوصلك التفاصيل بالخاص.",
         points: [
           { key: "تمييز العرض:", text: "كسر عروض الخصومات المكررة بتقديم خدمة فحص ميداني مجاني ذات قيمة حقيقية." },
-          { key: "الندرة:", text: "تقييد العرض بأول 10 عملاء لدفع الجادين نحو طلب الزيارة فورا." },
-          { key: "آلية القمع:", text: "استخدام تعليق مثبت بكلمة 'استشارة' لفتح محادثات مبيعات مباشرة على DM." }
+          { key: "الندرة:", text: "تقييد العرض بأول 10 عملاء لدفع الجادين نحو طلب الزيارة مباشرة." },
+          { key: "آلية التحويل:", text: "استخدام تعليق مثبت بكلمة 'استشارة' لفتح محادثات مبيعات مباشرة على DM." }
         ]
       }
     ],
     processHeader: {
       eyebrow: "أسلوب الشغل",
-      title: "إزاي بشتغل على حساب أو مشروع جديد",
-      lead: "بفهم العميل الأول، أكتب بلغة واضحة تقنعه، وأتابع الأرقام اللي بتجيب استفسارات شراء فعلية مش مجرد مشاهدات."
+      title: "إزاي ببني استراتيجية الحساب قبل أول قطعة محتوى",
+      lead: "ما ببدأش بكتابة بوست عشوائي، لكن ببدأ من أسئلة العملاء وتحليل السوق لبناء استراتيجية واضحة، ومنها بيطلع المحتوى اللي يجيب استفسارات شراء فعلية."
     },
     processSteps: [
       {
         num: "01",
-        title: "فهم المشتري وسبب التردد",
-        text: "أقرأ تعليقات العملاء، رسائل المبيعات، وصفحات المنافسين علشان أطلع بالأسئلة الحقيقية اللي العميل بيسألها قبل الشراء."
+        title: "من أسئلة العملاء لبناء الاستراتيجية",
+        text: "أقرأ تعليقات السوق، رسائل المبيعات، والمنافسين لوضع استراتيجية السوشيال ميديا، ركائز المحتوى، وخطة المنصات للتأسيس الجديد أو لتطوير حساب قائم."
       },
       {
         num: "02",
-        title: "كتابة وإنتاج يثبت القيمة",
-        text: "أكتب البوستات وسكريبتات Reels بالمصرية أو الخليجية أو الفصحى أو الإنجليزية، وأوجّه التصوير الميداني لإظهار قوة المنتج بوضوح."
+        title: "إنتاج المحتوى وتوجيهات الإخراج",
+        text: "على أساس الاستراتيجية أكتب الكابشنز، الكاروسيل، وسكريبتات Reels بالمصرية أو الخليجية أو الإنجليزية، مع توجيه التصوير والإخراج وتنسيق الهوية مع فريق التصميم."
       },
       {
         num: "03",
-        title: "تحويل التفاعل لمحادثات بيع",
-        text: "أربط الكومنتات برسائل واتساب و Messenger وبروفايل Google، وأراجع الأداء أسبوعياً لتكرار الصيغ اللي بتجيب استفسارات جادة."
+        title: "مسار الاستفسارات والمتابعة بالأرقام",
+        text: "أربط التعليقات والمحتوى بمسارات واتساب و Messenger و Google Business، وأراجع مؤشرات Meta وأدوات التحليل أسبوعيا لتكرار الصيغ اللي بتجيب استفسارات جادة."
       }
     ],
     collab: {
@@ -416,21 +416,21 @@ const PORTFOLIO = {
       items: [
         {
           title: "إدارة كاملة أو شغل مع فريقك",
-          text: "أقدر أستلم إدارة المحتوى من الخطة وتوجيه التصوير حتى الردود والتقارير، أو أشتغل كجزء من فريق تسويق وتطوير أعمال بشركات ومصانع أو عن بُعد."
+          text: "أقدر أستلم إدارة المحتوى من التخطيط وتوجيه التصوير إلى الردود والتقارير، أو أشتغل كجزء من فريق تسويق وتطوير أعمال في شركات ومصانع، دوام كامل أو تعاقد شهري."
         },
         {
-          title: "تنوع مبني على نتائج فعلية",
-          text: "اشتغلت عملياً على مصانع جملة، شركات مقاولات وفحص تربة بالسعودية، وبيع مباشر ومحتوى للمستهلك (116% تارجت في Imtenan وريلز حماية المالك في الأداء المنتظم)."
+          title: "تأسيس الحسابات الجديدة وتطوير القائم",
+          text: "أسست استراتيجيات وحسابات جديدة لشركات بتبدأ حضورها (زي طيبة جروب ودعم المشروع وGeoDrill)، وطورت صفحات قائمة ومؤسسات كبرى (زي المتحدة للطباعة ومقترح MAK)، بجانب بيع مباشر (116% تارجت في Imtenan)."
         },
         {
           title: "العمل بالعربية والإنجليزية و Meta Ads",
-          text: "أكتب المحتوى باللهجة المصرية والخليجية وباللغة الإنجليزية لفرق العمل والشركات، ومع مهارات إعداد الحملات والإعلانات على Meta Ads Manager أقدر أدعم التوسع وقت الحاجة."
+          text: "أكتب البوستات، سكريبتات Reels، وال Voice-over briefs بالعربية المصرية والخليجية وباللغة الإنجليزية لفرق العمل (مستوى B1+ في العمل والمحادثة)، ومع مهارات إعداد الحملات والإعلانات على Meta Ads Manager أقدر أدعم التوسع وقت الحاجة."
         }
       ]
     },
     skillsLabel: "المهارات والأدوات:",
     skills: [
-      "Content Strategy & Audits",
+      "Social Media & Content Strategy",
       "Sales Copywriting & Carousels",
       "Reels Scripting & Shoot Direction",
       "Comment-to-DM & WhatsApp Flows",
@@ -440,8 +440,8 @@ const PORTFOLIO = {
       "KPI Reporting & Monthly Calendars"
     ],
     cta: {
-      title: "جاهز نبدأ شغل على فريقك أو مشروعك",
-      desc: "بتدور على Content Marketing Specialist لدوام كامل، شغل عن بُعد، أو كاتب محتوى يجيب لك استفسارات شراء؟ تواصل معايا مباشرة.",
+      title: "جاهز أبدأ مع فريقك أو على مشروعك",
+      desc: "بتدور على Content Marketing Specialist لدوام كامل (حضوري أو عن بُعد)، أو حد يمسك لك الاستراتيجية والمحتوى بتعاقد شهري؟ تواصل معايا مباشرة.",
       items: [
         { type: "WhatsApp مباشر", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -450,7 +450,7 @@ const PORTFOLIO = {
       ]
     },
     footer: {
-      copy: "محمود حسني عياد | جميع الأرقام واللقطات في هذه الصفحة موثقة من لوحات الحسابات الفعلية.",
+      copy: "محمود حسني عياد | الأرقام واللقطات موثقة من Meta وأدوات التحليل، ومقتطفات الخطط من مستندات العمل الفعلية.",
       loc: "Nasr City, Cairo, Egypt"
     }
   },
@@ -468,15 +468,15 @@ const PORTFOLIO = {
       toggleLabel: "العربية"
     },
     hero: {
-      badge: "Cairo · Available for companies, factories & consumer brands (on-site or remote)",
-      titleHtml: 'Content and Reels <span class="accent">that bring you buyer inquiries.</span>',
-      subHtml: 'Content Marketing Specialist &amp; Copywriter working with factories, service companies, and consumer brands in Egypt and the GCC. I study how buyers decide, write clear posts and Reel scripts in Arabic and English, and set up direct WhatsApp and DM reply flows that turn views into sales conversations.',
+      badge: "Cairo · Available full-time (on-site or remote) or monthly retainers",
+      titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
+      subHtml: 'Content Marketing Specialist &amp; Copywriter working with startups and established organizations across Egypt and the GCC, launching pages from zero or rebuilding active accounts. I start from buyer questions and competitor research to map the social media strategy and content plan first, then turn it into Arabic and English posts, Reel scripts, and reply flows that bring serious buyer leads.',
       primaryCta: "See the case studies",
       secondaryCta: "Writing samples & Reels",
       meta: [
-        "B2B suppliers & direct consumer brands",
-        "Arabic (Egyptian, Gulf, MSA) & business English",
-        "Full-time, remote & monthly retainers"
+        "Strategy-first setup for new launches and established pages needing a lift",
+        "Hands-on experience across startups, B2B factories, and enterprise plans",
+        "Available full-time (on-site or remote) and on monthly retainers"
       ],
       portraitName: "Mahmoud Hosni Ayad",
       portraitTitle: "Content Marketer · Copywriter"
@@ -499,8 +499,8 @@ const PORTFOLIO = {
       },
       {
         num: "5",
-        label: "Managed content and calendars across 5 Saudi accounts",
-        source: "Dam Almashru, Al Montazem & GeoDrill in Riyadh"
+        label: "Saudi accounts built from strategy to publishing in Riyadh",
+        source: "DAM, Dam Almashru, Al Montazem & GeoDrill (Geotech & Contracting) + MAK proposal"
       }
     ],
     casesHeader: {
@@ -524,24 +524,24 @@ const PORTFOLIO = {
           { text: "Since Jul 2026 (Ongoing) | 100% Organic", style: "neutral" }
         ],
         title: "Tiba Group (TG Plastic Ball Factory)",
-        subtitle: "Built the factory's online channels and wholesale Messenger pipeline from zero using organic content and clear buyer scripts.",
+        subtitle: "Established the factory's digital strategy and ~64-piece content system from the ground up, turning organic reach into Messenger sales leads.",
         metrics: [
           { val: "1,450+", lbl: "Messenger Buyer Contacts" },
           { val: "460K+", lbl: "Organic Views (Ongoing)" },
-          { val: "~64", lbl: "About 64 Pieces (36 Reels & 28 Posts)" }
+          { val: "138.2K", lbl: "3-Second Views (~64 Pieces)" }
         ],
         stages: [
           {
-            label: "The Problem",
-            text: "The factory relied on offline distribution with no digital sales path. Wholesale buyers repeatedly asked for price and sack counts in comments without a clear reply workflow."
+            label: "Starting Point (From Zero)",
+            text: "The factory started almost from zero online, relying on offline distribution while buyers repeatedly asked pricing and sack-count questions without a clear reply path."
           },
           {
-            label: "What I Built",
-            text: "Built the page identity and published ~<strong>64 focused pieces (36 Reels and 28 Posts)</strong> across Facebook, Instagram, TikTok, and LinkedIn, hitting <strong>41%+ 3-second hold rate</strong> and setting up a 6-step reply workflow from comments to WhatsApp orders."
+            label: "Strategy & Brand Alignment",
+            text: "Built the complete marketing strategy and ~<strong>64-piece content plan (36 Reels and 28 Posts)</strong>, collaborated with the design team to align factory-fit visual identity, launched TikTok, Instagram, and LinkedIn, and mapped a 6-step reply workflow."
           },
           {
             label: "Results So Far (Since Jul 2026)",
-            text: "Grew from <strong>61K+ views in Month 1</strong> to <strong>460K+ organic views</strong> and <strong>1,450+ Messenger inquiries</strong> with zero ad spend, including top posts at <strong>61.7K+</strong>, <strong>53.7K+</strong>, and <strong>50.7K+ views</strong> (<strong>93%+ non-follower reach</strong>, ongoing).",
+            text: "Grew from <strong>61K+ views in Month 1</strong> to <strong>460K+ organic views</strong>, including <strong>138.2K 3-second views</strong> and <strong>26d 7h total watch time</strong> alongside <strong>1,450+ Messenger contacts</strong> on zero paid ads, led by top posts at <strong>61.7K+</strong>, <strong>53.7K+</strong>, and <strong>50.7K+ views</strong> (<strong>93%+ non-follower reach</strong>, ongoing).",
             amber: true
           }
         ],
@@ -563,7 +563,7 @@ const PORTFOLIO = {
             tab: "100% Organic Split",
             img: "assets/img/tg-organic.jpg",
             light: true,
-            note: "Traffic breakdown: 460K+ Organic views vs. 0 Paid views on $0 ad spend."
+            note: "Meta Insights traffic breakdown: 460.9K organic views, 138.2K 3-second views, and 26d 7h watch time on $0 ad spend."
           },
           {
             tab: "1,450+ Sales Leads",
@@ -596,7 +596,7 @@ const PORTFOLIO = {
         stages: [
           {
             label: "Before & After",
-            text: "<strong>Before:</strong> Dormant Facebook page with no clear factory positioning or sample request flow. <strong>After:</strong> Mapped 3 buyer segments, set up a monthly plan across 5 channels (TikTok, Facebook, Instagram, Google Maps, WhatsApp), and verified Google Business."
+            text: "<strong>Before:</strong> Existing factory page sitting inactive with no clear positioning or sample request flow. <strong>After:</strong> Built a 3-segment strategy, set up a monthly plan across 5 channels (TikTok, Facebook, Instagram, Google Maps, WhatsApp), directed on-site shoots, and verified Google Business."
           },
           {
             label: "On-Site Shoot & Copy",
@@ -642,11 +642,11 @@ const PORTFOLIO = {
           { text: "May to Nov 2026 | Riyadh Remote", style: "neutral" }
         ],
         title: "DAM Business Development & Saudi Accounts",
-        subtitle: "Multi-platform content calendars, IG Highlights, and Saudi Arabic Reel scripts across five Riyadh contracting and engineering accounts.",
+        subtitle: "Launched social strategies, multi-platform content calendars, and Saudi Arabic Reel scripts across five Riyadh accounts in business development, contracting, and geotech.",
         metrics: [
           { val: "39x", lbl: "Reels vs. Static (4.6K vs. 118)" },
           { val: "97.2%", lbl: "Non-Follower Reach" },
-          { val: "5", lbl: "Saudi Accounts Managed" }
+          { val: "5", lbl: "Saudi Accounts Strategized" }
         ],
         stages: [
           {
@@ -654,8 +654,8 @@ const PORTFOLIO = {
             text: "Property owners and engineering buyers in Riyadh ignore generic ads. Content needed plain Gulf phrasing, clear project math, and proof before sales calls happen."
           },
           {
-            label: "What I Delivered",
-            text: "Worked remotely with DAM to write calendars across Instagram, Facebook, LinkedIn, X, and IG Highlights, plus Reel scripts for <strong>Dam Almashru</strong>, <strong>3 monthly plans</strong> for <strong>Al Ada Al Montazem</strong>, and content plans for dual <strong>GeoDrill</strong> channels."
+            label: "Strategy & Execution",
+            text: "Worked remotely with DAM to build strategies from zero and write calendars across Instagram, Facebook, LinkedIn, X, and IG Highlights, plus Reels scripts and shoot direction for <strong>DAM Business</strong>, <strong>Dam Almashru</strong>, <strong>3 monthly plans</strong> for <strong>Al Montazem</strong>, and dual <strong>GeoDrill</strong> tracks (geotechnical testing and contracting)."
           },
           {
             label: "Audit & Results (May to Nov 2026)",
@@ -711,7 +711,7 @@ const PORTFOLIO = {
           { text: "KSA Timber B2B & Retail Boutique", style: "neutral" }
         ],
         title: "MAK Co. (Mokbel A. Al Khalaf Sons | Timber & Building Materials)",
-        subtitle: "Delivered a client-approved digital strategy and executive deck separating contractor sourcing from boutique interior design buyers.",
+        subtitle: "Built a digital and sales content strategy for an established Saudi supplier (since 1975), approved by leadership to separate B2B supply from retail design buyers.",
         metrics: [
           { val: "Since 1975", lbl: "Saudi Supply Heritage" },
           { val: "4 Channels", lbl: "B2B & Retail Channel Plan" },
@@ -847,46 +847,46 @@ const PORTFOLIO = {
     ],
     processHeader: {
       eyebrow: "How I Work",
-      title: "From first audit to daily buyer inquiries",
-      lead: "I start with how your customers think, write clear content they trust, and track what turns attention into real messages."
+      title: "How I build account strategy before writing the first post",
+      lead: "I never jump straight into random posting. I start from buyer questions and competitor gaps to map the full social strategy, then turn it into content that drives real inquiries."
     },
     processSteps: [
       {
         num: "01",
-        title: "Find what stops buyers",
-        text: "I review real customer comments, sales chats, and competitor gaps before writing a single headline."
+        title: "Start from buyer questions to build the strategy",
+        text: "I audit real comments, sales chats, and competitors to map audience segments, channel roles, and content pillars for new brand launches or existing account rebuilds."
       },
       {
         num: "02",
-        title: "Write clear copy and shoot-ready Reels",
-        text: "I write posts and short video scripts in Arabic or English, with clear shot directions for founders, teams, or on-site staff."
+        title: "Copy, Reel scripts & shoot direction",
+        text: "Grounded in that strategy, I write posts, carousels, Reel scripts, and VO briefs in Arabic or English, directing shoots and coordinating brand visuals with the design team."
       },
       {
         num: "03",
-        title: "Turn views into sales chats",
-        text: "I connect comments to direct WhatsApp and DM reply workflows, and update monthly plans around the formats bringing serious inquiries."
+        title: "Conversion paths & analytics review",
+        text: "I connect content and comments to direct WhatsApp, Messenger, and Google Business flows, reviewing Meta and analytics weekly to double down on what brings qualified leads."
       }
     ],
     collab: {
       head: "How I fit into your team or business",
       items: [
         {
-          title: "Lead the work or join your team",
-          text: "I can handle your content cycle from planning and shoot direction to reporting, or work right alongside your marketing and sales team."
+          title: "Own the cycle or join your team",
+          text: "I can run the content cycle from planning and shoot direction to replies and KPI reporting, or join your marketing and BD team full-time or on a monthly retainer."
         },
         {
-          title: "Range backed by real proof",
-          text: "My work covers B2B factories and Saudi contracting alongside direct consumer sales (116% retail quota at Imtenan) and homeowner advice videos."
+          title: "New brand launches & established rebuilds",
+          text: "Built fresh strategies for new accounts (Tiba Group, Dam Almashru, GeoDrill) and relaunched existing companies (United Print, MAK proposal), alongside direct retail quota hits (116% at Imtenan)."
         },
         {
-          title: "Arabic, English & ad setup skills",
-          text: "Comfortable working in Egyptian Arabic, Saudi Arabic, and business English, with practical Meta Ads setup and ad copy skills when campaigns call for paid reach."
+          title: "Arabic, English & Meta Ads setup",
+          text: "I write posts, Reel scripts, and VO briefs in Egyptian Arabic, Saudi Arabic, and English (B1+ written & speaking working level), alongside Meta Ads Manager setup and ad copy skills for paid expansion."
         }
       ]
     },
     skillsLabel: "Skills & Tools:",
     skills: [
-      "Content Strategy & Audits",
+      "Social Media & Content Strategy",
       "Sales Copywriting & Carousels",
       "Reels Scripting & Shoot Direction",
       "Comment-to-DM & WhatsApp Flows",
@@ -896,8 +896,8 @@ const PORTFOLIO = {
       "KPI Reporting & Monthly Calendars"
     ],
     cta: {
-      title: "Ready to join your team or start on your project",
-      desc: "Hiring a Content Marketing Specialist in Cairo, a remote copywriter abroad, or need clear content that brings customer inquiries? Reach out directly below.",
+      title: "Ready to start with your team or on your project",
+      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or need someone to own your strategy and content on a monthly retainer? Reach out directly below.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -906,7 +906,7 @@ const PORTFOLIO = {
       ]
     },
     footer: {
-      copy: "Mahmoud Hosni Ayad | All metrics and screenshots are captured directly from managed client dashboards.",
+      copy: "Mahmoud Hosni Ayad | Performance metrics and screenshots are captured from Meta and analytics tools; strategy slides come from real client deliverables.",
       loc: "Nasr City, Cairo, Egypt"
     }
   }
