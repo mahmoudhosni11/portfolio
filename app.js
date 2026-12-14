@@ -12,15 +12,15 @@ const PORTFOLIO = {
       toggleLabel: "English"
     },
     hero: {
-      badge: "القاهرة · متاح لدوام كامل (حضوري أو عن\u00A0بُعد) أو تعاقدات شهرية",
-      titleHtml: 'استراتيجية سوشيال ميديا ومحتوى <span class="accent">بتجيبلك استفسارات شراء حقيقية.</span>',
-      subHtml: 'أخصائي تسويق بالمحتوى وكاتب محتوى بيعي للمؤسسات الناشئة والقائمة في مصر والخليج، سواء في تأسيس حضورها من الصفر أو تطوير الحسابات الحالية. أبدأ من أسئلة العملاء ودراسة المنافسين لبناء استراتيجية السوشيال ميديا وخطة المحتوى، ثم أترجمها لبوستات وسكريبتات <span class="ltr-num">Reels</span> بالعربية والإنجليزية ومسارات تواصل تحوّل التفاعل لعملاء جادين.',
+      badge: "القاهرة · متاح عن\u00A0بُعد، فريلانس، ودوام كامل",
+      titleHtml: 'استراتيجية محتوى السوشيال ميديا <span class="accent">تحوّل حساباتك لاستفسارات شراء.</span>',
+      subHtml: 'أخصائي تسويق بالمحتوى وكاتب محتوى بيعي للمؤسسات الناشئة والقائمة بمصر والخليج، من تأسيس الحضور من الصفر لتطوير الحسابات الحالية. أبدأ من أسئلة العملاء والمنافسين لوضع خطة المحتوى، ثم أكتب البوستات وسكريبتات <span class="ltr-num">Reels</span> بالعربية والإنجليزية مع مسارات تواصل لواتساب والمبيعات.',
       primaryCta: "شوف دراسات الحالة",
       secondaryCta: "نماذج الكتابة والريلز",
       meta: [
         "بناء استراتيجيات لتأسيس الحضور الجديد أو إعادة تنشيط الحسابات القائمة",
-        "خبرة فعلية مع شركات ناشئة، مصانع B2B، ومؤسسات كبرى بمصر والخليج",
-        "متاح لدوام كامل (حضوري أو عن بُعد) أو تعاقدات شهرية"
+        "خبرة في المصانع B2B، الشركات الناشئة، والمؤسسات الكبرى بمصر والخليج",
+        "مرونة العمل: تعيين دوام كامل، تعاقد شهري، أو تنفيذ خطط وحزم سكريبتات بالمشروع"
       ],
       portraitName: "محمود حسني عياد",
       portraitTitle: "Content Marketer · Copywriter"
@@ -48,9 +48,9 @@ const PORTFOLIO = {
       }
     ],
     casesHeader: {
-      eyebrow: "دراسات حالة من الحسابات الفعلية",
+      eyebrow: "دراسات حالة من الحسابات",
       title: "المشاريع والنتائج",
-      lead: "كل مشروع هنا يعرض أصل المشكلة، التدخل الفعلي، وأبرز اللقطات الموثقة. الأرقام الخاصة بالحسابات المستمرة قابلة للزيادة مع استمرار النشر.",
+      lead: "كل مشروع هنا يعرض أصل المشكلة، خطوات الشغل، وأبرز اللقطات الموثقة. أرقام الحسابات المستمرة بتزيد مع توالي النشر.",
       filters: [
         { id: "all", label: "الكل (4)" },
         { id: "egypt", label: "السوق المصري" },
@@ -148,7 +148,7 @@ const PORTFOLIO = {
           },
           {
             label: "أثر الإطلاق العضوي (مستمر)",
-            text: "حقق أول Reel تفاعلاً عضوياً من أصحاب المصانع بدون الحاجة لإعلان ممول في مرحلة التأسيس، ووصلت نسبة <strong>35.9%</strong> من المشاهدين مباشرة لفئة صنّاع القرار (35 إلى 44 سنة)، مما فتح استفسارات شراء على واتساب المبيعات مع استمرار النمو.",
+            text: "حقق أول Reel تفاعلا عضويا من أصحاب المصانع بدون إعلان ممول في مرحلة التأسيس، ووصلت نسبة <strong>35.9%</strong> من المشاهدين لصنّاع القرار (35 إلى 44 سنة)، وبدأ تدفق استفسارات على واتساب المبيعات مع تواصل النشر.",
             amber: true
           }
         ],
@@ -162,7 +162,7 @@ const PORTFOLIO = {
             tab: "تفاعل المصانع (FB)",
             img: "assets/img/up-reel.jpg",
             light: false,
-            note: "تفاعل أول Reel على فيسبوك: مشاركات وتعليقات مباشرة من أصحاب مصانع ملابس ومنافسين."
+            note: "تفاعل أول Reel على فيسبوك: مشاركات واستفسارات من أصحاب مصانع ملابس ومنافسين."
           },
           {
             tab: "شريحة صناع القرار",
@@ -384,15 +384,15 @@ const PORTFOLIO = {
         copy: "بمناسبة اليوم الوطني.. الفحص الهندسي علينا\nكل شركة اليوم تعلن خصم.. احنا قررنا نعلن شيء ثاني..\nلو عندك مشروع تحت الإنشاء وتبي رأي هندسي قبل لا تتورط في مشكلة.. أو مشروع قائم وظهرت فيه مشاكل معمارية أو إنشائية ولا تعرف وين تبدأ..\nفريق دعم المشروع ينزل موقعك ويشخص المشكلة من جذورها.. مجاناً، وبدون أي التزام.\nالعرض محدود لأول 10 عملاء بس.\nأو اكتب «استشارة» في التعليقات، وبتوصلك التفاصيل بالخاص.",
         points: [
           { key: "تمييز العرض:", text: "كسر عروض الخصومات المكررة بتقديم خدمة فحص ميداني مجاني ذات قيمة حقيقية." },
-          { key: "الندرة:", text: "تقييد العرض بأول 10 عملاء لدفع الجادين نحو طلب الزيارة مباشرة." },
-          { key: "آلية التحويل:", text: "استخدام تعليق مثبت بكلمة 'استشارة' لفتح محادثات مبيعات مباشرة على DM." }
+          { key: "الندرة:", text: "تقييد العرض بأول 10 عملاء لتشجيع الجادين على حجز الزيارة." },
+          { key: "آلية التحويل:", text: "استخدام تعليق مثبت بكلمة 'استشارة' لفتح محادثات مبيعات في رسائل الصفحة." }
         ]
       }
     ],
     processHeader: {
       eyebrow: "أسلوب الشغل",
       title: "إزاي ببني استراتيجية الحساب قبل أول قطعة محتوى",
-      lead: "ما ببدأش بكتابة بوست عشوائي، لكن ببدأ من أسئلة العملاء وتحليل السوق لبناء استراتيجية واضحة، ومنها بيطلع المحتوى اللي يجيب استفسارات شراء فعلية."
+      lead: "ببدأ من أسئلة العملاء وتحليل السوق لبناء الخطة الأول، ومنها بيطلع المحتوى اللي يجيب استفسارات شراء."
     },
     processSteps: [
       {
@@ -415,16 +415,16 @@ const PORTFOLIO = {
       head: "إزاي نقدر نشتغل مع بعض؟",
       items: [
         {
-          title: "إدارة كاملة أو شغل مع فريقك",
-          text: "أقدر أستلم إدارة المحتوى من التخطيط وتوجيه التصوير إلى الردود والتقارير، أو أشتغل كجزء من فريق تسويق وتطوير أعمال في شركات ومصانع، دوام كامل أو تعاقد شهري."
+          title: "استلام الحساب بالكامل أو العمل مع فريقك",
+          text: "أقدر أستلم إدارة المحتوى من التخطيط وتوجيه التصوير إلى الردود والتقارير، أو أشتغل فريلانس بالمشروع أو ضمن فريق تسويق، دوام كامل أو عن بُعد."
         },
         {
           title: "تأسيس الحسابات الجديدة وتطوير القائم",
-          text: "أسست استراتيجيات وحسابات جديدة لشركات بتبدأ حضورها (زي طيبة جروب ودعم المشروع وGeoDrill)، وطورت صفحات قائمة ومؤسسات كبرى (زي المتحدة للطباعة ومقترح MAK)، بجانب بيع مباشر (116% تارجت في Imtenan)."
+          text: "أسست استراتيجيات وحسابات جديدة لشركات في بدايتها (زي طيبة جروب ودعم المشروع وGeoDrill)، وطورت صفحات قائمة لمؤسسات أقدم (زي المتحدة للطباعة ومقترح MAK)، بجانب بيع مباشر (116% تارجت في Imtenan)."
         },
         {
           title: "العمل بالعربية والإنجليزية و Meta Ads",
-          text: "أكتب البوستات، سكريبتات Reels، وال Voice-over briefs بالعربية المصرية والخليجية وباللغة الإنجليزية لفرق العمل (مستوى B1+ في العمل والمحادثة)، ومع مهارات إعداد الحملات والإعلانات على Meta Ads Manager أقدر أدعم التوسع وقت الحاجة."
+          text: "أكتب البوستات، سكريبتات Reels، وأعد نصوص التعليق الصوتي (Voice-over briefs) بالمصرية والخليجية وبالإنجليزية لفرق العمل (مستوى B1+ في العمل والمحادثة)، مع إعداد الحملات والإعلانات على Meta Ads Manager عند الحاجة."
         }
       ]
     },
@@ -441,9 +441,9 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "جاهز أبدأ مع فريقك أو على مشروعك",
-      desc: "بتدور على Content Marketing Specialist لدوام كامل (حضوري أو عن بُعد)، أو حد يمسك لك الاستراتيجية والمحتوى بتعاقد شهري؟ تواصل معايا مباشرة.",
+      desc: "بتدور على Content Marketing Specialist في فريقك (حضوري أو عن بُعد)، أو حد يمسك لك الاستراتيجية والمحتوى فريلانس بالمشروع أو بتعاقد شهري؟ ابعت لي رابط صفحتك أو تفاصيل الوظيفة على واتساب ونبدأ بمراجعة سريعة تحدد أول خطوة.",
       items: [
-        { type: "WhatsApp مباشر", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
+        { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
         { type: "حساب LinkedIn", val: "Mahmoud Hosni", url: "https://www.linkedin.com/in/mahmoud-hosni-46b654196", ltr: true },
         { type: "السيرة الذاتية (PDF)", val: "تحميل نسخة PDF", url: "assets/Mahmoud-Hosni-Ayad-CV.pdf", download: true }
@@ -468,15 +468,15 @@ const PORTFOLIO = {
       toggleLabel: "العربية"
     },
     hero: {
-      badge: "Cairo · Available full-time (on-site or remote) or monthly retainers",
+      badge: "Cairo · Available for remote, freelance & full-time roles",
       titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
-      subHtml: 'Content Marketing Specialist &amp; Copywriter working with startups and established organizations across Egypt and the GCC, launching pages from zero or rebuilding active accounts. I start from buyer questions and competitor research to map the social media strategy and content plan first, then turn it into Arabic and English posts, Reel scripts, and reply flows that bring serious buyer leads.',
+      subHtml: 'Content Marketing Specialist &amp; Copywriter helping startups and established companies across Egypt and the GCC launch from zero or grow existing pages. I start from buyer research to map the content plan first, then write Arabic and English posts, Reel scripts, and reply flows to WhatsApp and sales.',
       primaryCta: "See the case studies",
       secondaryCta: "Writing samples & Reels",
       meta: [
         "Strategy-first setup for new launches and established pages needing a lift",
         "Hands-on experience across startups, B2B factories, and enterprise plans",
-        "Available full-time (on-site or remote) and on monthly retainers"
+        "Flexible engagement: full-time roles, monthly retainers, or project-based sprints"
       ],
       portraitName: "Mahmoud Hosni Ayad",
       portraitTitle: "Content Marketer · Copywriter"
@@ -828,7 +828,7 @@ const PORTFOLIO = {
         copy: "4 أشياء بالعقد تحميك من نصب المقاولين!\nلا توقع عقد مقاولة مع شركة جديدة قبل ما تشيك على هالأوراق!\n• تأكد من سريان الأوراق الرسمية والرخصة.\n• اطلب 3 شهادات إنجاز سابقة على الأقل.\n• زور مواقع شغال فيها حالياً وشوف الجودة بنفسك.\n• قارن سعره بأسعار السوق المنطقية.\nتواصل مع شركة مقاولات تضمن لك حقك.. تواصل مع الأداء المنتظم.",
         points: [
           { key: "Opening Hook:", text: "Specific checklist ('4 contract clauses to avoid contractor fraud') stopped scrollers immediately." },
-          { key: "Authority Angle:", text: "Earned trust by educating property owners on vetting competitors rather than making vague claims." },
+          { key: "Authority Angle:", text: "Built trust by giving property owners a practical contractor checklist to review before signing any deal." },
           { key: "Tone:", text: "Natural practical Saudi Arabic calibrated for Riyadh commercial and villa owners." }
         ]
       },
@@ -848,7 +848,7 @@ const PORTFOLIO = {
     processHeader: {
       eyebrow: "How I Work",
       title: "How I build account strategy before writing the first post",
-      lead: "I never jump straight into random posting. I start from buyer questions and competitor gaps to map the full social strategy, then turn it into content that drives real inquiries."
+      lead: "I start from buyer questions and competitor gaps to map the strategy first, then build the posts and Reels that drive serious buyer inquiries."
     },
     processSteps: [
       {
@@ -872,7 +872,7 @@ const PORTFOLIO = {
       items: [
         {
           title: "Own the cycle or join your team",
-          text: "I can run the content cycle from planning and shoot direction to replies and KPI reporting, or join your marketing and BD team full-time or on a monthly retainer."
+          text: "I can handle the content cycle from planning and shoot direction to replies and KPI reporting, take freelance project sprints, or join your marketing team full-time or remotely."
         },
         {
           title: "New brand launches & established rebuilds",
@@ -897,7 +897,7 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "Ready to start with your team or on your project",
-      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or need someone to own your strategy and content on a monthly retainer? Reach out directly below.",
+      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or need a freelancer for project sprints or monthly strategy management? Send your page link or role brief on WhatsApp to start with a quick account review.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
