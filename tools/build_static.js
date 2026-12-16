@@ -1,8 +1,14 @@
 const fs = require("fs");
 const path = require("path");
+const crypto = require("crypto");
 const { PORTFOLIO, buildSectionMarkup, escAttr } = require("../app.js");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
+
+function fileHash(relPath) {
+  const buf = fs.readFileSync(path.join(ROOT_DIR, relPath));
+  return crypto.createHash("sha256").update(buf).digest("hex").slice(0, 8);
+}
 
 function renderDocument(lang) {
   const t = PORTFOLIO[lang];
@@ -17,6 +23,8 @@ function renderDocument(lang) {
   const heroAlt = isEn ? "Mahmoud Hosni Ayad portrait" : "صورة محمود حسني عياد";
   const themeLabel = isEn ? "Dark" : "ليلي";
   const themeAria = isEn ? "Switch to dark mode" : "التبديل للوضع الليلي";
+  const cssVer = fileHash("styles.css");
+  const jsVer = fileHash("app.js");
   const parts = buildSectionMarkup(lang, assetPrefix, "all", {
     "tiba-group": 0,
     "united-print": 0,
@@ -51,7 +59,7 @@ function renderDocument(lang) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <script>try{var th=localStorage.getItem("mha_theme");if(th==="dark"||th==="light")document.documentElement.setAttribute("data-theme",th);}catch(e){}</script>
-  <link rel="stylesheet" href="${assetPrefix}styles.css" />
+  <link rel="stylesheet" href="${assetPrefix}styles.css?v=${cssVer}" />
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -227,7 +235,7 @@ function renderDocument(lang) {
     </div>
   </div>
 
-  <script src="${assetPrefix}app.js"></script>
+  <script src="${assetPrefix}app.js?v=${jsVer}"></script>
 </body>
 </html>
 `;

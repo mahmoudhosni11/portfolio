@@ -24,8 +24,8 @@ const requiredAr = [
   '<link rel="canonical" href="https://mahmoudhosni11.github.io/portfolio/" />',
   '<meta property="og:locale" content="ar_EG" />',
   'href="en/"',
-  'href="styles.css"',
-  'src="app.js"',
+  'href="styles.css?v=',
+  'src="app.js?v=',
   'href="assets/Mahmoud-Hosni-Ayad-CV.pdf"'
 ];
 const requiredEn = [
@@ -35,8 +35,8 @@ const requiredEn = [
   '<meta property="og:url" content="https://mahmoudhosni11.github.io/portfolio/en/" />',
   '<meta property="og:locale" content="en_US" />',
   'href="../"',
-  'href="../styles.css"',
-  'src="../app.js"',
+  'href="../styles.css?v=',
+  'src="../app.js?v=',
   'href="../assets/Mahmoud-Hosni-Ayad-CV.pdf"'
 ];
 requiredAr.forEach(s => { if (!arDisk.includes(s)) fail("index.html missing expected attribute/tag: " + s); });
