@@ -1,7 +1,7 @@
 const PORTFOLIO = {
   ar: {
     docTitle: "محمود حسني عياد | أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
-    metaDescription: "بورتفوليو محمود حسني عياد، أخصائي تسويق بالمحتوى وكاتب محتوى: 463K+ مشاهدة عضوية و 1,452 جهة اتصال رسائل حتى 14 ديسمبر 2026، و 1,064+ مشاهدة ريل للمتحدة مع 2,275 مشاهدة أسبوعية.",
+    metaDescription: "بورتفوليو محمود حسني عياد، أخصائي تسويق بالمحتوى وكاتب محتوى: 463.3K+ مشاهدة عضوية (1 يوليو حتى 16 ديسمبر 2026) و 1,452 جهة اتصال رسائل، و 1,072 مشاهدة لأول ريل للمتحدة مع 2,280 مشاهدة أسبوعية.",
     nav: {
       name: "محمود حسني عياد",
       role: "أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
@@ -38,12 +38,12 @@ const PORTFOLIO = {
       {
         num: "1,452",
         label: "جهة اتصال عضوية عبر Messenger (بصفر إعلانات)",
-        source: "مصنع طيبة جروب TG · من 1 يونيو حتى 14 ديسمبر 2026"
+        source: "مصنع طيبة جروب TG · من 1 يوليو حتى 14 ديسمبر 2026"
       },
       {
-        num: "463K+",
+        num: "463.3K+",
         label: "مشاهدة عضوية على فيسبوك (من 37 Reel و 28 صورة وألبومات وستوري)",
-        source: "Meta Insights حتى 14 ديسمبر 2026 · 198.4K مشاهد"
+        source: "Meta Insights (1 يوليو - 16 ديسمبر 2026) · 198.4K مشاهد"
       },
       {
         num: "39x",
@@ -80,8 +80,8 @@ const PORTFOLIO = {
         subtitle: "أسسنا حضور المصنع من الصفر وحوّلنا أسئلة التجار المتكررة إلى 1,452 جهة اتصال عضوية على Messenger بصفر جنيه إعلانات.",
         metrics: [
           { val: "1,452", lbl: "جهة اتصال على Messenger (1.5K إجمالي)" },
-          { val: "463K+", lbl: "مشاهدة عضوية (463,021 · 0 إعلانات)" },
-          { val: "138.6K", lbl: "مشاهدة فوق 3 ثواني (26 يوم و 9 س)" }
+          { val: "463.3K+", lbl: "مشاهدة عضوية (463,344 · 0 إعلانات)" },
+          { val: "138.7K", lbl: "مشاهدة فوق 3 ثواني (26 يوم و 9 س)" }
         ],
         stages: [
           {
@@ -90,11 +90,11 @@ const PORTFOLIO = {
           },
           {
             label: "الخطة وتنويع المنصات",
-            text: "أنتجت خطط النشر عبر <strong>37 Reels</strong> و<strong>28 صورة فردية</strong> (65 منشورا رئيسيا بالفيد، بجانب <strong>12 ستوري</strong> ومنشورات متعددة الصور والروابط)، ونسقت الهوية البصرية مع فريق التصميم بالتوازي مع إطلاق قنوات TikTok و Instagram و LinkedIn لتغطية باقي نقاط البحث والانتشار."
+            text: "أنتجت خطط النشر عبر <strong>37 Reels</strong> و<strong>28 صورة فردية</strong> (65 منشورا رئيسيا بالفيد، بجانب <strong>11 ستوري</strong> ومنشورات متعددة الصور والروابط)، ونسقت الهوية البصرية مع فريق التصميم بالتوازي مع إطلاق قنوات TikTok و Instagram و LinkedIn لتغطية باقي نقاط البحث والانتشار."
           },
           {
-            label: "النتائج العضوية (1 يونيو حتى 14 ديسمبر 2026)",
-            text: "سجلت Meta Insights إجمالي <strong>463,021 مشاهدة (463K+ عضوية بالكامل مقابل 0 إعلانات)</strong>: منها <strong>344,153</strong> للريلز و<strong>86,758</strong> للصور و<strong>32,110</strong> لألبومات الصور (18,706) والروابط (7,729) وغيرها والستوري (2,163)، مع <strong>198.4K مشاهد</strong> و<strong>138.6K مشاهدة فوق 3 ثواني</strong> و<strong>1,452 جهة اتصال عضوية</strong>. وتصدرت أعلى المنشورات بأرقام <strong>61.7K+</strong> (منها <strong>96.6%</strong> لغير المتابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong> مشاهدة.",
+            label: "النتائج العضوية (1 يوليو حتى 16 ديسمبر 2026)",
+            text: "سجلت Meta Insights إجمالي <strong>463,344 مشاهدة عضوية بالكامل مقابل 0 إعلانات</strong>: منها <strong>344,417</strong> للريلز و<strong>86,770</strong> للصور و<strong>18,719</strong> لألبومات الصور و<strong>7,763</strong> للروابط و<strong>3,493</strong> لباقي الصيغ و<strong>2,163</strong> للستوري، مع <strong>198.4K مشاهد</strong> و<strong>138.7K مشاهدة فوق 3 ثواني</strong> و<strong>1,452 جهة اتصال عضوية</strong> (حتى 14 ديسمبر حسب تحديث لوحة الرسائل). وتصدرت أعلى المنشورات بأرقام <strong>61.7K+</strong> (منها <strong>96.6%</strong> لغير المتابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong> مشاهدة.",
             amber: true
           }
         ],
@@ -107,34 +107,34 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "النتائج (463.0K حتى 14 ديسمبر)",
+            tab: "النتائج (463.3K · 16 ديسمبر)",
             img: "assets/img/tg-results.png",
             light: true,
-            note: "لوحة Meta Results (1 يونيو إلى 14 ديسمبر 2026): 463.0K مشاهدة، 198.4K مشاهد، 9.3K تفاعل، 27.2K زيارة، و 3.5K متابعة."
+            note: "لوحة Meta Results (1 يوليو إلى 16 ديسمبر 2026): 463.3K مشاهدة، 198.4K مشاهد، 9.3K تفاعل، 27.2K زيارة، و 3.5K متابعة."
           },
           {
-            tab: "تفصيل العضوي (463,021 · 0 إعلان)",
+            tab: "تفصيل العضوي (463,344 · 0 إعلان)",
             img: "assets/img/tg-organic.png",
             light: true,
-            note: "لوحة Content Overview حتى 14 ديسمبر 2026: 463,021 مشاهدة عضوية بالكامل مقابل 0 إعلانات، و 138.6K مشاهدة 3 ثواني، و 26 يوم 9 ساعات."
+            note: "لوحة Content Overview (1 يوليو إلى 16 ديسمبر 2026): 463,344 مشاهدة عضوية بالكامل مقابل 0 إعلانات، 138.7K مشاهدة 3 ثواني، و 26 يوم 9 ساعات."
           },
           {
             tab: "جهات اتصال الرسائل (1,452)",
             img: "assets/img/tg-messaging.png",
             light: true,
-            note: "جهات اتصال رسائل عضوية، حتى 14 ديسمبر 2026 (1,452 عضوي مقابل 0 مدفوع من إجمالي 1.5K جهة اتصال)."
+            note: "جهات اتصال رسائل عضوية من 1 يوليو حتى 14 ديسمبر 2026 (1,452 عضوي مقابل 0 مدفوع من إجمالي 1.5K جهة اتصال، منها 1,414 جهة جديدة)."
           },
           {
-            tab: "توزيع الأنواع (37 ريل و 28 صورة)",
+            tab: "توزيع الصيغ (463,344 مشاهدة)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "تفصيل المنشورات حتى 14 ديسمبر: 37 Reels (344,153 مشاهدة) و 28 صورة (86,758 مشاهدة) وألبومات وروابط وستوري لإجمالي 463,021 مشاهدة."
+            note: "تفصيل المنشورات (37 Reels و 28 صورة و 11 ستوري): 344,417 للريلز و 86,770 للصور و 18,719 للصور المتعددة بإجمالي 463,344 مشاهدة."
           },
           {
             tab: "أعلى Reel (61.7K · 96.6%)",
             img: "assets/img/tg-reel1-stats.png",
             light: true,
-            note: "أداء Reel 2 سبتمبر: 61,709 مشاهدة، 980 تعليق، و 96.6% وصول لغير المتابعين."
+            note: "أداء Reel 2 سبتمبر: 61.7K+ مشاهدة، 980 تعليق، و 96.6% وصول لغير المتابعين (وصل إلى 61,732 في جدول المحتوى حتى 16 ديسمبر)."
           }
         ]
       },
@@ -143,14 +143,14 @@ const PORTFOLIO = {
         category: "egypt",
         tags: [
           { text: "مطبعة أقمشة سبليميشن B2B | القاهرة", style: "teal" },
-          { text: "منذ نوفمبر 2026 (مستمر حتى 15 ديسمبر)", style: "neutral" }
+          { text: "منذ نوفمبر 2026 (مستمر حتى 16 ديسمبر)", style: "neutral" }
         ],
         title: "المتحدة للطباعة (United Print)",
         subtitle: "أعدنا إطلاق صفحة المصنع بخطة 5 قنوات وتوثيق خرائط Google، ووجهت أول Reel ميداني وصل لأصحاب مصانع الملابس وحرك استفسارات واتساب.",
         metrics: [
-          { val: "1,064", lbl: "مشاهدة لأول Reel (488 مشاهد · 40 مشاركة)" },
-          { val: "2,275", lbl: "مشاهدة في آخر 7 أيام (9 إلى 15 ديسمبر)" },
-          { val: "34.1%", lbl: "من المشاهدين صنّاع قرار (35 إلى 44 سنة)" }
+          { val: "1,072", lbl: "مشاهدة لأول Reel (493 مشاهد · 40 مشاركة)" },
+          { val: "2,280", lbl: "مشاهدة آخر 7 أيام (61.9% من Reels)" },
+          { val: "33.9%", lbl: "بعمر 35-44 سنة (60.5% من 25 إلى 44)" }
         ],
         stages: [
           {
@@ -162,8 +162,8 @@ const PORTFOLIO = {
             text: "حوّلت وعود المصنع التي يطلبها أصحاب البراندات (عينة مجانية على قماش العميل، تسليم خلال 24 ساعة، كبس حراري مسبق، وضمان تعويض) لسكريبت واضح أمام ماكينات 8 هد ياباني."
           },
           {
-            label: "نتائج Meta Insights (حتى 15 ديسمبر · مستمر)",
-            text: "كسر أول Reel حاجز الألف محققا <strong>1,064 مشاهدة</strong> (<strong>488 مشاهد</strong>، <strong>397</strong> مشاهدة 3 ثواني، و<strong>137 تفاعل</strong> منها <strong>40 مشاركة</strong> و<strong>18 تعليق</strong> و<strong>55 نقرة</strong>)، وشريحة <strong>34.1%</strong> بعمر 35-44 سنة (و26.6% بعمر 25-34). وفي آخر 7 أيام (<strong>9 إلى 15 ديسمبر</strong>) سجلت الصفحة <strong>2,275 مشاهدة</strong> و<strong>458</strong> مشاهدة 3 ثواني و<strong>159 تفاعل</strong> و<strong>3 محادثات رسائل جديدة</strong> بالتوازي مع طلبات العينات على واتساب بدون حملات ممولة أولية.",
+            label: "نتائج Meta Insights (حتى 15-16 ديسمبر · مستمر)",
+            text: "كسر أول Reel حاجز الألف محققا <strong>1,072 مشاهدة</strong> (<strong>493 مشاهد</strong>، <strong>398</strong> مشاهدة 3 ثواني، <strong>128 تفاعل</strong> منها <strong>40 مشاركة</strong> و<strong>18 تعليق</strong> و<strong>55 نقرة</strong>)، بشريحة <strong>33.9%</strong> بعمر 35-44 سنة و26.6% بعمر 25-34 (<strong>30.4%</strong> لغير المتابعين). وفي آخر 7 أيام (<strong>9 إلى 15 ديسمبر</strong>) سجلت الصفحة <strong>2,280 مشاهدة</strong> (<strong>61.9%</strong> من Reels و<strong>43.8%</strong> لغير المتابعين) مع <strong>459</strong> مشاهدة 3 ثواني، وعلى مدار 28 يوما حققت <strong>159 تفاعل</strong> (<strong>82.0%</strong> من Reels و<strong>56%</strong> من غير المتابعين، بينها <strong>41 مشاركة</strong> و<strong>18 تعليق</strong>) و<strong>3 محادثات رسائل جديدة</strong> مع طلبات العينات على واتساب بدون حملات ممولة.",
             amber: true
           }
         ],
@@ -174,22 +174,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "أداء الريل (1,064 · 34.1%)",
+            tab: "أداء الريل (1,072 · 33.9%)",
             img: "assets/img/up-insights.png",
             light: false,
-            note: "رؤى أول Reel على فيسبوك: 1,064 مشاهدة، 488 مشاهد، 137 تفاعل (40 مشاركة و 18 تعليق و 55 نقرة)، و 34.1% بعمر 35-44 سنة."
+            note: "رؤى أول Reel على فيسبوك: 1,072 مشاهدة، 493 مشاهد، 128 تفاعل (40 مشاركة و 18 تعليق و 55 نقرة)، 30.4% لغير المتابعين، و 33.9% بعمر 35-44 سنة."
           },
           {
-            tab: "آخر 7 أيام (2,275 مشاهدة)",
+            tab: "آخر 7 أيام (2,280 · 61.9% Reels)",
             img: "assets/img/up-7days-views.png",
             light: false,
-            note: "مشاهدات الصفحة في آخر 7 أيام (9 - 15 ديسمبر 2026): 2,275 مشاهدة و 458 مشاهدة 3 ثواني وساعتان و 28 دقيقة وقت مشاهدة."
+            note: "مشاهدات الصفحة (9 - 15 ديسمبر 2026): 2,280 مشاهدة، 61.9% منها من مقاطع Reels، و 43.8% لغير المتابعين مع ساعتين و 28 دقيقة وقت مشاهدة."
           },
           {
-            tab: "تفاعل ورسائل (9-15 ديسمبر)",
+            tab: "تفاعلات 28 يوم (41 مشاركة · 82% Reels)",
+            img: "assets/img/up-interactions-28d.png",
+            light: false,
+            note: "ملخص التفاعلات (18 نوفمبر - 15 ديسمبر): 159 تفاعل (41 مشاركة و 18 تعليق و 41 إعجاب)، 82.0% عبر Reels و 56% من غير المتابعين."
+          },
+          {
+            tab: "رسائل 7 أيام (3 محادثات)",
             img: "assets/img/up-7days-overview.png",
             light: false,
-            note: "ملخص آخر 7 أيام (9 - 15 ديسمبر): 2K+ مشاهدة، 159 تفاعل، و 3 محادثات رسائل جديدة."
+            note: "نظرة 7 أيام (9 - 15 ديسمبر): 159 تفاعل و 3 محادثات رسائل جديدة مع استفسارات واتساب المباشرة."
           },
           {
             tab: "فيديو الريل وتعليقات المصانع",
@@ -415,7 +421,7 @@ const PORTFOLIO = {
       },
       {
         title: "سكريبت Reel منشور | المتحدة للطباعة",
-        tag: "منشور فعليا | 1,064+ مشاهدة الريل",
+        tag: "منشور فعليا | 1,072 مشاهدة الريل",
         img: "assets/img/ig-up-reel1.jpg",
         imgTitle: "أول Reel لمصنع المتحدة للطباعة",
         watchUrl: "https://www.facebook.com/reel/2152118458745992",
@@ -424,7 +430,7 @@ const PORTFOLIO = {
         points: [
           { key: "توجيه الإخراج:", text: "توجيه المهندس أثناء التصوير وسط الماكينات لإظهار سرعة التشغيل الواقعية." },
           { key: "عكس المخاطرة:", text: "الكبس المسبق وضمان الاستبدال يعالجان أكبر سببين لخسارة صاحب المصنع." },
-          { key: "توجيه الاستفسارات:", text: "دعوة العينة المجانية مع الريل الأول حققت 1,064 مشاهدة (40 مشاركة و 18 تعليق) وبدأت استفسارات واتساب ورسائل الصفحة (2,275 مشاهدة أسبوعية)." }
+          { key: "توجيه الاستفسارات:", text: "دعوة العينة المجانية مع الريل الأول حققت 1,072 مشاهدة (40 مشاركة و 18 تعليق) وبدأت استفسارات واتساب ورسائل الصفحة (2,280 مشاهدة أسبوعية)." }
         ]
       },
       {
@@ -520,7 +526,7 @@ const PORTFOLIO = {
 
   en: {
     docTitle: "Mahmoud Hosni Ayad | Content Marketing Specialist & Copywriter",
-    metaDescription: "Portfolio of Mahmoud Hosni Ayad, Content Marketing Specialist & Copywriter: 463K+ organic views and 1,452 organic Messenger contacts through Dec 14, 2026 (37 Reels & 28 Photos), plus United Print 1,064+ Reel #1 views and 2,275 weekly page views.",
+    metaDescription: "Portfolio of Mahmoud Hosni Ayad, Content Marketing Specialist & Copywriter: 463.3K+ organic views (Jul 1 - Dec 16, 2026) and 1,452 organic Messenger contacts, plus United Print 1,072 Reel #1 views and 2,280 weekly views.",
     nav: {
       name: "Mahmoud Hosni Ayad",
       role: "Content Marketing & Copywriting",
@@ -557,12 +563,12 @@ const PORTFOLIO = {
       {
         num: "1,452",
         label: "Organic Messenger contacts generated ($0 ad spend)",
-        source: "Tiba Group TG · Jun 1 through Dec 14, 2026"
+        source: "Tiba Group TG · Jul 1 through Dec 14, 2026"
       },
       {
-        num: "463K+",
+        num: "463.3K+",
         label: "Organic Facebook views (across 37 Reels, 28 Photos, albums & stories)",
-        source: "Meta Insights through Dec 14, 2026 · 198.4K viewers"
+        source: "Meta Insights (Jul 1 - Dec 16, 2026) · 198.4K viewers"
       },
       {
         num: "39x",
@@ -599,8 +605,8 @@ const PORTFOLIO = {
         subtitle: "Built the factory's social presence from scratch and turned recurring wholesale questions into 1,452 organic Messenger contacts on $0 ad spend.",
         metrics: [
           { val: "1,452", lbl: "Organic Messenger Contacts (1.5K Total)" },
-          { val: "463K+", lbl: "Organic Page Views (463,021 · $0 Ads)" },
-          { val: "138.6K", lbl: "3-Second Views (26d 9h Watch Time)" }
+          { val: "463.3K+", lbl: "Organic Page Views (463,344 · $0 Ads)" },
+          { val: "138.7K", lbl: "3-Second Views (26d 9h Watch Time)" }
         ],
         stages: [
           {
@@ -609,11 +615,11 @@ const PORTFOLIO = {
           },
           {
             label: "Strategy & Channel Execution",
-            text: "Planned and shipped <strong>37 Reels</strong> and <strong>28 single Photos</strong> (65 core feed posts, alongside <strong>12 Stories</strong>, multi-photo posts, and links) while launching TikTok, Instagram, and LinkedIn profiles to cover search and discovery."
+            text: "Planned and shipped <strong>37 Reels</strong> and <strong>28 single Photos</strong> (65 core feed posts, alongside <strong>11 Stories</strong>, multi-photo posts, and links) while launching TikTok, Instagram, and LinkedIn profiles to cover search and discovery."
           },
           {
-            label: "Verified Organic Results (Jun 1 through Dec 14, 2026)",
-            text: "Meta Insights logged <strong>463,021 organic views ($0 ads)</strong>: <strong>344,153</strong> from Reels, <strong>86,758</strong> from Photos, and <strong>32,110</strong> across multi-photo albums (18,706), links (7,729), others, and Stories (2,163), reaching <strong>198.4K viewers</strong> with <strong>138.6K 3-second views</strong> and <strong>1,452 organic Messenger contacts</strong>. Top posts hit <strong>61.7K+</strong> (verified <strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+ views</strong>.",
+            label: "Verified Organic Results (Jul 1 through Dec 16, 2026)",
+            text: "Meta Insights logged <strong>463,344 organic views ($0 ads)</strong>: <strong>344,417</strong> from Reels, <strong>86,770</strong> from Photos, <strong>18,719</strong> multi-photo albums, <strong>7,763</strong> links, <strong>3,493</strong> others, and <strong>2,163</strong> across 11 Stories, reaching <strong>198.4K viewers</strong> with <strong>138.7K 3-second views</strong> and <strong>1,452 organic Messenger contacts</strong> (through Dec 14 per Messaging Insights). Top posts hit <strong>61.7K+</strong> (verified <strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+ views</strong>.",
             amber: true
           }
         ],
@@ -626,34 +632,34 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "Results (463.0K · Dec 14)",
+            tab: "Results (463.3K · Dec 16)",
             img: "assets/img/tg-results.png",
             light: true,
-            note: "Meta Results (Jun 1 - Dec 14, 2026): 463.0K views, 198.4K viewers, 9.3K interactions, 27.2K visits, and 3.5K follows."
+            note: "Meta Results (Jul 1 - Dec 16, 2026): 463.3K views, 198.4K viewers, 9.3K interactions, 27.2K visits, and 3.5K follows."
           },
           {
-            tab: "Organic Breakdown (463,021 · $0)",
+            tab: "Organic Breakdown (463,344 · $0)",
             img: "assets/img/tg-organic.png",
             light: true,
-            note: "Meta Content Overview through Dec 14, 2026: 463,021 views from organic vs. 0 from ads, 138.6K 3-second views, and 26d 9h watch time."
+            note: "Meta Content Overview (Jul 1 - Dec 16, 2026): 463,344 organic views vs. 0 from ads, 138.7K 3-second views, and 26d 9h watch time."
           },
           {
             tab: "Messaging Contacts (1,452)",
             img: "assets/img/tg-messaging.png",
             light: true,
-            note: "Organic Messenger contacts, through Dec 14, 2026 (1,452 organic vs. 0 paid out of 1.5K total contacts)."
+            note: "Organic Messenger contacts (Jul 1 - Dec 14, 2026): 1,452 organic vs. 0 paid out of 1.5K total contacts (1,414 new)."
           },
           {
-            tab: "Formats (37 Reels · 28 Photos)",
+            tab: "Formats (463,344 Total Views)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "Meta Top content formats: 37 Reels (344,153 views) and 28 Photos (86,758 views) plus multi-photo, links, and 12 Stories totaling 463,021 views."
+            note: "Meta Top content formats (37 Reels, 28 Photos, 11 Stories): 344,417 Reel views, 86,770 Photo views, and 18,719 multi-photo totaling 463,344 views."
           },
           {
             tab: "Top Reel (61.7K · 96.6%)",
             img: "assets/img/tg-reel1-stats.png",
             light: true,
-            note: "Sep 2 Reel: 61,709 views, 980 comments, and 96.6% non-follower discovery."
+            note: "Sep 2 Reel: 61.7K+ views, 980 comments, and 96.6% non-follower discovery (61,732 in Dec 16 table)."
           }
         ]
       },
@@ -662,14 +668,14 @@ const PORTFOLIO = {
         category: "egypt",
         tags: [
           { text: "Sublimation Textile Factory | Cairo", style: "teal" },
-          { text: "Since Nov 2026 (Through Dec 15)", style: "neutral" }
+          { text: "Since Nov 2026 (Through Dec 16)", style: "neutral" }
         ],
         title: "United Print (Sublimation Printing Factory)",
         subtitle: "Relaunched an inactive factory page with a 5-channel plan, verified Google Business setup, and on-site Reel #1 reaching garment factory owners.",
         metrics: [
-          { val: "1,064", lbl: "Launch Reel #1 Views (488 Viewers · 40 Shares)" },
-          { val: "2,275", lbl: "Views in Last 7 Days (Dec 9 - 15)" },
-          { val: "34.1%", lbl: "Decision-Maker Audience (Aged 35-44)" }
+          { val: "1,072", lbl: "Launch Reel #1 Views (493 Viewers · 40 Shares)" },
+          { val: "2,280", lbl: "Last 7 Days Views (61.9% from Reels)" },
+          { val: "33.9%", lbl: "Aged 35-44 (60.5% Core Ages 25-44)" }
         ],
         stages: [
           {
@@ -681,8 +687,8 @@ const PORTFOLIO = {
             text: "Turned core buyer assurances (free test print on client fabric, 24h turnaround on 8-head Japanese presses, pre-shrink check, and 100% defect guarantee) into Reel #1 right on the press floor."
           },
           {
-            label: "Meta Insights Traction (Through Dec 15 · Ongoing)",
-            text: "Launch Reel #1 passed 1,000 views with <strong>1,064 views</strong> (<strong>488 viewers</strong>, <strong>397</strong> 3-second views, and <strong>137 interactions</strong> including <strong>40 shares</strong>, <strong>18 comments</strong>, and <strong>55 clicks</strong>), reaching <strong>34.1% viewers aged 35-44</strong> (plus 26.6% aged 25-34). In the last 7 days (<strong>Dec 9 - 15</strong>), the page recorded <strong>2,275 views</strong>, <strong>458</strong> 3-second views, <strong>159 interactions</strong>, and <strong>3 new messaging chats</strong> alongside direct WhatsApp sample inquiries without initial ad spend.",
+            label: "Meta Insights Traction (Through Dec 15-16 · Ongoing)",
+            text: "Launch Reel #1 passed 1,000 views with <strong>1,072 views</strong> (<strong>493 viewers</strong>, <strong>398</strong> 3-second views, and <strong>128 interactions</strong> including <strong>40 shares</strong>, <strong>18 comments</strong>, and <strong>55 clicks</strong>), reaching <strong>33.9% viewers aged 35-44</strong> and 26.6% aged 25-34 (<strong>30.4%</strong> non-followers). In the last 7 days (<strong>Dec 9 - 15</strong>), the page recorded <strong>2,280 views</strong> (<strong>61.9%</strong> from Reels and <strong>43.8%</strong> non-followers) with <strong>459</strong> 3-second views. Over 28 days it logged <strong>159 interactions</strong> (<strong>82.0%</strong> via Reels and <strong>56%</strong> non-followers, including <strong>41 shares</strong> and <strong>18 comments</strong>) plus <strong>3 new messaging chats</strong> and direct WhatsApp inquiries on $0 initial ads.",
             amber: true
           }
         ],
@@ -693,22 +699,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "Reel #1 Insights (1,064 · 34.1%)",
+            tab: "Reel #1 (1,072 · 33.9%)",
             img: "assets/img/up-insights.png",
             light: false,
-            note: "Reel #1 Meta Insights: 1,064 views, 488 viewers, 137 interactions (40 shares, 18 comments, 55 clicks), and 34.1% aged 35-44."
+            note: "Reel #1 Meta Insights: 1,072 views, 493 viewers, 128 interactions (40 shares, 18 comments, 55 clicks), 30.4% non-followers, and 33.9% aged 35-44."
           },
           {
-            tab: "Last 7 Days Views (2,275)",
+            tab: "7d Views (2,280 · 61.9% Reels)",
             img: "assets/img/up-7days-views.png",
             light: false,
-            note: "Page views in the last 7 days (Dec 9 - 15, 2026): 2,275 views, 458 3-second views, and 2h 28m watch time."
+            note: "Dec 9 - 15 views: 2,280 views, 61.9% from Reels, and 43.8% non-followers with 2h 28m watch time."
           },
           {
-            tab: "7-Day Interactions & Chats",
+            tab: "28d Shares (41 · 82% Reels)",
+            img: "assets/img/up-interactions-28d.png",
+            light: false,
+            note: "28-day interactions (Nov 18 - Dec 15): 159 total actions (41 shares, 18 comments, 41 reactions), 82.0% driven by Reels and 56% non-followers."
+          },
+          {
+            tab: "7d Chats (3 New)",
             img: "assets/img/up-7days-overview.png",
             light: false,
-            note: "Dec 9 - 15 Overview: 2K+ views, 159 interactions, and 3 new messaging conversations started."
+            note: "Dec 9 - 15 Overview: 159 interactions and 3 new messaging conversations alongside WhatsApp inquiries."
           },
           {
             tab: "Factory Comments (FB)",
@@ -934,7 +946,7 @@ const PORTFOLIO = {
       },
       {
         title: "Published Factory Reel | United Print",
-        tag: "Published | 1,064+ Reel Views",
+        tag: "Published | 1,072 Reel Views",
         img: "assets/img/ig-up-reel1.jpg",
         imgTitle: "United Print Reel #1",
         watchUrl: "https://www.facebook.com/reel/2152118458745992",
@@ -943,7 +955,7 @@ const PORTFOLIO = {
         points: [
           { key: "Shoot Direction:", text: "Directed the lead engineer beside 8-head Japanese presses around the 4 operational assurances buyers check first." },
           { key: "Risk Reversal:", text: "Tackled fabric shrinkage and deadline risk directly with a 100% replacement guarantee." },
-          { key: "Inquiry Flow:", text: "Reached 1,064 Reel views (40 shares, 18 comments) and drove direct WhatsApp sample inquiries alongside 2,275 7-day page views." }
+          { key: "Inquiry Flow:", text: "Reached 1,072 Reel views (40 shares, 18 comments) and drove direct WhatsApp sample inquiries alongside 2,280 7-day page views." }
         ]
       },
       {

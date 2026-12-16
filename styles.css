@@ -844,7 +844,7 @@ html[lang="ar"] .stage-label {
   width: 100%;
   height: auto;
   min-height: 205px;
-  max-height: 360px;
+  max-height: 415px;
   object-fit: contain;
   background: #111614;
   transition: transform 0.2s ease;
