@@ -47,7 +47,7 @@ const brokenEnPaths = enDisk.match(/(?:href|src|data-zoom-src)="(?:styles\.css|a
 if (brokenEnPaths) fail("en/index.html has broken relative paths without ../: " + brokenEnPaths.join(", "));
 
 // Ensure no empty structural containers
-["heroTitle", "heroIntentStrip", "proofGrid", "casesStack", "servicesGrid", "servicesCtaWrap", "bentoCarouselWrap", "samplesGrid", "processGrid", "skillsPills", "contactGrid"].forEach(id => {
+["heroTitle", "proofGrid", "casesStack", "servicesGrid", "servicesCtaWrap", "bentoCarouselWrap", "samplesGrid", "processGrid", "skillsPills", "contactGrid"].forEach(id => {
   const emptyRe = new RegExp(`id="${id}"[^>]*>\\s*</`);
   if (emptyRe.test(arDisk)) fail("index.html has empty static container #" + id);
   if (emptyRe.test(enDisk)) fail("en/index.html has empty static container #" + id);
@@ -117,7 +117,7 @@ const forbiddenGlobal = [
   "\u2014", "\u2013", "\u0640",
   "+2,320%", "+2,326%", "+15,800%", "93%+", "35.9%", "~64", "36 Reels",
   "463,021", "463.0K", "1,064", "2,275", "34.1%", "138.6K", "12 ستوري", "12 Stories",
-  "1 يونيو", "Jun 1",
+  "1 يونيو", "Jun 1", "(B1+)", "مسكت الاستراتيجية", "شوف دراسات",
   "Sales Leads", "المؤسسات الكبرى", "enterprise plans",
   "Meta Ads Manager (Setup", "Setup & Ad Copy", "61K+",
   "بدون بايو", "bio setup still pending", "4-follower", "10 متابعين", "10 followers",
@@ -128,6 +128,9 @@ const narrativeJson = JSON.stringify({
   en: { ...PORTFOLIO.en, copySamples: PORTFOLIO.en.copySamples.map(s => ({ ...s, copy: "" })), bentoCarousel: { ...PORTFOLIO.en.bentoCarousel, slides: [], captionText: "" } }
 });
 const bannedAiWords = ["فورا", "فوريا", "منظومة", "متكامل", "احترافي", "يعزز", "يساهم", "شامل"];
+
+const c404Disk = fs.readFileSync(path.join(ROOT_DIR, "404.html"), "utf8");
+if (!/\/portfolio\/styles\.css\?v=[a-f0-9]+/.test(c404Disk)) fail("404.html missing styles.css?v= hash");
 
 [arDisk, enDisk].forEach((html, idx) => {
   const name = idx === 0 ? "index.html" : "en/index.html";

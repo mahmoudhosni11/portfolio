@@ -108,7 +108,7 @@ function renderDocument(lang) {
           <p class="hero-sub" id="heroSub">${t.hero.subHtml}</p>
           <div class="hero-cta-row">
             <a class="btn btn-primary" href="#cases" id="heroPrimaryCta">${t.hero.primaryCta}</a>
-            <a class="btn btn-outline-light" href="#samples" id="heroSecondaryCta">${t.hero.secondaryCta}</a>
+            <a class="btn btn-outline-light" href="${t.hero.secondaryHref}" target="_blank" rel="noopener noreferrer" id="heroSecondaryCta">${t.hero.secondaryCta}</a>
           </div>
           <div class="hero-meta" id="heroMeta">${parts.heroMetaHtml}</div>
         </div>
@@ -122,10 +122,6 @@ function renderDocument(lang) {
             </div>
           </div>
         </aside>
-      </div>
-
-      <div class="container">
-        <div class="hero-intent-strip" id="heroIntentStrip">${parts.heroIntentHtml}</div>
       </div>
     </section>
 
@@ -248,6 +244,13 @@ function writeBuild() {
   if (!fs.existsSync(enDir)) fs.mkdirSync(enDir, { recursive: true });
   fs.writeFileSync(path.join(ROOT_DIR, "index.html"), arHtml, "utf8");
   fs.writeFileSync(path.join(enDir, "index.html"), enHtml, "utf8");
+  const cssVer = fileHash("styles.css");
+  const p404 = path.join(ROOT_DIR, "404.html");
+  if (fs.existsSync(p404)) {
+    const raw404 = fs.readFileSync(p404, "utf8");
+    const next404 = raw404.replace(/href="\/portfolio\/styles\.css(?:\?v=[a-f0-9]+)?"/, `href="/portfolio/styles.css?v=${cssVer}"`);
+    if (next404 !== raw404) fs.writeFileSync(p404, next404, "utf8");
+  }
   console.log("Built static HTML: index.html (" + Buffer.byteLength(arHtml) + "B) & en/index.html (" + Buffer.byteLength(enHtml) + "B)");
 }
 

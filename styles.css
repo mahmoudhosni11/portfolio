@@ -295,14 +295,10 @@ html[lang="en"] .nav-links {
   color: var(--teal-dark);
 }
 
-.btn-outline-dark {
-  border-color: var(--border-strong);
-  color: var(--ink);
-  background: var(--bg-card);
-}
-
-.btn-outline-dark:hover {
-  background: var(--bg-soft);
+.proof-img-wrap:focus-visible,
+.sample-thumb:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
 }
 
 .mobile-menu-btn {
@@ -319,15 +315,15 @@ html[lang="en"] .nav-links {
 .hero {
   background: var(--bg-canvas);
   color: var(--ink);
-  padding-block: 52px 54px;
+  padding-block: 42px 44px;
   border-bottom: 1px solid var(--border);
   transition: background-color 0.24s ease, color 0.2s ease;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.86fr);
-  gap: 44px;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 0.82fr);
+  gap: 38px;
   align-items: center;
 }
 
@@ -393,44 +389,6 @@ html[lang="en"] .nav-links {
   border-radius: 50%;
   background: var(--teal);
   flex-shrink: 0;
-}
-
-.hero-intent-strip {
-  margin-top: 28px;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.intent-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 4px;
-  padding: 13px 16px;
-  border-radius: var(--radius-md);
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
-  transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
-}
-
-.intent-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--teal);
-  box-shadow: var(--shadow-md);
-}
-
-.intent-q {
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--ink-3);
-}
-
-.intent-a {
-  font-size: 0.89rem;
-  font-weight: 700;
-  color: var(--teal-dark);
 }
 
 .hero-portrait-card {
@@ -608,9 +566,9 @@ html[lang="ar"] .eyebrow {
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-sm);
-  overflow: hidden;
+  overflow: clip;
   display: grid;
-  grid-template-columns: minmax(0, 1.04fr) minmax(0, 1.12fr);
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.14fr);
 }
 
 .case-card.is-hidden {
@@ -786,11 +744,20 @@ html[lang="ar"] .stage-label {
   background: var(--bg-visual);
   border-inline-start: 1px solid var(--border);
   padding: 22px;
+  transition: background-color 0.24s ease;
+}
+
+.case-visual-inner {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  justify-content: flex-start;
-  transition: background-color 0.24s ease;
+  gap: 14px;
+}
+
+@media (min-width: 1025px) {
+  .case-visual-inner {
+    position: sticky;
+    top: 86px;
+  }
 }
 
 .proof-tabs {
@@ -835,9 +802,14 @@ html[lang="ar"] .stage-label {
   position: relative;
   border-radius: 9px;
   overflow: hidden;
-  border: 1px solid rgba(23, 29, 27, 0.08);
-  background: #141917;
+  border: 1px solid var(--border-strong);
+  background: #111614;
   cursor: zoom-in;
+}
+
+.proof-img-wrap.is-light {
+  background: #F7F8FA;
+  border-color: rgba(255, 255, 255, 0.16);
 }
 
 .proof-img-wrap img {
@@ -852,6 +824,10 @@ html[lang="ar"] .stage-label {
 
 .proof-img-wrap.is-light img {
   background: #F7F8FA;
+}
+
+html[data-theme="dark"] .proof-img-wrap.is-light img {
+  filter: brightness(0.94) contrast(1.03);
 }
 
 .proof-img-wrap:hover img {
@@ -1017,8 +993,9 @@ html[lang="ar"] .stage-label {
 }
 
 .sample-thumb {
-  height: 260px;
-  background: #141917;
+  aspect-ratio: 4 / 3;
+  height: auto;
+  background: var(--bg-soft);
   overflow: hidden;
   border-bottom: 1px solid var(--border);
   cursor: zoom-in;
@@ -1028,7 +1005,7 @@ html[lang="ar"] .stage-label {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #181A1F;
+  background: transparent;
 }
 
 .sample-body {
@@ -1172,13 +1149,6 @@ html[lang="ar"] .stage-label {
   font-weight: 600;
   color: var(--amber-ink);
   line-height: 1.6;
-}
-
-.service-desc {
-  margin: 0 0 14px;
-  font-size: 0.92rem;
-  color: var(--ink-2);
-  line-height: 1.68;
 }
 
 .service-bullets {
@@ -1689,21 +1659,60 @@ html.reveal-ready .reveal-section.is-visible {
 
 @media (max-width: 767px) {
   .hero {
-    padding-block: 32px 54px;
+    padding-block: 18px 30px;
+  }
+
+  .hero-grid {
+    gap: 16px;
+  }
+
+  .hero-kicker {
+    margin-bottom: 8px;
+    font-size: 0.8rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.58rem, 6.1vw, 2rem);
+    margin-bottom: 10px;
+    line-height: 1.24;
+  }
+
+  .hero-sub {
+    font-size: 0.94rem;
+    margin-bottom: 16px;
+    line-height: 1.56;
+  }
+
+  .hero-cta-row {
+    margin-bottom: 16px;
+    gap: 8px;
+  }
+
+  .hero-meta {
+    gap: 6px 14px;
+    font-size: 0.79rem;
   }
 
   .hero-portrait-card {
-    max-width: 280px;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 76px minmax(0, 1fr);
+    align-items: center;
+    border-radius: var(--radius-md);
   }
 
   .hero-portrait-caption {
-    justify-content: center;
-    text-align: center;
+    border-top: none;
+    padding: 10px 14px;
+    justify-content: flex-start;
+    text-align: start;
   }
 
   .hero-portrait-img {
-    aspect-ratio: 4 / 3;
-    object-position: center 16%;
+    width: 76px;
+    height: 76px;
+    aspect-ratio: 1 / 1;
+    object-position: center 14%;
   }
 
   .theme-label {
@@ -1722,7 +1731,6 @@ html.reveal-ready .reveal-section.is-visible {
   }
 
   .proof-grid,
-  .hero-intent-strip,
   .services-grid,
   .case-metrics-row,
   .bento-slides-grid,
@@ -1789,11 +1797,13 @@ html.reveal-ready .reveal-section.is-visible {
   }
 
   .hero-cta-row {
-    flex-direction: column;
+    flex-wrap: wrap;
   }
 
   .hero-cta-row .btn {
-    width: 100%;
+    flex: 1 1 auto;
+    padding: 10px 14px;
+    font-size: 0.84rem;
   }
 }
 

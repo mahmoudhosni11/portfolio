@@ -18,18 +18,14 @@ const PORTFOLIO = {
     hero: {
       badge: "القاهرة · متاح عن\u00A0بُعد، فريلانس، ودوام كامل",
       titleHtml: 'استراتيجية محتوى السوشيال ميديا <span class="accent">تحوّل حساباتك لاستفسارات شراء.</span>',
-      subHtml: 'أساعد الشركات والمصانع والمشروعات النامية في مصر والخليج على تأسيس حضور رقمي واضح أو تنشيط صفحاتها القائمة. أبدأ من أسئلة عملائك والمنافسين لبناء الخطة أولا، ثم أكتب البوستات وسكريبتات <span class="ltr-num">Reels</span> بالمصرية والخليجية مع تجهيز نصوص العمل الإنجليزية، وبناء مسارات تواصل لواتساب و<span class="ltr-num">Messenger</span>.',
-      primaryCta: "شوف دراسات الحالة",
-      secondaryCta: "نماذج الكتابة والريلز",
+      subHtml: 'أساعد الشركات والمصانع في مصر والخليج على تأسيس صفحاتها من الصفر أو تنشيط الحسابات القائمة لجلب استفسارات شراء، عبر بناء خطة المحتوى أولا ثم كتابة البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات واتساب.',
+      primaryCta: "استعرض دراسات الحالة",
+      secondaryCta: "مراجعة سريعة لحسابك (واتساب) ↗",
+      secondaryHref: "https://wa.me/201140540152",
       meta: [
-        "بناء استراتيجيات لتأسيس الحضور الجديد أو إعادة تنشيط الحسابات القائمة",
-        "خبرة عملية في المصانع B2B، شركات المقاولات، والمشروعات النامية بمصر والخليج",
-        "مرونة العمل: تعيين دوام كامل، تعاقد شهري، أو تنفيذ خطط وحزم سكريبتات بالمشروع"
-      ],
-      intentLinks: [
-        { q: "بتدور على استراتيجية ومحتوى لبيزنس؟", a: "شوف الخدمات ودراسات الحالة ↓", href: "#services" },
-        { q: "مسؤول توظيف (عن بُعد أو دوام كامل)؟", a: "أسلوب الشغل والخبرات والأدوات ↓", href: "#process" },
-        { q: "عاوز تقرأ عينات بالمصري والخليجي؟", a: "نماذج الكتابة الحية ↓", href: "#samples" }
+        "تأسيس استراتيجي من الصفر أو تطوير الحسابات القائمة",
+        "خبرة في المصانع B2B، شركات المقاولات، والمشروعات النامية بمصر والخليج",
+        "مرونة العمل: دوام كامل، تعاقد شهري، أو حزم بالمشروع"
       ],
       portraitName: "محمود حسني عياد",
       portraitTitle: "Content Marketer · Copywriter"
@@ -37,23 +33,23 @@ const PORTFOLIO = {
     proofStrip: [
       {
         num: "1,452",
-        label: "جهة اتصال عضوية عبر Messenger (بصفر إعلانات)",
-        source: "مصنع طيبة جروب TG · من 1 يوليو حتى 14 ديسمبر 2026"
+        label: "جهة اتصال عضوية عبر Messenger (0 إعلانات)",
+        source: "مصنع طيبة جروب · 1 يوليو - 14 ديسمبر 2026"
       },
       {
         num: "463.3K+",
-        label: "مشاهدة عضوية على فيسبوك (من 37 Reel و 28 صورة وألبومات وستوري)",
-        source: "Meta Insights (1 يوليو - 16 ديسمبر 2026) · 198.4K مشاهد"
+        label: "مشاهدة عضوية على فيسبوك (من الصفر تماما)",
+        source: "37 ريل و 28 صورة · 1 يوليو - 16 ديسمبر 2026"
       },
       {
         num: "39x",
-        label: "أعلى في مشاهدات Reels مقابل البوستات الثابتة خلال 14 يوما على Meta (4.6K مقابل 118)",
-        source: "تدقيق @damalmashru في يوليو · من ريلين (97.2% غير متابعين)"
+        label: "مشاهدات Reels أعلى من الثابت (4.6K مقابل 118)",
+        source: "تدقيق 14 يوم على @damalmashru · 97.2% غير متابعين"
       },
       {
         num: "5",
-        label: "حسابات سعودية بنيت استراتيجيتها وخططها في الرياض",
-        source: "DAM، دعم المشروع، الأداء المنتظم، و GeoDrill (قطاعين) + مقترح MAK"
+        label: "حسابات سعودية بنيت استراتيجيتها بالرياض",
+        source: "DAM ودعم المشروع والمنتظم و GeoDrill + MAK"
       }
     ],
     casesHeader: {
@@ -73,11 +69,11 @@ const PORTFOLIO = {
         id: "tiba-group",
         category: "egypt",
         tags: [
-          { text: "تصنيع وتجارة جملة B2B | مصر", style: "teal" },
+          { text: "تصنيع وتجارة جملة B2B | تأسيس من الصفر", style: "teal" },
           { text: "منذ يوليو 2026 (مستمر) | 0 إعلانات", style: "neutral" }
         ],
         title: "مصنع طيبة جروب TG (Tiba Group)",
-        subtitle: "أسسنا حضور المصنع من الصفر وحوّلنا أسئلة التجار المتكررة إلى 1,452 جهة اتصال عضوية على Messenger بصفر جنيه إعلانات.",
+        subtitle: "أنشأنا الصفحات الأربعة للمصنع من الصفر تماما (0 متابعين) وحوّلنا أسئلة التجار إلى 1,452 جهة اتصال عضوية على Messenger.",
         metrics: [
           { val: "1,452", lbl: "جهة اتصال على Messenger (1.5K إجمالي)" },
           { val: "463.3K+", lbl: "مشاهدة عضوية (463,344 · 0 إعلانات)" },
@@ -85,16 +81,16 @@ const PORTFOLIO = {
         ],
         stages: [
           {
-            label: "المشكلة ودوري في المشروع",
-            text: "بدأ المصنع من غير خطة نشر أو نظام يجمع أسئلة التجار في التعليقات عن السعر والعدد الصافي. مسكت الاستراتيجية من أول خطوة: خطط المحتوى، البوستات وسكريبتات Reels، وتنظيم الردود ومراجعة الأرقام؛ وتكامل الشغل مع فريق التصميم في الإخراج البصري ومع مبيعات المصنع في الرد النهائي وإغلاق الطلبات."
+            label: "البداية من الصفر ودوري في المشروع",
+            text: "بدأ المصنع بدون أي صفحات أو متابعين على السوشيال ميديا. أسست الصفحات الأربعة الجديدة من الصفر (Facebook و Instagram و TikTok و LinkedIn)، وتوليت الاستراتيجية والخطط الشهرية وكتابة البوستات وسكريبتات Reels ونظام الردود ومراجعة الأرقام بالتعاون مع فريق التصميم ومبيعات المصنع."
           },
           {
-            label: "الخطة وتنويع المنصات",
-            text: "أنتجت خطط النشر عبر <strong>37 Reels</strong> و<strong>28 صورة فردية</strong> (65 منشورا رئيسيا بالفيد، بجانب <strong>11 ستوري</strong> ومنشورات متعددة الصور والروابط)، ونسقت الهوية البصرية مع فريق التصميم بالتوازي مع إطلاق قنوات TikTok و Instagram و LinkedIn لتغطية باقي نقاط البحث والانتشار."
+            label: "الزاوية التسويقية وبناء الثقة",
+            text: "بدل كلام الترويج المعتاد، بنيت سكريبتات Reels على أكثر 3 اعتراضات تهم التاجر (العدد الصافي بالقطعة، متانة الخامة ضد الكسر، وسرعة الشحن) عبر <strong>37 Reels</strong> و<strong>28 صورة</strong> و<strong>11 ستوري</strong>، مما دفع التفاعل العضوي واكتشاف غير المتابعين."
           },
           {
             label: "النتائج العضوية (1 يوليو حتى 16 ديسمبر 2026)",
-            text: "سجلت Meta Insights إجمالي <strong>463,344 مشاهدة عضوية بالكامل مقابل 0 إعلانات</strong>: منها <strong>344,417</strong> للريلز و<strong>86,770</strong> للصور و<strong>18,719</strong> لألبومات الصور و<strong>7,763</strong> للروابط و<strong>3,493</strong> لباقي الصيغ و<strong>2,163</strong> للستوري، مع <strong>198.4K مشاهد</strong> و<strong>138.7K مشاهدة فوق 3 ثواني</strong> و<strong>1,452 جهة اتصال عضوية</strong> (حتى 14 ديسمبر حسب تحديث لوحة الرسائل). وتصدرت أعلى المنشورات بأرقام <strong>61.7K+</strong> (منها <strong>96.6%</strong> لغير المتابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong> مشاهدة.",
+            text: "سجلت Meta Insights إجمالي <strong>463,344 مشاهدة عضوية مقابل 0 إعلانات</strong> (344,417 للريلز و86,770 للصور و18,719 للصور المتعددة و7,763 للروابط و3,493 لباقي الصيغ و2,163 للستوري)، مع <strong>198.4K مشاهد</strong> و<strong>1,452 جهة اتصال عضوية</strong> (حتى 14 ديسمبر)، وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -107,34 +103,34 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "النتائج (463.3K · 16 ديسمبر)",
+            tab: "النتائج (463.3K)",
             img: "assets/img/tg-results.png",
             light: true,
-            note: "لوحة Meta Results (1 يوليو إلى 16 ديسمبر 2026): 463.3K مشاهدة، 198.4K مشاهد، 9.3K تفاعل، 27.2K زيارة، و 3.5K متابعة."
+            note: "لوحة Meta Results (1 يوليو إلى 16 ديسمبر 2026): 463.3K مشاهدة، 198.4K مشاهد، 9.3K تفاعل، 27.2K زيارة، و 3.5K متابعة من الصفر."
           },
           {
-            tab: "تفصيل العضوي (463,344 · 0 إعلان)",
+            tab: "العضوي (463,344)",
             img: "assets/img/tg-organic.png",
             light: true,
             note: "لوحة Content Overview (1 يوليو إلى 16 ديسمبر 2026): 463,344 مشاهدة عضوية بالكامل مقابل 0 إعلانات، 138.7K مشاهدة 3 ثواني، و 26 يوم 9 ساعات."
           },
           {
-            tab: "جهات اتصال الرسائل (1,452)",
+            tab: "الرسائل (1,452)",
             img: "assets/img/tg-messaging.png",
             light: true,
-            note: "جهات اتصال رسائل عضوية من 1 يوليو حتى 14 ديسمبر 2026 (1,452 عضوي مقابل 0 مدفوع من إجمالي 1.5K جهة اتصال، منها 1,414 جهة جديدة)."
+            note: "جهات اتصال رسائل عضوية (1 يوليو - 14 ديسمبر 2026): 1,452 عضوي مقابل 0 مدفوع (منها 1,414 جهة جديدة)."
           },
           {
-            tab: "توزيع الصيغ (463,344 مشاهدة)",
+            tab: "الصيغ (37 ريل)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "تفصيل المنشورات (37 Reels و 28 صورة و 11 ستوري): 344,417 للريلز و 86,770 للصور و 18,719 للصور المتعددة بإجمالي 463,344 مشاهدة."
+            note: "توزيع 463,344 مشاهدة: 37 Reels (344,417) و 28 صورة (86,770) و 11 ستوري ومنشورات متعددة الصور."
           },
           {
-            tab: "أعلى Reel (61.7K · 96.6%)",
+            tab: "أعلى Reel (96.6%)",
             img: "assets/img/tg-reel1-stats.png",
             light: true,
-            note: "أداء Reel 2 سبتمبر: 61.7K+ مشاهدة، 980 تعليق، و 96.6% وصول لغير المتابعين (وصل إلى 61,732 في جدول المحتوى حتى 16 ديسمبر)."
+            note: "أداء Reel 2 سبتمبر: 61.7K+ مشاهدة، 980 تعليق، و 96.6% وصول لغير المتابعين (61,732 في جدول 16 ديسمبر)."
           }
         ]
       },
@@ -146,24 +142,24 @@ const PORTFOLIO = {
           { text: "منذ نوفمبر 2026 (مستمر حتى 16 ديسمبر)", style: "neutral" }
         ],
         title: "المتحدة للطباعة (United Print)",
-        subtitle: "أعدنا إطلاق صفحة المصنع بخطة 5 قنوات وتوثيق خرائط Google، ووجهت أول Reel ميداني وصل لأصحاب مصانع الملابس وحرك استفسارات واتساب.",
+        subtitle: "نتائج الأسبوع الأول لإعادة تنشيط صفحة مصنع متوقفة، بخطة 5 قنوات وتوثيق Google Business وأول Reel ميداني.",
         metrics: [
-          { val: "1,072", lbl: "مشاهدة لأول Reel (493 مشاهد · 40 مشاركة)" },
-          { val: "2,280", lbl: "مشاهدة آخر 7 أيام (61.9% من Reels)" },
+          { val: "2,280", lbl: "مشاهدات أول أسبوع (61.9% Reels)" },
+          { val: "1,072", lbl: "مشاهدة أول Reel (493 مشاهد · 40 مشاركة)" },
           { val: "33.9%", lbl: "بعمر 35-44 سنة (60.5% من 25 إلى 44)" }
         ],
         stages: [
           {
-            label: "قبل vs بعد ودوري مع المصنع",
-            text: "<strong>قبل:</strong> حساب قائم متوقف التفاعل بدون خطة نشر أو مسار واضح لطلب العينات. <strong>بعد:</strong> بنيت استراتيجية تشمل 3 شرائح عملاء، تقويما شهريا، ومسار 5 قنوات مع تفعيل وتوثيق Google Business، وكتابة السكريبتات ودليل الرد السريع لواتساب وتوجيه تصوير المهندس؛ بينما نفذ مهندس وفريق المطبعة التصوير الفعلي ومتابعة الطلبات مع العملاء."
+            label: "قبل وبعد ودوري مع المصنع",
+            text: "<strong>قبل:</strong> صفحة قائمة متوقفة بدون عرض واضح أو مسار للعينات. <strong>بعد:</strong> أعددت استراتيجية لثلاث شرائح عملاء، تقويما شهريا، توثيق Google Business، خطة 5 قنوات، سكريبتات Reels وتوجيه تصوير المهندس أمام ماكينات 8 هد ياباني، ودليل الرد السريع لواتساب بينما تولى الفريق التصوير والمتابعة."
           },
           {
-            label: "صياغة العرض والتوجيه الميداني",
-            text: "حوّلت وعود المصنع التي يطلبها أصحاب البراندات (عينة مجانية على قماش العميل، تسليم خلال 24 ساعة، كبس حراري مسبق، وضمان تعويض) لسكريبت واضح أمام ماكينات 8 هد ياباني."
+            label: "الزاوية التسويقية لقلب المصانع",
+            text: "عالج أول Reel أبرز أسباب تردد صاحب المصنع عبر 4 ضمانات عملية: عينة مجانية على قماشه، تسليم في 24 ساعة، كبس حراري مسبق يمنع الكششان، وضمان تعويض 100%."
           },
           {
-            label: "نتائج Meta Insights (حتى 15-16 ديسمبر · مستمر)",
-            text: "كسر أول Reel حاجز الألف محققا <strong>1,072 مشاهدة</strong> (<strong>493 مشاهد</strong>، <strong>398</strong> مشاهدة 3 ثواني، <strong>128 تفاعل</strong> منها <strong>40 مشاركة</strong> و<strong>18 تعليق</strong> و<strong>55 نقرة</strong>)، بشريحة <strong>33.9%</strong> بعمر 35-44 سنة و26.6% بعمر 25-34 (<strong>30.4%</strong> لغير المتابعين). وفي آخر 7 أيام (<strong>9 إلى 15 ديسمبر</strong>) سجلت الصفحة <strong>2,280 مشاهدة</strong> (<strong>61.9%</strong> من Reels و<strong>43.8%</strong> لغير المتابعين) مع <strong>459</strong> مشاهدة 3 ثواني، وعلى مدار 28 يوما حققت <strong>159 تفاعل</strong> (<strong>82.0%</strong> من Reels و<strong>56%</strong> من غير المتابعين، بينها <strong>41 مشاركة</strong> و<strong>18 تعليق</strong>) و<strong>3 محادثات رسائل جديدة</strong> مع طلبات العينات على واتساب بدون حملات ممولة.",
+            label: "أرقام الأسبوع الأول (حتى 15-16 ديسمبر · بصفر إعلانات)",
+            text: "وصل أول Reel إلى <strong>1,072 مشاهدة</strong> (398 مشاهدة 3 ثواني و<strong>128 تفاعل</strong> بينها 18 تعليق و55 نقرة و30.4% غير متابعين). وخلال 7 أيام (<strong>9-15 ديسمبر</strong>) حققت الصفحة <strong>2,280 مشاهدة</strong> (<strong>43.8%</strong> غير متابعين)، و<strong>159 تفاعل</strong> في 28 يوم (<strong>82.0%</strong> عبر Reels و<strong>56%</strong> غير متابعين، منها <strong>41 مشاركة</strong> و3 محادثات رسائل جديدة مع استفسارات واتساب).",
             amber: true
           }
         ],
@@ -174,40 +170,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "أداء الريل (1,072 · 33.9%)",
+            tab: "أداء الريل (1,072)",
             img: "assets/img/up-insights.png",
             light: false,
-            note: "رؤى أول Reel على فيسبوك: 1,072 مشاهدة، 493 مشاهد، 128 تفاعل (40 مشاركة و 18 تعليق و 55 نقرة)، 30.4% لغير المتابعين، و 33.9% بعمر 35-44 سنة."
+            note: "رؤى أول Reel: 1,072 مشاهدة، 493 مشاهد، 128 تفاعل (40 مشاركة و 18 تعليق و 55 نقرة)، 30.4% لغير المتابعين، و 33.9% بعمر 35-44 سنة."
           },
           {
-            tab: "آخر 7 أيام (2,280 · 61.9% Reels)",
+            tab: "آخر 7 أيام (2,280)",
             img: "assets/img/up-7days-views.png",
             light: false,
-            note: "مشاهدات الصفحة (9 - 15 ديسمبر 2026): 2,280 مشاهدة، 61.9% منها من مقاطع Reels، و 43.8% لغير المتابعين مع ساعتين و 28 دقيقة وقت مشاهدة."
+            note: "مشاهدات الأسبوع الأول (9 - 15 ديسمبر): 2,280 مشاهدة، 61.9% من Reels، و 43.8% لغير المتابعين."
           },
           {
-            tab: "تفاعلات 28 يوم (41 مشاركة · 82% Reels)",
+            tab: "تفاعل 28 يوم (41 مشاركة)",
             img: "assets/img/up-interactions-28d.png",
             light: false,
-            note: "ملخص التفاعلات (18 نوفمبر - 15 ديسمبر): 159 تفاعل (41 مشاركة و 18 تعليق و 41 إعجاب)، 82.0% عبر Reels و 56% من غير المتابعين."
+            note: "تفاعلات 28 يوم (18 نوفمبر - 15 ديسمبر): 159 تفاعل (41 مشاركة و 18 تعليق)، 82.0% عبر Reels و 56% غير متابعين."
           },
           {
-            tab: "رسائل 7 أيام (3 محادثات)",
-            img: "assets/img/up-7days-overview.png",
-            light: false,
-            note: "نظرة 7 أيام (9 - 15 ديسمبر): 159 تفاعل و 3 محادثات رسائل جديدة مع استفسارات واتساب المباشرة."
-          },
-          {
-            tab: "فيديو الريل وتعليقات المصانع",
+            tab: "تعليقات المصانع (FB)",
             img: "assets/img/up-reel.jpg",
             light: false,
             note: "تفاعل أصحاب مصانع الملابس مع عرض الماكينات والضمان على فيسبوك."
-          },
-          {
-            tab: "خطة 5 قنوات",
-            img: "assets/img/up-channel-funnel.png",
-            light: true,
-            note: "توزيع أدوار 5 قنوات: TikTok و Facebook و Instagram و Google Business و WhatsApp."
           }
         ]
       },
@@ -228,15 +212,15 @@ const PORTFOLIO = {
         stages: [
           {
             label: "التحدي ودوري مع الفريق",
-            text: "أصحاب المشاريع الصناعية والطبية بالرياض يتجاهلون كلام الدعاية العام ويستجيبون للغة المهندسين والأرقام الواضحة. عملت عن بُعد مع فريق DAM على الاستراتيجية، بحث المنافسين، خطط النشر، مسارات Highlights، كتابة النصوص والسكريبتات، وتوجيه الإخراج؛ بينما نفذ فريق التصميم والمونتاج الجانب البصري وتولت الشركات متابعة العملاء."
+            text: "أصحاب المشاريع بالرياض يتفاعلون مع لغة المهندسين والتكلفة الواضحة لا الدعاية العامة. عملت عن بعد مع فريق DAM على الاستراتيجية وبحث المنافسين وخطط النشر والسكريبتات وتوجيه التصوير، بينما نفذ التصميم والمونتاج الجانب البصري."
           },
           {
-            label: "تخطيط قطاعي GeoDrill وحسابات DAM",
-            text: "أعددت خطط النشر لحسابات <strong>دعم الأعمال (DAM)</strong> و<strong>دعم المشروع</strong> (منها 5 مسارات Highlights بإجمالي <strong>24 ستوري</strong>)، و3 خطط شهرية لحساب <strong>الأداء المنتظم</strong>. وفي <strong>GeoDrill</strong> درست البروفايلين العربي والإنجليزي، وجهزت عرضا استراتيجيا من <strong>19 شريحة</strong>، وبنيت بنك محتوى وخططا منفصلة للقطاعين بإجمالي <strong>244 بندا</strong> (<strong>130</strong> للجيوتكنيك و<strong>109</strong> للمقاولات و<strong>5</strong> لتيك توك، بواقع 123 و94 في جدولي النشر)."
+            label: "تخطيط حسابات DAM وقطاعَي GeoDrill",
+            text: "أعددت خطط النشر لحسابات <strong>DAM</strong> و<strong>دعم المشروع</strong> (منها 5 مسارات Highlights بإجمالي <strong>24 ستوري</strong>)، و3 خطط للأداء المنتظم. وفي <strong>GeoDrill</strong> درست البروفايلين العربي والإنجليزي وأعددت عرضا من <strong>19 شريحة</strong> وبنك محتوى منفصل للقطاعين بإجمالي <strong>244 بندا</strong> (130 للجيوتكنيك و109 للمقاولات و5 لتيك توك، بواقع 123 و94 بالجدول)."
           },
           {
-            label: "نتائج تدقيق يوليو (@damalmashru و @almontazem_sa)",
-            text: "خلال <strong>14 يوما من تدقيق يوليو على Meta Insights</strong> لحساب @damalmashru حقق ريلان (<strong>2 Reels</strong>) إجمالي <strong>4.6K مشاهدة</strong> مقابل <strong>118 مشاهدة</strong> للصور الثابتة (فارق <strong>39x</strong> ووصول <strong>97.2% لغير المتابعين</strong>). وبناء على التقرير الشهري لشهر يوليو (<strong>9 منشورات</strong>: 2 Reels و7 بوستات)، ركزنا الخطط اللاحقة على ريلز حوار المهندسين وشرح العقود في @damalmashru و@almontazem_sa.",
+            label: "القرار بعد تدقيق يوليو (Meta Insights)",
+            text: "كشف تدقيق 14 يوما على @damalmashru تفوق ريلين بإجمالي <strong>4.6K مشاهدة</strong> مقابل <strong>118</strong> للصور الثابتة (فارق <strong>39x</strong> و<strong>97.2%</strong> لغير المتابعين) ضمن <strong>9 منشورات</strong> للشهر، فوجهنا الخطط اللاحقة نحو ريلز شرح العقود ومخاطر التنفيذ في @damalmashru و@almontazem_sa.",
             amber: true
           }
         ],
@@ -249,7 +233,7 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "تدقيق يوليو (4.6K مقابل 118)",
+            tab: "تدقيق يوليو (39x)",
             img: "assets/img/dam-july-audit.jpg",
             light: false,
             note: "تدقيق 14 يوما على Meta Insights في يوليو: 4.6K مشاهدة من ريلين مقابل 118 للصور الثابتة (39x إجمالي) مع 97.2% لغير المتابعين."
@@ -261,19 +245,13 @@ const PORTFOLIO = {
             note: "واجهة @damalmashru الرسمية مع مسارات Highlights تغطي المقاولات والتشطيبات الطبية والربط بموقع الشركة."
           },
           {
-            tab: "خطة Highlights (24 ستوري)",
+            tab: "خطة Highlights (24)",
             img: "assets/img/dam-highlights-plan.png",
             light: true,
             note: "تخطيط 5 مسارات Highlights لإنستجرام (24 ستوري مخططة): من نحن، خدماتنا، مشاريعنا، استشارة مجانية، وأنظمة مع استيكرات تفاعلية."
           },
           {
-            tab: "الأداء المنتظم Reels",
-            img: "assets/img/montazem-reels.jpg",
-            light: false,
-            note: "سلسلة ريلز توعوية بالعقود والتكلفة لملاك العقارات والمستثمرين قبل التعاقد."
-          },
-          {
-            tab: "تقرير التأسيس (38 موضوع / DAM)",
+            tab: "تأسيس GeoDrill (38)",
             img: "assets/img/geodrill-report-summary.jpg",
             light: true,
             note: "شريحة ملخص التأسيس تحت هوية مجموعة DAM: 38 موضوع محتوى استراتيجي و 5 أسابيع خطة و 8 قنوات رقمية."
@@ -296,16 +274,16 @@ const PORTFOLIO = {
         ],
         stages: [
           {
-            label: "نطاق المشروع وما تم تسليمه",
-            text: "أُعد العرض والبرزنتيشن وقُدم بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة عند التسليم كخطة عمل استراتيجية؛ وانتهت مهمتي بتسليم العرض المعتمد دون المطالبة بنتائج تنفيذ لاحقة."
+            label: "نطاق المشروع والتسليم",
+            text: "أعددت العرض التقديمي بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة عند التسليم كخارطة عمل استراتيجية، وانتهت مهمتي بالتسليم دون المطالبة بنتائج تنفيذ لاحقة."
           },
           {
-            label: "الفرصة والتموضع",
-            text: "بإرث ممتد منذ 1975 ومستودعات رئيسية ووكالات عالمية مثل <strong>Stora Enso و Hunton و USI</strong>، صُممت الاستراتيجية لفصل مخاطبة المقاولين ومديري المشتريات (<strong>B2B</strong>) عن عملاء الديكور (<strong>MAK Boutique</strong>) عبر بوابة تسعير واضحة."
+            label: "الزاوية التسويقية والتموضع",
+            text: "استثمرنا خبرة التوريد منذ 1975 والوكالات العالمية (<strong>Stora Enso و Hunton و USI</strong>) لفصل رسالة المقاولين والمشتريات (<strong>B2B</strong>) عن مهندسي الديكور (<strong>MAK Boutique</strong>) ببوابة طلب تسعير واضحة."
           },
           {
-            label: "المخرجات المسلمة للعميل",
-            text: "دراسة <strong>5 شرائح مشترين</strong>، تحليل مقارنة مع <strong>5 إلى 8 منافسين</strong>، فصل خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مسار طلب عروض الأسعار، وخارطة تنفيذ <strong>12 أسبوع</strong>.",
+            label: "المخرجات المسلمة",
+            text: "<strong>5 شرائح مشترين</strong>، تحليل <strong>5 إلى 8 منافسين</strong>، خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مسار طلب عروض الأسعار، وخارطة <strong>12 أسبوع</strong>.",
             amber: true
           }
         ],
@@ -336,18 +314,18 @@ const PORTFOLIO = {
     ],
     servicesSection: {
       eyebrow: "الخدمات وطريقة العمل",
-      title: "إزاي أقدر أساعد شركتك أو مشروعك؟",
-      lead: "سواء بتدور على فريلانس بالمشروع أو تعاقد شهري، أو كادر ينضم لفريق التسويق عندك عن بُعد أو بدوام كامل في مصر والخليج.",
+      title: "كيف أساعد شركتك أو مشروعك؟",
+      lead: "متاح للتعاقد بالمشروع أو بنظام شهري، أو للانضمام إلى فريق التسويق بدوام كامل أو عن بعد في مصر والخليج.",
       items: [
         {
           num: "01",
           fit: "تأسيس أو إعادة ترتيب",
           title: "استراتيجية السوشيال ميديا وخطة المحتوى",
-          problem: "لو بتنشر باستمرار من غير استفسارات حقيقية، أو لسه بتبدأ ومحتاج خطة واضحة قبل ما تصرف على التنفيذ.",
+          problem: "تنشر باستمرار دون استفسارات حقيقية، أو تبدأ من الصفر وتحتاج خطة واضحة قبل الإنفاق على التنفيذ.",
           bullets: [
             "تحليل نشاطك، المنافسين، وأسئلة العملاء الفعلية لبناء التموضع",
             "تحديد ركائز المحتوى، دور كل منصة، وتقويم نشر شهري عملي",
-            "مراجعة مؤشرات Meta Insights لتكرار الصيغ اللي بتجيب استفسارات"
+            "مراجعة مؤشرات Meta Insights لتكرار الصيغ الجالبة للاستفسارات"
           ],
           foot: "التعاقد: مشروع تأسيس، باقة شهرية، أو ضمن فريقك"
         },
@@ -355,17 +333,17 @@ const PORTFOLIO = {
           num: "02",
           fit: "باقة محتوى أو إدارة مستمرة",
           title: "كتابة المحتوى، سكريبتات Reels، ومسار الردود",
-          problem: "لو التفاعل سطحي ومحتاج محتوى يقنع صاحب القرار وينقل الاستفسار جاهز لواتساب.",
+          problem: "التفاعل سطحي وتحتاج محتوى يقنع صاحب القرار وينقل الاستفسار جاهزا إلى واتساب.",
           bullets: [
-            "كتابة البوستات والكاروسيل بالمصرية والخليجية (ودعم الإنجليزية عند الحاجة)",
-            "كتابة سكريبتات Reels وتوجيه التصوير الميداني لإبراز شغلك الحقيقي",
+            "كتابة البوستات والكاروسيل بالمصرية والخليجية ودعم الإنجليزية عند الحاجة",
+            "كتابة سكريبتات Reels وتوجيه التصوير الميداني لإبراز عملك الحقيقي",
             "صياغة الهوكات والنصوص الإعلانية (Ad Copy) مع سكريبتات رد سريعة لواتساب"
           ],
-          foot: "التعاقد: حزم سكريبتات، إدارة محتوى شهرية، أو ريموت"
+          foot: "التعاقد: حزم سكريبتات، إدارة محتوى شهرية، أو عن بعد"
         }
       ],
-      ctaNote: "محتاج خطة واضحة أو حد يمسك المحتوى ويجيبلك استفسارات جادة؟",
-      ctaBtn: "ابعتلي تفاصيل مشروعك على واتساب",
+      ctaNote: "الخطوة الأولى: ابعت رابط صفحتك ونبدأ بمراجعة سريعة خلال 48 ساعة تحدد الفرص قبل أي التزام.",
+      ctaBtn: "اطلب مراجعة مجانية على واتساب",
       ctaUrl: "https://wa.me/201140540152",
       ctaSecondary: "تحميل السيرة الذاتية (PDF)",
       ctaSecondaryUrl: "assets/Mahmoud-Hosni-Ayad-CV.pdf"
@@ -460,40 +438,40 @@ const PORTFOLIO = {
     ],
     processHeader: {
       eyebrow: "أسلوب الشغل",
-      title: "إزاي ببني استراتيجية الحساب قبل أول قطعة محتوى",
-      lead: "ببدأ من أسئلة العملاء وتحليل السوق لبناء الخطة أولا، ومنها بيطلع المحتوى اللي يجيب استفسارات جادة."
+      title: "كيف أبني استراتيجية الحساب قبل أول قطعة محتوى",
+      lead: "أبدأ من أسئلة العملاء وتحليل السوق لبناء الخطة أولا، ومنها يخرج المحتوى الذي يحرك الاستفسارات الجادة."
     },
     processSteps: [
       {
         num: "01",
         title: "من أسئلة العملاء لبناء الاستراتيجية",
-        text: "أقرأ تعليقات السوق، رسائل العملاء، والمنافسين لوضع استراتيجية السوشيال ميديا، ركائز المحتوى، وخطة المنصات للتأسيس الجديد أو لتطوير حساب قائم."
+        text: "أقرأ تعليقات السوق ورسائل العملاء والمنافسين لوضع استراتيجية السوشيال ميديا وركائز المحتوى وخطة المنصات للتأسيس الجديد أو لتطوير حساب قائم."
       },
       {
         num: "02",
         title: "إنتاج المحتوى وتوجيه التصوير",
-        text: "على أساس الاستراتيجية أكتب البوستات، الكاروسيل، وسكريبتات Reels بالمصرية والخليجية أساسا مع دعم الإنجليزية، وتوجيه التصوير وتنسيق التنفيذ البصري مع فريق التصميم."
+        text: "انطلاقا من الاستراتيجية أكتب البوستات والكاروسيل وسكريبتات Reels بالمصرية والخليجية مع دعم الإنجليزية، وأوجه التصوير الميداني مع فريق التصميم."
       },
       {
         num: "03",
         title: "مسار الاستفسارات والمتابعة بالأرقام",
-        text: "أربط التعليقات والمحتوى بمسارات واتساب و Messenger و Google Business، وأراجع مؤشرات Meta Insights لمتابعة تطور الأداء وتكرار الصيغ اللي بتجيب استفسارات واضحة."
+        text: "أربط التعليقات والمحتوى بمسارات واتساب و Messenger و Google Business، وأراجع مؤشرات Meta Insights بانتظام لتكرار الصيغ الجالبة للاستفسارات."
       }
     ],
     collab: {
-      head: "إزاي نقدر نشتغل مع بعض؟",
+      head: "كيف أنضم إلى فريقك أو أدير مشروعك؟",
       items: [
         {
-          title: "استلام خطة المحتوى أو العمل مع فريقك",
-          text: "أقدر أستلم إدارة المحتوى من التخطيط والكتابة وتوجيه التصوير إلى ضبط الردود والتقارير، أو أشتغل فريلانس بالمشروع أو ضمن فريق تسويق، دوام كامل أو عن بُعد."
+          title: "استلام خطة المحتوى أو العمل ضمن فريقك",
+          text: "أستلم دورة المحتوى كاملة من التخطيط والكتابة وتوجيه التصوير إلى ضبط الردود والتقارير، سواء بنظام المشروع أو باقة شهرية أو دوام كامل وعن بعد."
         },
         {
-          title: "تأسيس الحسابات الجديدة وتطوير القائم",
-          text: "أسست استراتيجيات وخطط محتوى جديدة لحسابات في بدايتها (زي طيبة جروب ودعم المشروع و GeoDrill)، وطورت صفحات قائمة (زي المتحدة للطباعة ومقترح MAK)، بجانب خبرة بيع مباشر سابقة (116% تارجت في Imtenan)."
+          title: "تأسيس الحسابات الجديدة وتنشيط القائم",
+          text: "أنشأت استراتيجيات وخطط محتوى من الصفر (مثل طيبة جروب ودعم المشروع و GeoDrill)، وأعدت تنشيط صفحات قائمة (مثل المتحدة للطباعة ومقترح MAK)، مدعوما بخبرة بيع مباشر سابقة (116% تارجت في Imtenan)."
         },
         {
           title: "العربية، الإنجليزية، و Ad Copy",
-          text: "أكتب البوستات وسكريبتات Reels بالمصرية والخليجية، مع تجهيز نصوص العمل والتعليق الصوتي بالإنجليزية، بالإضافة لكتابة نصوص الإعلانات والهوكات (Meta Ads Copy & Hooks)."
+          text: "أكتب البوستات وسكريبتات Reels بالمصرية والخليجية، مع تجهيز نصوص العمل والتعليق الصوتي بالإنجليزية، إضافة إلى صياغة نصوص الإعلانات والهوكات (Meta Ads Copy & Hooks)."
         }
       ]
     },
@@ -505,12 +483,12 @@ const PORTFOLIO = {
       "Comment-to-DM & WhatsApp Flows",
       "Meta Business Suite & Google Business",
       "Meta Ads Copy & Hooks",
-      "Arabic & Business English (B1+) Workflows",
+      "Arabic Copy & Business English Workflows",
       "KPI Reporting & Monthly Calendars"
     ],
     cta: {
-      title: "جاهز أبدأ مع فريقك أو على مشروعك",
-      desc: "بتدور على Content Marketing Specialist في فريقك (حضوري أو عن بُعد)، أو حد يمسك لك الاستراتيجية والمحتوى فريلانس بالمشروع أو بتعاقد شهري؟ ابعت لي رابط صفحتك أو تفاصيل الوظيفة على واتساب ونبدأ بمراجعة سريعة تحدد أول خطوة.",
+      title: "جاهز للعمل مع فريقك أو على مشروعك",
+      desc: "تبحث عن Content Marketing Specialist بدوام كامل أو عن بعد، أو تتعاقد على خطة ومحتوى لمشروعك؟ ابعت رابط صفحتك أو ملخص الوظيفة على واتساب ونبدأ بمراجعة سريعة مجانية خلال 48 ساعة قبل أي التزام.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -543,18 +521,14 @@ const PORTFOLIO = {
     hero: {
       badge: "Cairo · Available for remote, freelance & full-time roles",
       titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
-      subHtml: 'I help B2B firms, factories, and growing businesses across Egypt and the GCC build clear positioning from scratch or turn quiet social pages into steady buyer inquiries. Starting from real customer questions, I map the strategy first, then write Egyptian &amp; Gulf Arabic copy, <span class="ltr-num">Reel</span> scripts, English business copy, and WhatsApp reply flows.',
-      primaryCta: "See the case studies",
-      secondaryCta: "Writing samples & Reels",
+      subHtml: 'I help B2B firms and factories across Egypt and the GCC launch social pages from zero or turn quiet accounts into steady buyer inquiries through strategy-first planning, <span class="ltr-num">Reel</span> scripts, and WhatsApp flows.',
+      primaryCta: "Case Studies & Results",
+      secondaryCta: "Free 48h Page Review ↗",
+      secondaryHref: "https://wa.me/201140540152",
       meta: [
-        "Strategy-first setup for new launches and established pages needing traction",
-        "Hands-on experience across B2B factories, contracting firms, and growing businesses in Egypt & GCC",
-        "Flexible engagement: full-time roles, monthly retainers, or project-based sprints"
-      ],
-      intentLinks: [
-        { q: "Need a content strategy or Reel scripts?", a: "See Services & Results ↓", href: "#services" },
-        { q: "Hiring full-time or remote for your team?", a: "View Process & Tools ↓", href: "#process" },
-        { q: "Want to inspect real Arabic B2B copy?", a: "Jump to Writing Samples ↓", href: "#samples" }
+        "Strategy-first setup from zero or turnarounds for quiet accounts",
+        "Hands-on across B2B factories, contracting firms, and growing businesses",
+        "Flexible engagement: full-time, monthly retainer, or project sprints"
       ],
       portraitName: "Mahmoud Hosni Ayad",
       portraitTitle: "Content Marketer · Copywriter"
@@ -562,23 +536,23 @@ const PORTFOLIO = {
     proofStrip: [
       {
         num: "1,452",
-        label: "Organic Messenger contacts generated ($0 ad spend)",
-        source: "Tiba Group TG · Jul 1 through Dec 14, 2026"
+        label: "Organic Messenger contacts ($0 ads)",
+        source: "Tiba Group TG · Jul 1 - Dec 14, 2026"
       },
       {
         num: "463.3K+",
-        label: "Organic Facebook views (across 37 Reels, 28 Photos, albums & stories)",
-        source: "Meta Insights (Jul 1 - Dec 16, 2026) · 198.4K viewers"
+        label: "Organic Facebook views built from zero",
+        source: "37 Reels & 28 Photos · Jul 1 - Dec 16, 2026"
       },
       {
         num: "39x",
-        label: "More Reel views than static posts over 14 days on Meta (4.6K vs. 118)",
-        source: "@damalmashru July audit · from 2 Reels · 97.2% non-followers"
+        label: "More Reel views vs. static (4.6K vs. 118)",
+        source: "14d audit on @damalmashru · 97.2% non-followers"
       },
       {
         num: "5",
-        label: "Saudi accounts strategized & planned in Riyadh",
-        source: "DAM, Dam Almashru, Al Montazem & GeoDrill (dual track) + MAK deck"
+        label: "Saudi B2B accounts strategized in Riyadh",
+        source: "DAM, Dam Almashru, Al Montazem, GeoDrill + MAK"
       }
     ],
     casesHeader: {
@@ -598,11 +572,11 @@ const PORTFOLIO = {
         id: "tiba-group",
         category: "egypt",
         tags: [
-          { text: "B2B Manufacturing & Wholesale | Egypt", style: "teal" },
+          { text: "B2B Manufacturing & Wholesale | Built From Zero", style: "teal" },
           { text: "Since Jul 2026 (Ongoing) | $0 Ad Spend", style: "neutral" }
         ],
         title: "Tiba Group TG (Plastic Toy Factory)",
-        subtitle: "Built the factory's social presence from scratch and turned recurring wholesale questions into 1,452 organic Messenger contacts on $0 ad spend.",
+        subtitle: "Built all 4 factory channels completely from zero followers and turned buyer questions into 1,452 organic Messenger contacts on $0 ads.",
         metrics: [
           { val: "1,452", lbl: "Organic Messenger Contacts (1.5K Total)" },
           { val: "463.3K+", lbl: "Organic Page Views (463,344 · $0 Ads)" },
@@ -610,16 +584,16 @@ const PORTFOLIO = {
         ],
         stages: [
           {
-            label: "The Problem & My Role",
-            text: "The factory had no publishing calendar or clear way to turn recurring comment questions about unit count and price into buyer chats. I led content strategy, monthly planning, Egyptian Arabic copy, Reel scripts, comment workflows, and KPI tracking, working alongside designers on visual identity while factory sales closed orders."
+            label: "Launch From Zero & My Role",
+            text: "The factory had zero prior social accounts or followers. I launched all 4 brand-new pages from scratch (Facebook, Instagram, TikTok, LinkedIn), owning strategy, calendars, copy, Reel scripts, comment workflows, and KPI reviews alongside designers and sales."
           },
           {
-            label: "Strategy & Channel Execution",
-            text: "Planned and shipped <strong>37 Reels</strong> and <strong>28 single Photos</strong> (65 core feed posts, alongside <strong>11 Stories</strong>, multi-photo posts, and links) while launching TikTok, Instagram, and LinkedIn profiles to cover search and discovery."
+            label: "The Angle That Drove Organic Reach",
+            text: "Instead of generic promo posts, scripts hit wholesalers' top three buying doubts (exact ball count, durability against cracking, and fast delivery) across <strong>37 Reels</strong>, <strong>28 Photos</strong>, and <strong>11 Stories</strong>."
           },
           {
             label: "Verified Organic Results (Jul 1 through Dec 16, 2026)",
-            text: "Meta Insights logged <strong>463,344 organic views ($0 ads)</strong>: <strong>344,417</strong> from Reels, <strong>86,770</strong> from Photos, <strong>18,719</strong> multi-photo albums, <strong>7,763</strong> links, <strong>3,493</strong> others, and <strong>2,163</strong> across 11 Stories, reaching <strong>198.4K viewers</strong> with <strong>138.7K 3-second views</strong> and <strong>1,452 organic Messenger contacts</strong> (through Dec 14 per Messaging Insights). Top posts hit <strong>61.7K+</strong> (verified <strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+ views</strong>.",
+            text: "Meta Insights logged <strong>463,344 organic views ($0 ads)</strong>: <strong>344,417</strong> Reels, <strong>86,770</strong> Photos, <strong>18,719</strong> multi-photo, <strong>7,763</strong> links, <strong>3,493</strong> others, and <strong>2,163</strong> Stories, reaching <strong>198.4K viewers</strong> and <strong>1,452 organic Messenger contacts</strong> (through Dec 14). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -632,31 +606,31 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "Results (463.3K · Dec 16)",
+            tab: "Results (463.3K)",
             img: "assets/img/tg-results.png",
             light: true,
-            note: "Meta Results (Jul 1 - Dec 16, 2026): 463.3K views, 198.4K viewers, 9.3K interactions, 27.2K visits, and 3.5K follows."
+            note: "Meta Results (Jul 1 - Dec 16, 2026): 463.3K views, 198.4K viewers, 9.3K interactions, 27.2K visits, and 3.5K follows built from zero."
           },
           {
-            tab: "Organic Breakdown (463,344 · $0)",
+            tab: "Organic (463,344)",
             img: "assets/img/tg-organic.png",
             light: true,
             note: "Meta Content Overview (Jul 1 - Dec 16, 2026): 463,344 organic views vs. 0 from ads, 138.7K 3-second views, and 26d 9h watch time."
           },
           {
-            tab: "Messaging Contacts (1,452)",
+            tab: "Messaging (1,452)",
             img: "assets/img/tg-messaging.png",
             light: true,
-            note: "Organic Messenger contacts (Jul 1 - Dec 14, 2026): 1,452 organic vs. 0 paid out of 1.5K total contacts (1,414 new)."
+            note: "Organic Messenger contacts (Jul 1 - Dec 14, 2026): 1,452 organic vs. 0 paid (1,414 new)."
           },
           {
-            tab: "Formats (463,344 Total Views)",
+            tab: "Formats (37 Reels)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "Meta Top content formats (37 Reels, 28 Photos, 11 Stories): 344,417 Reel views, 86,770 Photo views, and 18,719 multi-photo totaling 463,344 views."
+            note: "Format split for 463,344 views: 37 Reels (344,417), 28 Photos (86,770), multi-photo, and 11 Stories."
           },
           {
-            tab: "Top Reel (61.7K · 96.6%)",
+            tab: "Top Reel (96.6%)",
             img: "assets/img/tg-reel1-stats.png",
             light: true,
             note: "Sep 2 Reel: 61.7K+ views, 980 comments, and 96.6% non-follower discovery (61,732 in Dec 16 table)."
@@ -671,24 +645,24 @@ const PORTFOLIO = {
           { text: "Since Nov 2026 (Through Dec 16)", style: "neutral" }
         ],
         title: "United Print (Sublimation Printing Factory)",
-        subtitle: "Relaunched an inactive factory page with a 5-channel plan, verified Google Business setup, and on-site Reel #1 reaching garment factory owners.",
+        subtitle: "Week-one relaunch traction on an idle sublimation factory page via a 5-channel plan, verified Google Business setup, and press-floor Reels.",
         metrics: [
+          { val: "2,280", lbl: "Week-One 7d Views (61.9% Reels)" },
           { val: "1,072", lbl: "Launch Reel #1 Views (493 Viewers · 40 Shares)" },
-          { val: "2,280", lbl: "Last 7 Days Views (61.9% from Reels)" },
           { val: "33.9%", lbl: "Aged 35-44 (60.5% Core Ages 25-44)" }
         ],
         stages: [
           {
             label: "Before & After + Team Role",
-            text: "<strong>Before:</strong> Existing page sitting idle with no clear sample hook or publishing system. <strong>After:</strong> Built a 3-segment strategy, monthly calendar, 5-channel rollout, verified Google Business Profile, on-site Reel scripts, shoot direction, and WhatsApp reply guides while the factory engineer and team handled filming and order follow-up."
+            text: "<strong>Before:</strong> Idle page with no clear offer or workflow. <strong>After:</strong> Built a 3-segment strategy, calendar, verified Google Business setup, 5-channel plan, on-site Reel scripts beside 8-head presses, and WhatsApp reply guides while the factory team handled filming."
           },
           {
-            label: "Offer Framing & Shoot Direction",
-            text: "Turned core buyer assurances (free test print on client fabric, 24h turnaround on 8-head Japanese presses, pre-shrink check, and 100% defect guarantee) into Reel #1 right on the press floor."
+            label: "The Buyer Risk-Reversal Angle",
+            text: "Reel #1 addressed factory owners' top four switching objections: free sample on their fabric, 24h turnaround, pre-shrink pressing, and a 100% defect guarantee."
           },
           {
-            label: "Meta Insights Traction (Through Dec 15-16 · Ongoing)",
-            text: "Launch Reel #1 passed 1,000 views with <strong>1,072 views</strong> (<strong>493 viewers</strong>, <strong>398</strong> 3-second views, and <strong>128 interactions</strong> including <strong>40 shares</strong>, <strong>18 comments</strong>, and <strong>55 clicks</strong>), reaching <strong>33.9% viewers aged 35-44</strong> and 26.6% aged 25-34 (<strong>30.4%</strong> non-followers). In the last 7 days (<strong>Dec 9 - 15</strong>), the page recorded <strong>2,280 views</strong> (<strong>61.9%</strong> from Reels and <strong>43.8%</strong> non-followers) with <strong>459</strong> 3-second views. Over 28 days it logged <strong>159 interactions</strong> (<strong>82.0%</strong> via Reels and <strong>56%</strong> non-followers, including <strong>41 shares</strong> and <strong>18 comments</strong>) plus <strong>3 new messaging chats</strong> and direct WhatsApp inquiries on $0 initial ads.",
+            label: "Week-One Relaunch Numbers (Through Dec 15-16 · $0 Ads)",
+            text: "Reel #1 hit <strong>1,072 views</strong> (398 3s views, <strong>128 interactions</strong>: 18 comments, 55 clicks; 30.4% non-followers). In week one (<strong>Dec 9 - 15</strong>), page views reached <strong>2,280</strong> (<strong>43.8%</strong> non-followers), with <strong>159 28d interactions</strong> (<strong>82.0%</strong> via Reels, <strong>56%</strong> non-followers, <strong>41 shares</strong>, 3 new chats) and inbound WhatsApp sample leads.",
             amber: true
           }
         ],
@@ -699,40 +673,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "Reel #1 (1,072 · 33.9%)",
+            tab: "Reel #1 (1,072)",
             img: "assets/img/up-insights.png",
             light: false,
             note: "Reel #1 Meta Insights: 1,072 views, 493 viewers, 128 interactions (40 shares, 18 comments, 55 clicks), 30.4% non-followers, and 33.9% aged 35-44."
           },
           {
-            tab: "7d Views (2,280 · 61.9% Reels)",
+            tab: "Last 7d (2,280)",
             img: "assets/img/up-7days-views.png",
             light: false,
-            note: "Dec 9 - 15 views: 2,280 views, 61.9% from Reels, and 43.8% non-followers with 2h 28m watch time."
+            note: "Week-one Dec 9 - 15 views: 2,280 views, 61.9% from Reels, and 43.8% non-followers."
           },
           {
-            tab: "28d Shares (41 · 82% Reels)",
+            tab: "28d Shares (41)",
             img: "assets/img/up-interactions-28d.png",
             light: false,
-            note: "28-day interactions (Nov 18 - Dec 15): 159 total actions (41 shares, 18 comments, 41 reactions), 82.0% driven by Reels and 56% non-followers."
+            note: "28-day interactions (Nov 18 - Dec 15): 159 actions (41 shares, 18 comments), 82.0% via Reels and 56% non-followers."
           },
           {
-            tab: "7d Chats (3 New)",
-            img: "assets/img/up-7days-overview.png",
-            light: false,
-            note: "Dec 9 - 15 Overview: 159 interactions and 3 new messaging conversations alongside WhatsApp inquiries."
-          },
-          {
-            tab: "Factory Comments (FB)",
+            tab: "Factory Comments",
             img: "assets/img/up-reel.jpg",
             light: false,
-            note: "Apparel factory owners engaging and asking questions in Reel #1 Facebook comments."
-          },
-          {
-            tab: "5-Channel Plan",
-            img: "assets/img/up-channel-funnel.png",
-            light: true,
-            note: "5-channel role split: TikTok, Facebook, Instagram, Google Business, and WhatsApp."
+            note: "Apparel factory owners engaging in Reel #1 Facebook comments."
           }
         ]
       },
@@ -753,15 +715,15 @@ const PORTFOLIO = {
         stages: [
           {
             label: "Challenge & Collaboration",
-            text: "Contracting and engineering clients in Riyadh ignore ad fluff and trust practical numbers and contract clarity. Working remotely with DAM's team, I handled strategy, competitor audits, calendars, IG Highlights, copy, Reel scripts, and shoot direction while designers and editors executed visuals."
+            text: "Contracting buyers in Riyadh ignore vague promos and trust engineering math and contract clarity. Working remotely with DAM, I owned strategy, competitor research, calendars, Highlights, copy, and Reel scripts while designers executed visuals."
           },
           {
-            label: "Dual-Track Content Architecture (DAM & GeoDrill)",
-            text: "Built publishing plans for <strong>DAM Business</strong>, <strong>@damalmashru</strong> (5 Highlights totaling <strong>24 planned stories</strong>), and 3 monthly plans for <strong>@almontazem_sa</strong>. For <strong>GeoDrill</strong>, I audited bilingual (AR/EN) profiles, prepared a <strong>19-slide deck</strong>, and structured <strong>244 planned content items</strong> across Geotech (130 bank / 123 calendar), Contracting (109 bank / 94 calendar), and 5 shared TikToks to power both division launches."
+            label: "Dual-Track Structure (DAM & GeoDrill)",
+            text: "Built plans for <strong>DAM Business</strong>, <strong>@damalmashru</strong> (5 Highlights · <strong>24 planned stories</strong>), and 3 monthly calendars for <strong>@almontazem_sa</strong>. For <strong>GeoDrill</strong>, I audited AR/EN profiles, built a <strong>19-slide deck</strong>, and split <strong>244 planned items</strong> across Geotech (130 bank / 123 plan), Contracting (109 / 94), and 5 shared TikToks."
           },
           {
-            label: "July Audit Findings (@damalmashru & @almontazem_sa)",
-            text: "Over <strong>14 days in July on Meta Insights</strong> for @damalmashru, <strong>2 Reels brought 4.6K views</strong> versus <strong>118 views</strong> from static posts (<strong>39x total difference</strong>, <strong>97.2% non-followers</strong>). With the full-month July report logging <strong>9 published posts (2 Reels + 7 posts)</strong>, we shifted upcoming calendars toward on-site engineer Reels and contract-check videos across @damalmashru and @almontazem_sa.",
+            label: "Strategic Shift From July Meta Audit",
+            text: "A 14-day @damalmashru Meta audit showed <strong>2 Reels brought 4.6K views vs. 118</strong> for static posts (<strong>39x</strong>, <strong>97.2% non-followers</strong>) across July's <strong>9 posts</strong>, pivoting subsequent plans to engineer dialogue and contract-check Reels.",
             amber: true
           }
         ],
@@ -774,7 +736,7 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
-            tab: "July Audit (4.6K vs. 118)",
+            tab: "July Audit (39x)",
             img: "assets/img/dam-july-audit.jpg",
             light: false,
             note: "14-day July Meta Insights: 4.6K views from 2 Reels vs. 118 static post views (39x aggregate difference) with 97.2% non-followers."
@@ -786,19 +748,13 @@ const PORTFOLIO = {
             note: "@damalmashru Instagram profile with Highlights linking construction and medical fit-out work to the website."
           },
           {
-            tab: "IG Highlights (24 Stories)",
+            tab: "IG Highlights (24)",
             img: "assets/img/dam-highlights-plan.png",
             light: true,
             note: "5 profile Highlight tracks (24 planned stories across About, Services, Projects, Consult, Systems) with interactive polls."
           },
           {
-            tab: "Al Montazem Reels",
-            img: "assets/img/montazem-reels.jpg",
-            light: false,
-            note: "@almontazem_sa Reels explaining build costs and contract checks for private homeowners and investors."
-          },
-          {
-            tab: "Launch Report (38 Topics / DAM)",
+            tab: "GeoDrill Setup (38)",
             img: "assets/img/geodrill-report-summary.jpg",
             light: true,
             note: "DAM-branded summary slide covering 38 initial strategic topics, 5-week launch plan, and 8 digital channels."
@@ -889,8 +845,8 @@ const PORTFOLIO = {
           foot: "Engagement: Script/copy packages, ongoing monthly care, or remote role"
         }
       ],
-      ctaNote: "Ready to organize your content plan or bring a strategist onto your team?",
-      ctaBtn: "Send your project brief on WhatsApp",
+      ctaNote: "Next step: Send your page link on WhatsApp for a free 48-hour account review highlighting clear gaps before any commitment.",
+      ctaBtn: "Request Free 48h Page Review",
       ctaUrl: "https://wa.me/201140540152",
       ctaSecondary: "Download Full CV (PDF)",
       ctaSecondaryUrl: "assets/Mahmoud-Hosni-Ayad-CV.pdf"
@@ -1030,12 +986,12 @@ const PORTFOLIO = {
       "Comment-to-DM & WhatsApp Flows",
       "Meta Business Suite & Google Business",
       "Meta Ads Copy & Hooks",
-      "Arabic & Business English (B1+) Workflows",
+      "Arabic Copy & Business English Workflows",
       "KPI Reporting & Monthly Calendars"
     ],
     cta: {
       title: "Ready to start with your team or on your project",
-      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or need a freelancer for project sprints or monthly strategy management? Send your page link or role brief on WhatsApp to start with a quick account review.",
+      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or looking for a project/retainer strategist? Send your page link or brief on WhatsApp to start with a free 48-hour account review before any commitment.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -1072,7 +1028,7 @@ function renderProofStageInner(c, idx, t, assetPrefix, swapping) {
   const active = c.proofs[idx];
   const imgSrc = withPrefix(assetPrefix, active.img);
   return `
-            <div class="proof-img-wrap ${active.light ? "is-light" : ""}" data-zoom-src="${imgSrc}" data-zoom-case="${c.id}" data-zoom-idx="${idx}" data-zoom-title="${escAttr(c.title + " | " + active.tab)}" data-zoom-note="${escAttr(active.note)}">
+            <div class="proof-img-wrap ${active.light ? "is-light" : ""}" role="button" tabindex="0" aria-label="${escAttr(t.casesHeader.zoomHint + ": " + active.tab)}" data-zoom-src="${imgSrc}" data-zoom-case="${c.id}" data-zoom-idx="${idx}" data-zoom-title="${escAttr(c.title + " | " + active.tab)}" data-zoom-note="${escAttr(active.note)}">
               <img class="${swapping ? "is-swapping" : ""}" src="${imgSrc}" alt="${escAttr(c.title + " - " + active.tab)}" loading="lazy" />
               <span class="zoom-hint">${t.casesHeader.zoomHint}</span>
             </div>
@@ -1088,14 +1044,6 @@ function buildSectionMarkup(lang, assetPrefix, currentFilter, proofIndices) {
 
   const heroMetaHtml = t.hero.meta
     .map(item => `<span class="hero-meta-item">${item}</span>`)
-    .join("");
-
-  const heroIntentHtml = t.hero.intentLinks
-    .map(it => `
-      <a class="intent-card" href="${it.href}">
-        <span class="intent-q">${it.q}</span>
-        <span class="intent-a">${it.a}</span>
-      </a>`)
     .join("");
 
   const proofGridHtml = t.proofStrip
@@ -1151,8 +1099,10 @@ function buildSectionMarkup(lang, assetPrefix, currentFilter, proofIndices) {
 
       visualHtml = `
         <div class="case-visual">
-          <div class="proof-tabs">${tabsHtml}</div>
-          <div class="proof-stage">${renderProofStageInner(c, idx, t, assetPrefix, false)}
+          <div class="case-visual-inner">
+            <div class="proof-tabs">${tabsHtml}</div>
+            <div class="proof-stage">${renderProofStageInner(c, idx, t, assetPrefix, false)}
+            </div>
           </div>
         </div>`;
     }
@@ -1233,7 +1183,7 @@ function buildSectionMarkup(lang, assetPrefix, currentFilter, proofIndices) {
     const sImg = withPrefix(assetPrefix, s.img);
     return `
       <article class="sample-card">
-        <div class="sample-thumb" data-zoom-src="${sImg}" data-zoom-title="${escAttr(s.imgTitle)}" data-zoom-note="${escAttr(s.tag)}">
+        <div class="sample-thumb" role="button" tabindex="0" aria-label="${escAttr(t.casesHeader.zoomHint + ": " + s.imgTitle)}" data-zoom-src="${sImg}" data-zoom-title="${escAttr(s.imgTitle)}" data-zoom-note="${escAttr(s.tag)}">
           <img src="${sImg}" alt="${escAttr(s.imgTitle)}" loading="lazy" />
         </div>
         <div class="sample-body">
@@ -1286,7 +1236,6 @@ function buildSectionMarkup(lang, assetPrefix, currentFilter, proofIndices) {
 
   return {
     heroMetaHtml,
-    heroIntentHtml,
     proofGridHtml,
     caseFiltersHtml,
     casesStackHtml,
@@ -1398,7 +1347,7 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     scopeEl.querySelectorAll("[data-zoom-src]").forEach(el => {
       if (el.dataset.zoomBound === "1") return;
       el.dataset.zoomBound = "1";
-      el.addEventListener("click", () => {
+      const openZoom = () => {
         updateLightboxView(
           el.dataset.zoomSrc,
           el.dataset.zoomTitle,
@@ -1406,6 +1355,13 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
           el.dataset.zoomCase || null,
           el.dataset.zoomIdx ? Number(el.dataset.zoomIdx) : 0
         );
+      };
+      el.addEventListener("click", openZoom);
+      el.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openZoom();
+        }
       });
     });
   }
@@ -1469,7 +1425,6 @@ if (typeof window !== "undefined" && typeof document !== "undefined") {
     document.getElementById("heroTitle").innerHTML = t.hero.titleHtml;
     document.getElementById("heroSub").innerHTML = t.hero.subHtml;
     document.getElementById("heroMeta").innerHTML = parts.heroMetaHtml;
-    document.getElementById("heroIntentStrip").innerHTML = parts.heroIntentHtml;
     document.getElementById("proofGrid").innerHTML = parts.proofGridHtml;
     document.getElementById("caseFilters").innerHTML = parts.caseFiltersHtml;
     document.getElementById("casesStack").innerHTML = parts.casesStackHtml;
