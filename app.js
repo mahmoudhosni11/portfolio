@@ -20,7 +20,7 @@ const PORTFOLIO = {
       titleHtml: 'استراتيجية محتوى السوشيال ميديا <span class="accent">تحوّل حساباتك لاستفسارات شراء.</span>',
       subHtml: 'أساعد الشركات والمصانع في مصر والخليج على تأسيس صفحاتها من الصفر أو تنشيط الحسابات القائمة لجلب استفسارات شراء، عبر بناء خطة المحتوى أولا ثم كتابة البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات واتساب.',
       primaryCta: "استعرض دراسات الحالة",
-      secondaryCta: "مراجعة سريعة لحسابك (واتساب) ↗",
+      secondaryCta: "تواصل لمشروع أو وظيفة ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
         "تأسيس استراتيجي من الصفر أو تطوير الحسابات القائمة",
@@ -523,7 +523,7 @@ const PORTFOLIO = {
       titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
       subHtml: 'I help B2B firms and factories across Egypt and the GCC launch social pages from zero or turn quiet accounts into steady buyer inquiries through strategy-first planning, <span class="ltr-num">Reel</span> scripts, and WhatsApp flows.',
       primaryCta: "Case Studies & Results",
-      secondaryCta: "Free 48h Page Review ↗",
+      secondaryCta: "Discuss a Project or Role ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
         "Strategy-first setup from zero or turnarounds for quiet accounts",
