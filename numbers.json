@@ -1,0 +1,117 @@
+{
+  "lastVerified": "2026-12-16",
+  "cvSyncReminder": "Keep 01_ATS_Companies and 02_Visual_Direct synced manually with these canonical metrics; omit Date of birth and keep Meta Ads Copy & Hooks.",
+  "metrics": {
+    "tiba_organic_views": {
+      "display": "463K+",
+      "exact": "463,021",
+      "breakdown": "344,153 (37 Reels) + 86,758 (28 Photos) + 32,110 (18,706 Multi photo, 7,729 Links, 3,493 Others, 2,163 across 12 Stories, 19 Live)",
+      "period": "Jun 1 - Dec 14, 2026",
+      "paidSplit": "From ads: 0 (0%)",
+      "source": "assets/img/tg-organic.png, assets/img/tg-results.png, assets/img/tg-formats.png"
+    },
+    "tiba_viewers": {
+      "display": "198.4K",
+      "exact": "198,418",
+      "period": "Jun 1 - Dec 14, 2026",
+      "source": "assets/img/tg-results.png, assets/img/tg-organic.png"
+    },
+    "tiba_three_second_views": {
+      "display": "138.6K",
+      "period": "Jun 1 - Dec 14, 2026",
+      "source": "assets/img/tg-organic.png"
+    },
+    "tiba_watch_time": {
+      "display": "26d 9h",
+      "period": "Jun 1 - Dec 14, 2026",
+      "source": "assets/img/tg-organic.png"
+    },
+    "tiba_organic_contacts": {
+      "display": "1,452",
+      "totalContacts": "1.5K",
+      "conversationsStarted": "1.6K",
+      "newContacts": "1,416",
+      "period": "Jun 1 - Dec 14, 2026",
+      "paidSplit": "Paid: 0 (0%)",
+      "source": "assets/img/tg-messaging.png"
+    },
+    "tiba_published_counts": {
+      "reels": "37",
+      "photos": "28",
+      "feedCoreTotal": "65",
+      "stories": "12",
+      "source": "assets/img/tg-formats.png"
+    },
+    "tiba_top_posts": {
+      "post1_views": "61.7K+",
+      "post1_exact": "61,709",
+      "post1_comments": "980",
+      "post1_non_followers": "96.6%",
+      "post2_views": "53.7K+",
+      "post3_views": "50.7K+",
+      "post3_comments": "273",
+      "source": "assets/img/tg-reel1-stats.png, assets/img/tg-organic.png, assets/img/ig-tg-post3.jpg"
+    },
+    "united_print_reel1": {
+      "views": "1,064",
+      "viewers": "488",
+      "interactions": "137",
+      "clicks": "55",
+      "shares": "40",
+      "comments": "18",
+      "reactions": "15",
+      "three_second_views": "397",
+      "watch_time": "2:14:49",
+      "age_35_44": "34.1%",
+      "age_25_34": "26.6%",
+      "non_followers": "30.1%",
+      "source": "assets/img/up-insights.png"
+    },
+    "united_print_7days": {
+      "period": "Dec 9 - Dec 15, 2026",
+      "views": "2,275",
+      "three_second_views": "458",
+      "watch_time": "2h 28m",
+      "interactions": "159",
+      "messaging_conversations": "3",
+      "follows": "2",
+      "source": "assets/img/up-7days-views.png, assets/img/up-7days-overview.png"
+    },
+    "dam_july_audit": {
+      "windowLabel": "14 days (Meta Insights)",
+      "reels_views": "4.6K",
+      "reels_count_in_report": "2",
+      "static_views": "118",
+      "ratio": "39x",
+      "non_followers": "97.2%",
+      "full_month_published_july": "9 (2 Reels + 7 Posts)",
+      "highlights_stories": "24",
+      "source": "assets/img/dam-july-audit.jpg, Monthly Performance Report-Dam Almashru.pptx (Slide 7 & Slide 18), assets/img/dam-highlights-plan.png"
+    },
+    "geodrill_deliverables": {
+      "deck_slides": "19",
+      "master_bank_total": "244",
+      "geotech_bank": "130",
+      "contracting_bank": "109",
+      "shared_tiktok": "5",
+      "geotech_plan": "123",
+      "contracting_plan": "94",
+      "dam_launch_slide_topics": "38 topics / 5 weeks / 8 channels",
+      "source": "GEODRILL Master Bank & Plans (Desktop CMS folder), assets/img/geodrill-report-summary.jpg"
+    },
+    "mak_proposal": {
+      "founded": "1975",
+      "personas": "5",
+      "competitors_range": "5 to 8",
+      "platforms": "4",
+      "roadmap_weeks": "12",
+      "source": "MAK - البريف والاستراتيجية الشاملة.xlsx, MAK - Full Strategy.xlsx, assets/img/mak-channels.png, assets/img/mak-roadmap.png"
+    },
+    "imtenan_sales": {
+      "quota": "116%",
+      "from_quota": "75%",
+      "branch_share": "44.6%",
+      "source": "Portfolio User CV & Store Report"
+    }
+  }
+}

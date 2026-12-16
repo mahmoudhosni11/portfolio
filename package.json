@@ -1,0 +1,10 @@
+{
+  "name": "mahmoud-hosni-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Static bilingual portfolio for Mahmoud Hosni Ayad with single-source build & metric verification.",
+  "scripts": {
+    "build": "node tools/build_static.js",
+    "check": "node tools/check_static.js"
+  }
+}
