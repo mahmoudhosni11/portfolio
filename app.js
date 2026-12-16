@@ -492,7 +492,7 @@ const PORTFOLIO = {
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
-        { type: "حساب LinkedIn", val: "Mahmoud Hosni", url: "https://www.linkedin.com/in/mahmoud-hosni-46b654196", ltr: true },
+        { type: "حساب LinkedIn", val: "Mahmoud Hosni Ayad", url: "https://www.linkedin.com/in/mahmoud-hosni-ayad", ltr: true },
         { type: "السيرة الذاتية (PDF)", val: "تحميل نسخة PDF", url: "assets/Mahmoud-Hosni-Ayad-CV.pdf", download: true }
       ]
     },
@@ -995,7 +995,7 @@ const PORTFOLIO = {
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
-        { type: "LinkedIn", val: "Mahmoud Hosni", url: "https://www.linkedin.com/in/mahmoud-hosni-46b654196", ltr: true },
+        { type: "LinkedIn", val: "Mahmoud Hosni Ayad", url: "https://www.linkedin.com/in/mahmoud-hosni-ayad", ltr: true },
         { type: "Full Resume (PDF)", val: "Download PDF CV", url: "assets/Mahmoud-Hosni-Ayad-CV.pdf", download: true }
       ]
     },
