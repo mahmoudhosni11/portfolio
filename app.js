@@ -1,7 +1,7 @@
 const PORTFOLIO = {
   ar: {
     docTitle: "محمود حسني عياد | أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
-    metaDescription: "بورتفوليو محمود حسني عياد، أخصائي تسويق بالمحتوى وكاتب محتوى: 463.3K+ مشاهدة عضوية (1 يوليو حتى 16 ديسمبر 2026) و 1,452 جهة اتصال رسائل، و 1,072 مشاهدة لأول ريل للمتحدة مع 2,280 مشاهدة أسبوعية.",
+    metaDescription: "أخصائي تسويق بالمحتوى B2B في مصر والخليج: 463.3K+ مشاهدة عضوية (حتى 16 ديسمبر) و 1,452 جهة اتصال رسائل (حتى 14 ديسمبر)، ونتائج المتحدة والسعودية.",
     nav: {
       name: "محمود حسني عياد",
       role: "أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
@@ -90,7 +90,7 @@ const PORTFOLIO = {
           },
           {
             label: "النتائج العضوية (1 يوليو حتى 16 ديسمبر 2026)",
-            text: "سجلت Meta Insights إجمالي <strong>463,344 مشاهدة عضوية مقابل 0 إعلانات</strong> (344,417 للريلز و86,770 للصور و18,719 للصور المتعددة و7,763 للروابط و3,493 لباقي الصيغ و2,163 للستوري)، مع <strong>198.4K مشاهد</strong> و<strong>1,452 جهة اتصال عضوية</strong> (حتى 14 ديسمبر)، وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
+            text: "سجلت Meta Insights إجمالي <strong>463,344 مشاهدة عضوية مقابل 0 إعلانات</strong> (344,417 للريلز و86,770 للصور و18,719 للصور المتعددة و7,763 للروابط و3,493 لباقي الصيغ و2,163 للستوري و19 للبث المباشر)، مع <strong>198.4K مشاهد</strong> و<strong>1,452 جهة اتصال عضوية</strong> (حتى 14 ديسمبر)، وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -504,7 +504,7 @@ const PORTFOLIO = {
 
   en: {
     docTitle: "Mahmoud Hosni Ayad | Content Marketing Specialist & Copywriter",
-    metaDescription: "Portfolio of Mahmoud Hosni Ayad, Content Marketing Specialist & Copywriter: 463.3K+ organic views (Jul 1 - Dec 16, 2026) and 1,452 organic Messenger contacts, plus United Print 1,072 Reel #1 views and 2,280 weekly views.",
+    metaDescription: "B2B Content Marketer (Egypt & GCC): 463.3K+ organic views (through Dec 16), 1,452 Messenger contacts (Dec 14), plus United Print & Saudi cases.",
     nav: {
       name: "Mahmoud Hosni Ayad",
       role: "Content Marketing & Copywriting",
@@ -593,7 +593,7 @@ const PORTFOLIO = {
           },
           {
             label: "Verified Organic Results (Jul 1 through Dec 16, 2026)",
-            text: "Meta Insights logged <strong>463,344 organic views ($0 ads)</strong>: <strong>344,417</strong> Reels, <strong>86,770</strong> Photos, <strong>18,719</strong> multi-photo, <strong>7,763</strong> links, <strong>3,493</strong> others, and <strong>2,163</strong> Stories, reaching <strong>198.4K viewers</strong> and <strong>1,452 organic Messenger contacts</strong> (through Dec 14). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
+            text: "Meta Insights logged <strong>463,344 organic views ($0 ads)</strong>: <strong>344,417</strong> Reels, <strong>86,770</strong> Photos, <strong>18,719</strong> multi-photo, <strong>7,763</strong> links, <strong>3,493</strong> others, <strong>2,163</strong> Stories, and <strong>19</strong> Live, reaching <strong>198.4K viewers</strong> and <strong>1,452 organic Messenger contacts</strong> (through Dec 14). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
             amber: true
           }
         ],

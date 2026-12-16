@@ -107,8 +107,10 @@ if (!enDisk.includes(m.tiba_watch_time.display)) fail('en/index.html missing wat
 
 // Check meta/og descriptions specifically include headline proof numbers
 [PORTFOLIO.ar.metaDescription, PORTFOLIO.en.metaDescription].forEach((desc, i) => {
-  ["463.3K+", "1,452", "1,072", "2,280"].forEach(k => {
-    if (!desc.includes(k)) fail(`Meta description (${i === 0 ? "ar" : "en"}) missing key metric ${k}`);
+  const tag = i === 0 ? "ar" : "en";
+  if (desc.length > 160) fail(`Meta description (${tag}) too long (${desc.length} > 160 chars)`);
+  ["463.3K+", "1,452"].forEach(k => {
+    if (!desc.includes(k)) fail(`Meta description (${tag}) missing key metric ${k}`);
   });
 });
 
