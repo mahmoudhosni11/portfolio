@@ -1,7 +1,7 @@
 const PORTFOLIO = {
   ar: {
     docTitle: "محمود حسني عياد | أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
-    metaDescription: "أخصائي تسويق بالمحتوى B2B في مصر والخليج: 463.3K+ مشاهدة عضوية (حتى 16 ديسمبر) و 1,452 جهة اتصال رسائل (حتى 14 ديسمبر)، ونتائج المتحدة والسعودية.",
+    metaDescription: "أخصائي تسويق بالمحتوى وكاتب محتوى بيعي B2B وB2C: 463.3K+ مشاهدة عضوية (حتى 16 ديسمبر) و 1,452 جهة اتصال، متاح عن بعد وفريلانس وتوظيف.",
     nav: {
       name: "محمود حسني عياد",
       role: "أخصائي تسويق بالمحتوى وكاتب محتوى بيعي",
@@ -16,16 +16,16 @@ const PORTFOLIO = {
       toggleAria: "Switch to English"
     },
     hero: {
-      badge: "القاهرة · متاح عن\u00A0بُعد، فريلانس، ودوام كامل",
+      badge: "القاهرة (GMT+2) · متاح عن\u00A0بُعد عالميا، فريلانس، دوام كامل أو جزئي، والسفر",
       titleHtml: 'استراتيجية محتوى السوشيال ميديا <span class="accent">تحوّل حساباتك لاستفسارات شراء.</span>',
-      subHtml: 'أساعد الشركات والمصانع في مصر والخليج على تأسيس صفحاتها من الصفر أو تنشيط الحسابات القائمة لجلب استفسارات شراء، عبر بناء خطة المحتوى أولا ثم كتابة البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات واتساب.',
+      subHtml: 'أساعد الشركات والمصانع والعلامات التجارية على تأسيس صفحاتها من الصفر أو تنشيط الحسابات القائمة لجلب استفسارات شراء، عبر بناء خطة المحتوى أولا ثم كتابة البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات التواصل.',
       primaryCta: "استعرض دراسات الحالة",
       secondaryCta: "تواصل لمشروع أو وظيفة ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
         "تأسيس استراتيجي من الصفر أو تطوير الحسابات القائمة",
-        "خبرة في المصانع B2B، شركات المقاولات، والمشروعات النامية بمصر والخليج",
-        "مرونة العمل: دوام كامل، تعاقد شهري، أو حزم بالمشروع"
+        "خبرة في المصانع B2B، شركات المقاولات، والمشروعات النامية في مصر والخليج",
+        "مرونة العمل: فريلانس، تعاقد شهري، عن بُعد، دوام كامل أو جزئي، وفرص السفر"
       ],
       portraitName: "محمود حسني عياد",
       portraitTitle: "Content Marketer · Copywriter"
@@ -315,7 +315,7 @@ const PORTFOLIO = {
     servicesSection: {
       eyebrow: "الخدمات وطريقة العمل",
       title: "كيف أساعد شركتك أو مشروعك؟",
-      lead: "متاح للتعاقد بالمشروع أو بنظام شهري، أو للانضمام إلى فريق التسويق بدوام كامل أو عن بعد في مصر والخليج.",
+      lead: "متاح للتعاقد بالمشروع أو بنظام شهري، أو للانضمام إلى فرق التسويق عن بُعد وبدوام كامل أو جزئي داخل مصر وخارجها.",
       items: [
         {
           num: "01",
@@ -488,7 +488,7 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "جاهز للعمل مع فريقك أو على مشروعك",
-      desc: "تبحث عن Content Marketing Specialist بدوام كامل أو عن بعد، أو تتعاقد على خطة ومحتوى لمشروعك؟ ابعت رابط صفحتك أو ملخص الوظيفة على واتساب ونبدأ بمراجعة سريعة مجانية خلال 48 ساعة قبل أي التزام.",
+      desc: "تبحث عن Content Marketing Specialist عن بُعد أو بدوام كامل أو جزئي، أو تتعاقد على خطة ومحتوى لمشروعك؟ ابعت رابط صفحتك أو ملخص الوظيفة على واتساب أو البريد ونبدأ بمراجعة سريعة مجانية خلال 48 ساعة قبل أي التزام.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -498,13 +498,13 @@ const PORTFOLIO = {
     },
     footer: {
       copy: "محمود حسني عياد | جميع اللقطات من Meta Insights، والنماذج من حسابات وخطط عمل حقيقية.",
-      loc: "Nasr City, Cairo, Egypt"
+      loc: "Cairo, Egypt (GMT+2) · Open to Global Remote & Relocation"
     }
   },
 
   en: {
     docTitle: "Mahmoud Hosni Ayad | Content Marketing Specialist & Copywriter",
-    metaDescription: "B2B Content Marketer (Egypt & GCC): 463.3K+ organic views (through Dec 16), 1,452 Messenger contacts (Dec 14), plus United Print & Saudi cases.",
+    metaDescription: "Content Marketing Specialist & Copywriter: 463.3K+ organic views (through Dec 16) and 1,452 Messenger contacts. Freelance, remote & relocation.",
     nav: {
       name: "Mahmoud Hosni Ayad",
       role: "Content Marketing & Copywriting",
@@ -519,16 +519,16 @@ const PORTFOLIO = {
       toggleAria: "التبديل إلى النسخة العربية"
     },
     hero: {
-      badge: "Cairo · Available for remote, freelance & full-time roles",
+      badge: "Cairo (GMT+2) · Open to global remote, freelance, full/part-time & relocation",
       titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
-      subHtml: 'I help B2B firms and factories across Egypt and the GCC launch social pages from zero or turn quiet accounts into steady buyer inquiries through strategy-first planning, <span class="ltr-num">Reel</span> scripts, and WhatsApp flows.',
+      subHtml: 'I help B2B firms, factories, and consumer brands launch social pages from zero or turn quiet accounts into steady buyer inquiries through strategy-first planning, <span class="ltr-num">Reel</span> scripts, and conversion copy.',
       primaryCta: "Case Studies & Results",
       secondaryCta: "Discuss a Project or Role ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
         "Strategy-first setup from zero or turnarounds for quiet accounts",
         "Hands-on across B2B factories, contracting firms, and growing businesses",
-        "Flexible engagement: full-time, monthly retainer, or project sprints"
+        "Flexible engagement: freelance sprints, retainers, remote, part/full-time, or relocation"
       ],
       portraitName: "Mahmoud Hosni Ayad",
       portraitTitle: "Content Marketer · Copywriter"
@@ -818,7 +818,7 @@ const PORTFOLIO = {
     servicesSection: {
       eyebrow: "Services & Hiring Fit",
       title: "How I can work with your team or project",
-      lead: "Available for freelance project sprints, monthly content retainers, or full-time & remote marketing roles across Egypt and the GCC.",
+      lead: "Available worldwide for freelance project sprints, monthly content retainers, or full-time, part-time & remote marketing roles (open to relocation).",
       items: [
         {
           num: "01",
@@ -991,7 +991,7 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "Ready to start with your team or on your project",
-      desc: "Hiring a full-time Content Marketing Specialist (on-site or remote), or looking for a project/retainer strategist? Send your page link or brief on WhatsApp to start with a free 48-hour account review before any commitment.",
+      desc: "Hiring a Content Marketing Specialist (full-time, part-time, remote, or relocation), or looking for a freelance strategist? Send your page link or brief on WhatsApp or Email to start with a free 48-hour account review before any commitment.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -1001,7 +1001,7 @@ const PORTFOLIO = {
     },
     footer: {
       copy: "Mahmoud Hosni Ayad | Metrics and screenshots come from Meta Insights; writing samples come from live pages and approved plans.",
-      loc: "Nasr City, Cairo, Egypt"
+      loc: "Cairo, Egypt (GMT+2) · Open to Global Remote & Relocation"
     }
   }
 };
