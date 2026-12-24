@@ -4,10 +4,10 @@
   "metrics": {
     "combined_egypt_saudi": {
       "display": "674K+",
-      "exact": "674,167",
-      "breakdown": "Tiba Group TG (478,201 FB + 17,474 incremental IG = 495,675) + Saudi accounts (~178,492: DAM Almashru ~160,222 + Al Montazem 17,263 + GeoDrill 1,007) = ~674,167",
+      "exact": "674,168",
+      "breakdown": "Tiba Group TG (478,201 FB + 17,474 incremental IG = 495,675) + Saudi accounts (~178,493: DAM Almashru ~160,222 + Al Montazem 17,264 + GeoDrill 1,007) = ~674,168",
       "paidSplit": "From ads: 0 (0%)",
-      "source": "Meta Insights (Dec 23) + public IG/TikTok Reel & video counts (Dec 24)"
+      "source": "Meta Insights (Dec 23) + public IG/TikTok Reel & video screenshots (Dec 24)"
     },
     "tiba_organic_views": {
       "display": "478.2K",
@@ -17,7 +17,7 @@
       "combined_exact": "495,675",
       "period": "Jul 1 - Dec 23, 2026",
       "paidSplit": "From ads: 0 (0%)",
-      "source": "assets/img/tg-organic.png (Dec 23 Content overview), Meta Insights"
+      "source": "assets/img/tg-organic.jpg, assets/img/tg-results.jpg, assets/img/tg-ig-results.jpg"
     },
     "tiba_viewers": {
       "display": "206.8K",
@@ -86,7 +86,7 @@
     },
     "saudi_verified_organic": {
       "total_display": "178.5K",
-      "total_exact": "178,492",
+      "total_exact": "178,493",
       "dam_almashru_total": "160,222",
       "dam_almashru_ig_views": "131,849",
       "dam_almashru_ig_reels": "25",
@@ -98,18 +98,18 @@
       "dam_almashru_tt_lift": "4.9x",
       "dam_almashru_tt_top": "4,870",
       "dam_almashru_tt_top_saves": "36",
-      "almontazem_total": "17,263",
+      "almontazem_total": "17,264",
       "almontazem_ig_views": "6,938",
       "almontazem_ig_reels": "5",
       "almontazem_ig_ratio": "138x",
-      "almontazem_tt_views": "10,325",
+      "almontazem_tt_views": "10,326",
       "almontazem_tt_videos": "6",
       "almontazem_tt_ratio": "860x",
-      "almontazem_tt_top": "4,314",
+      "almontazem_tt_top": "4,315",
       "almontazem_tt_top_shares": "38",
       "geodrill_launch_posts": "29",
       "geodrill_accounts": "2",
-      "note": "Do not headline small GeoDrill view counts (881 / 126); present GeoDrill as a dual-track B2B brand launch from zero."
+      "note": "Do not headline small GeoDrill view counts (881 / 126); keep 114K as a supporting point inside the Saudi case study, not a top headline box."
     },
     "united_print_reel1": {
       "views": "1,072",

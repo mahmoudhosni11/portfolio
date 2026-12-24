@@ -104,27 +104,33 @@ const PORTFOLIO = {
         proofs: [
           {
             tab: "العضوي (478,201)",
-            img: "assets/img/tg-organic.png",
+            img: "assets/img/tg-organic.jpg",
             light: true,
-            note: "لوحة Content Overview (1 يوليو إلى 23 ديسمبر 2026): 478,201 مشاهدة عضوية بالكامل مقابل 0 إعلانات، 141.8K مشاهدة 3 ثواني، 9.6K تفاعل، و 27 يوم مشاهدة."
+            note: "لوحة Content Overview (1 يوليو إلى 23 ديسمبر 2026): 478,201 مشاهدة عضوية بالكامل مقابل 0 إعلانات، 206,811 مشاهد، 141.8K مشاهدة 3 ثواني، 9.6K تفاعل، و 27 يوم مشاهدة مع أعلى 5 منشورات."
           },
           {
-            tab: "النتائج (Meta)",
-            img: "assets/img/tg-results.png",
+            tab: "النتائج (478.2K)",
+            img: "assets/img/tg-results.jpg",
             light: true,
-            note: "لقطة أرشيفية من لوحة Meta Results (محدثة في 23 ديسمبر إلى 478.2K مشاهدة، 206.8K مشاهد، 9.6K تفاعل، 27.7K زيارة، و 3.5K متابعة من الصفر)."
+            note: "لوحة Meta Results (1 يوليو إلى 23 ديسمبر 2026): 478.2K مشاهدة، 206.8K مشاهد، 9.6K تفاعل، 482 نقرة رابط، 27.7K زيارة، و 3.5K متابعة من الصفر."
           },
           {
             tab: "الرسائل (1,464)",
-            img: "assets/img/tg-messaging.png",
+            img: "assets/img/tg-messaging.jpg",
             light: true,
-            note: "لقطة جهات اتصال Messenger العضوية (محدثة في 23 ديسمبر إلى 1,464 جهة اتصال عضوية مقابل 0 مدفوع، منها 1,428 جهة جديدة)."
+            note: "جهات اتصال Messenger العضوية (1 يوليو إلى 23 ديسمبر 2026): 1,464 جهة اتصال عضوية مقابل 0 مدفوع (منها 1,428 جهة جديدة و 1.6K محادثة)."
           },
           {
             tab: "الصيغ (39 ريل)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "توزيع الصيغ حتى 23 ديسمبر: 39 Reels (356,225) و 31 صورة (87,733) و 16 ستوري (2,429)."
+            note: "توزيع الصيغ (1 يوليو إلى 23 ديسمبر 2026): 39 Reels (356,225 مشاهدة · 7,864 تفاعل) و 31 صورة (87,733) و 16 ستوري (2,429) وصور متعددة وروابط."
+          },
+          {
+            tab: "Instagram (17.5K)",
+            img: "assets/img/tg-ig-results.jpg",
+            light: true,
+            note: "نتائج Instagram (1 يوليو إلى 23 ديسمبر 2026): 17,474 مشاهدة خاصة بإنستجرام فقط (منفصلة عن 382,802 منسوخة من Facebook بدون تكرار)، 12.5K وصول، 548 تفاعل، و 302 زيارة."
           },
           {
             tab: "أعلى Reel (96.6%)",
@@ -206,8 +212,8 @@ const PORTFOLIO = {
         subtitle: "بنيت الحسابات من الصفر (البريف، دراسة البروفايل، الاستراتيجية، الخطط، الأفكار، الكتابة، سكريبتات Reels، والتوجيه، ما عدا المونتاج) عبر Facebook و Instagram و TikTok و X بمحتوى يناسب جمهور كل منصة.",
         metrics: [
           { val: "178.5K+", lbl: "مشاهدات عضوية بالسعودية (IG + TikTok · 0 إعلانات)" },
-          { val: "114K", lbl: "أعلى Reel في @damalmashru (7,107 إعجاب)" },
-          { val: "860x", lbl: "وصول TikTok مقابل المتابعين في الأداء المنتظم" }
+          { val: "4.9x", lbl: "تفوق الفيديو على الصور في TikTok (@damalmashru0)" },
+          { val: "860x", lbl: "وصول TikTok مقابل المتابعين (@amontazem_sa)" }
         ],
         stages: [
           {
@@ -216,7 +222,7 @@ const PORTFOLIO = {
           },
           {
             label: "نتائج @damalmashru والأداء المنتظم + إطلاق GeoDrill",
-            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> نحو <strong>160.2K+ مشاهدة عضوية</strong> (131,849 على Instagram أبرزها Reel بقيمة <strong>114K</strong> و<strong>7,107 إعجاب</strong> و22 تعليق، و<strong>28,373</strong> على TikTok بفارق <strong>4.9x</strong> للفيديو مقابل الصور وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ) مع 5 مسارات Highlights (24 ستوري). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> حقق <strong>17,263 مشاهدة</strong> (<strong>10,325</strong> على TikTok بنسبة <strong>860x</strong> من المتابعين وأعلى فيديو <strong>4,314</strong> و38 مشاركة، و<strong>6,938</strong> على Instagram بنسبة <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين من الصفر (<strong>29 منشورا</strong> عبر حسابين متخصصين، عرض 19 شريحة، وبنك <strong>244 بندا</strong>)."
+            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> نحو <strong>160.2K+ مشاهدة عضوية</strong> (131,849 على Instagram منها <strong>114K</strong> في إحدى حلقات سلسلة حوار مع المهندسين وحققت 7,107 إعجاب، و<strong>28,373</strong> على TikTok بفارق <strong>4.9x</strong> للفيديو مقابل الصور وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ) مع 5 مسارات Highlights (24 ستوري). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> حقق <strong>17,264 مشاهدة</strong> (<strong>10,326</strong> على TikTok بنسبة <strong>860x</strong> من المتابعين وأعلى فيديو <strong>4,315</strong> و38 مشاركة، و<strong>6,938</strong> على Instagram بنسبة <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين من الصفر (<strong>29 منشورا</strong> عبر حسابين متخصصين، عرض 19 شريحة، وبنك <strong>244 بندا</strong>)."
           },
           {
             label: "القرار بعد تدقيق يوليو (Meta Insights)",
@@ -234,16 +240,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
+            tab: "دعم المشروع (160.2K+)",
+            img: "assets/img/saudi-dam-proof.png",
+            light: true,
+            note: "لقطات موثقة لدعم المشروع (@damalmashru و @damalmashru0): سلسلة حوار مع المهندسين، واجهة Instagram (69 منشور و 592 متابع)، وشبكة TikTok (28,373 مشاهدة وفارق 4.9x للفيديو)."
+          },
+          {
+            tab: "الأداء المنتظم (17.3K)",
+            img: "assets/img/saudi-montazem-proof.png",
+            light: true,
+            note: "لقطات موثقة للأداء المنتظم (@almontazem_sa و @amontazem_sa): شبكة Instagram (47 منشور بهوية موحدة)، 5 Reels (6,938 مشاهدة)، و 6 فيديوهات TikTok (10,326 مشاهدة = 860x المتابعين)."
+          },
+          {
+            tab: "إطلاق GeoDrill (29)",
+            img: "assets/img/saudi-geodrill-launch.png",
+            light: true,
+            note: "إطلاق مزدوج من الصفر لقطاع الجيوتكنيك (@geodrillksa: 18 منشور) والمقاولات (@geodrill.contracting: 11 منشور) بإجمالي 29 منشورا و 14 مسار Highlight."
+          },
+          {
             tab: "تدقيق يوليو (39x)",
             img: "assets/img/dam-july-audit.jpg",
             light: false,
             note: "تدقيق 14 يوما على Meta Insights في يوليو: 4.6K مشاهدة من ريلين مقابل 118 للصور الثابتة (39x إجمالي) مع 97.2% لغير المتابعين."
-          },
-          {
-            tab: "شبكة @damalmashru",
-            img: "assets/img/dam-ig.jpg",
-            light: false,
-            note: "واجهة @damalmashru الرسمية مع مسارات Highlights تغطي المقاولات والتشطيبات الطبية والربط بموقع الشركة."
           },
           {
             tab: "خطة Highlights (24)",
@@ -252,7 +270,7 @@ const PORTFOLIO = {
             note: "تخطيط 5 مسارات Highlights لإنستجرام (24 ستوري مخططة): من نحن، خدماتنا، مشاريعنا، استشارة مجانية، وأنظمة مع استيكرات استطلاع وأسئلة."
           },
           {
-            tab: "تأسيس GeoDrill (38)",
+            tab: "ملخص GeoDrill (38)",
             img: "assets/img/geodrill-report-summary.jpg",
             light: true,
             note: "شريحة ملخص التأسيس تحت هوية مجموعة DAM: 38 موضوع محتوى استراتيجي و 5 أسابيع خطة و 8 قنوات رقمية."
@@ -608,27 +626,33 @@ const PORTFOLIO = {
         proofs: [
           {
             tab: "Organic (478,201)",
-            img: "assets/img/tg-organic.png",
+            img: "assets/img/tg-organic.jpg",
             light: true,
-            note: "Meta Content Overview (Jul 1 - Dec 23, 2026): 478,201 organic views vs. 0 from ads, 141.8K 3-second views, 9.6K interactions, and 27d watch time."
+            note: "Meta Content Overview (Jul 1 - Dec 23, 2026): 478,201 organic views vs. 0 from ads, 206,811 viewers, 141.8K 3-second views, 9.6K interactions, 27d watch time, and top 5 posts."
           },
           {
-            tab: "Results (Meta)",
-            img: "assets/img/tg-results.png",
+            tab: "Results (478.2K)",
+            img: "assets/img/tg-results.jpg",
             light: true,
-            note: "Archive Meta Results view (updated Dec 23 to 478.2K views, 206.8K viewers, 9.6K interactions, 27.7K visits, and 3.5K follows built from zero)."
+            note: "Meta Results (Jul 1 - Dec 23, 2026): 478.2K views, 206.8K viewers, 9.6K interactions, 482 link clicks, 27.7K visits, and 3.5K follows built from zero."
           },
           {
             tab: "Messaging (1,464)",
-            img: "assets/img/tg-messaging.png",
+            img: "assets/img/tg-messaging.jpg",
             light: true,
-            note: "Organic Messenger contacts capture (updated Dec 23 to 1,464 organic vs. 0 paid, 1,428 new)."
+            note: "Organic Messenger contacts (Jul 1 - Dec 23, 2026): 1,464 organic vs. 0 paid (1,428 new, 1.6K conversations started)."
           },
           {
             tab: "Formats (39 Reels)",
             img: "assets/img/tg-formats.png",
             light: true,
-            note: "Format split through Dec 23: 39 Reels (356,225), 31 Photos (87,733), and 16 Stories (2,429)."
+            note: "Format split (Jul 1 - Dec 23, 2026): 39 Reels (356,225 views, 7,864 interactions), 31 Photos (87,733), 16 Stories (2,429), multi-photo, and links."
+          },
+          {
+            tab: "Instagram (17.5K)",
+            img: "assets/img/tg-ig-results.jpg",
+            light: true,
+            note: "Instagram Results (Jul 1 - Dec 23, 2026): 17,474 IG-only views (separate from 382,802 cross-posted FB views, zero double-counting), 12.5K reach, 548 interactions, and 302 visits."
           },
           {
             tab: "Top Reel (96.6%)",
@@ -710,8 +734,8 @@ const PORTFOLIO = {
         subtitle: "Built from scratch (brief, company profile study, strategy, content plan, ideas, copy, Reel scripts, and shoot direction; everything except editing), tailored per platform across Facebook, Instagram, TikTok, and X.",
         metrics: [
           { val: "178.5K+", lbl: "Saudi Organic Views (IG + TikTok · $0 Ads)" },
-          { val: "114K", lbl: "Top @damalmashru Reel (7,107 Likes)" },
-          { val: "860x", lbl: "TikTok Reach vs. Followers (Al Montazem)" }
+          { val: "4.9x", lbl: "TikTok Video vs. Photo Lift (@damalmashru0)" },
+          { val: "860x", lbl: "TikTok Reach vs. Followers (@amontazem_sa)" }
         ],
         stages: [
           {
@@ -720,7 +744,7 @@ const PORTFOLIO = {
           },
           {
             label: "Dam Almashru, Al Montazem & GeoDrill Launch",
-            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>~160.2K+ organic views</strong> (131,849 on Instagram led by a <strong>114K</strong> Reel with <strong>7,107 likes</strong> and 22 comments, plus <strong>28,373</strong> on TikTok with a <strong>4.9x</strong> video vs. photo lift and top video at <strong>4,870</strong> views / 36 saves) and 5 Highlights (24 stories). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,263 views</strong> (<strong>10,325</strong> TikTok = <strong>860x</strong> followers, top video <strong>4,314</strong> / 38 shares + <strong>6,938</strong> IG = <strong>138x</strong> followers). <strong>GeoDrill:</strong> Dual-track B2B launch from zero (<strong>29 published posts</strong> across 2 specialized accounts, 19-slide deck, and <strong>244-item</strong> content bank)."
+            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>~160.2K+ organic views</strong> (131,849 on Instagram including one <strong>114K</strong> episode in the engineer Q&A series with 7,107 likes, plus <strong>28,373</strong> on TikTok with a <strong>4.9x</strong> video vs. photo lift and top video at <strong>4,870</strong> views / 36 saves) and 5 Highlights (24 stories). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,264 views</strong> (<strong>10,326</strong> TikTok = <strong>860x</strong> followers, top video <strong>4,315</strong> / 38 shares + <strong>6,938</strong> IG = <strong>138x</strong> followers). <strong>GeoDrill:</strong> Dual-track B2B launch from zero (<strong>29 published posts</strong> across 2 specialized accounts, 19-slide deck, and <strong>244-item</strong> content bank)."
           },
           {
             label: "Strategic Shift From July Meta Audit",
@@ -738,16 +762,28 @@ const PORTFOLIO = {
         ],
         proofs: [
           {
+            tab: "Dam Almashru (160.2K+)",
+            img: "assets/img/saudi-dam-proof.png",
+            light: true,
+            note: "Verified captures for Dam Almashru (@damalmashru & @damalmashru0): engineer Q&A Reels series, IG profile (69 posts, 592 followers), and TikTok grid (28,373 views, 4.9x video lift)."
+          },
+          {
+            tab: "Al Montazem (17.3K)",
+            img: "assets/img/saudi-montazem-proof.png",
+            light: true,
+            note: "Verified captures for Al Montazem (@almontazem_sa & @amontazem_sa): cohesive IG grid (47 posts), 5 Reels (6,938 views), and 6 TikTok videos (10,326 views = 860x followers)."
+          },
+          {
+            tab: "GeoDrill Launch (29)",
+            img: "assets/img/saudi-geodrill-launch.png",
+            light: true,
+            note: "Dual-track B2B launch from zero: Geotech (@geodrillksa: 18 posts) and Contracting (@geodrill.contracting: 11 posts), totaling 29 posts and 14 custom Highlights."
+          },
+          {
             tab: "July Audit (39x)",
             img: "assets/img/dam-july-audit.jpg",
             light: false,
             note: "14-day July Meta Insights: 4.6K views from 2 Reels vs. 118 static post views (39x aggregate difference) with 97.2% non-followers."
-          },
-          {
-            tab: "@damalmashru Feed",
-            img: "assets/img/dam-ig.jpg",
-            light: false,
-            note: "@damalmashru Instagram profile with Highlights linking construction and medical fit-out work to the website."
           },
           {
             tab: "IG Highlights (24)",
