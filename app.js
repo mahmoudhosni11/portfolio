@@ -23,9 +23,9 @@ const PORTFOLIO = {
       secondaryCta: "تواصل لمشروع أو وظيفة ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
-        "تأسيس استراتيجي من الصفر أو تطوير الحسابات القائمة",
-        "خبرة في المصانع B2B، شركات المقاولات، والمشروعات النامية في مصر والخليج",
-        "مرونة العمل: فريلانس، تعاقد شهري، عن بُعد، دوام كامل أو جزئي، وفرص السفر"
+        "تأسيس صفحات جديدة أو إعادة تحريك الحسابات الواقفة",
+        "خبرة عملية مع المصانع B2B، شركات المقاولات، والمشاريع النامية بمصر والخليج",
+        "متاح فريلانس، تعاقد شهري، عن بُعد، دوام كامل أو جزئي، وفرص السفر"
       ],
       portraitName: "محمود حسني عياد",
       portraitTitle: "Content Marketer · Copywriter"
@@ -49,7 +49,7 @@ const PORTFOLIO = {
       {
         num: "39x",
         label: "مشاهدات Reels أعلى من الثابت (4.6K مقابل 118)",
-        source: "تدقيق 14 يوم على @damalmashru · 97.2% غير متابعين"
+        source: "تدقيق 14 يوما على @damalmashru · 97.2% غير متابعين"
       }
     ],
     casesHeader: {
@@ -73,7 +73,7 @@ const PORTFOLIO = {
           { text: "منذ يوليو 2026 (مستمر) | 0 إعلانات", style: "neutral" }
         ],
         title: "مصنع طيبة جروب TG (Tiba Group)",
-        subtitle: "أنشأنا الصفحات الأربعة للمصنع من الصفر تماما (0 متابعين) وحوّلنا أسئلة التجار إلى 1,464 جهة اتصال عضوية على Messenger.",
+        subtitle: "أسسنا الصفحات الأربع للمصنع من الصفر (0 متابعين) وحوّلنا أسئلة التجار إلى 1,464 جهة اتصال عضوية على Messenger.",
         metrics: [
           { val: "1,464", lbl: "جهة اتصال على Messenger (1.5K إجمالي)" },
           { val: "478.2K", lbl: "مشاهدة FB عضوية (478,201 · 0 إعلانات)" },
@@ -82,7 +82,7 @@ const PORTFOLIO = {
         stages: [
           {
             label: "البداية من الصفر ودوري في المشروع",
-            text: "بدأ المصنع بدون أي صفحات أو متابعين على السوشيال ميديا. أسست الصفحات الأربعة الجديدة من الصفر (Facebook و Instagram و TikTok و LinkedIn)، وتوليت الاستراتيجية والخطط الشهرية وكتابة البوستات وسكريبتات Reels ونظام الردود ومراجعة الأرقام بالتعاون مع فريق التصميم ومبيعات المصنع."
+            text: "بدأ المصنع بدون أي صفحات أو متابعين على السوشيال ميديا. أسست الحسابات الأربع (Facebook و Instagram و TikTok و LinkedIn)، وتوليت الاستراتيجية والخطط الشهرية وكتابة البوستات وسكريبتات Reels ونظام الردود ومراجعة الأرقام بالتعاون مع التصميم والمبيعات."
           },
           {
             label: "الزاوية التسويقية وبناء الثقة",
@@ -90,7 +90,7 @@ const PORTFOLIO = {
           },
           {
             label: "النتائج العضوية (1 يوليو حتى 23 ديسمبر 2026)",
-            text: "سجلت Meta Insights إجمالي <strong>478,201 مشاهدة فيسبوك عضوية</strong>: <strong>356,225</strong> للريلز (39 ريل) + <strong>87,733</strong> للصور (31 صورة) + <strong>19,106</strong> صور متعددة + <strong>9,122</strong> روابط + <strong>3,568</strong> صيغ أخرى + <strong>2,429</strong> للستوري (16 ستوري) + <strong>19</strong> للبث المباشر (فرق 1 بسبب تقريب Meta)، إضافة إلى <strong>17,474 مشاهدة Instagram</strong> غير مكررة = <strong>495,675 مشاهدة (495.7K · 0 إعلانات)</strong>، مع <strong>206.8K مشاهد</strong> و<strong>9.6K تفاعل</strong> و<strong>27.7K زيارة</strong> و<strong>3.5K متابعة</strong> و<strong>482 نقرة رابط</strong> و<strong>1,464 جهة اتصال عضوية</strong> (1,428 جديدة). وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
+            text: "سجلت Meta Insights إجمالي <strong>478,201 مشاهدة فيسبوك عضوية</strong>: <strong>356,225</strong> للريلز (39 مقطع Reel) + <strong>87,733</strong> للصور (31 صورة) + <strong>19,106</strong> صور متعددة + <strong>9,122</strong> روابط + <strong>3,568</strong> صيغ أخرى + <strong>2,429</strong> للستوري (16 ستوري) + <strong>19</strong> للبث المباشر (فرق 1 من تقريب Meta)، مع <strong>17,474 مشاهدة Instagram</strong> غير مكررة = <strong>495,675 مشاهدة (495.7K · 0 إعلانات)</strong>، و<strong>206.8K مشاهد</strong> و<strong>9.6K تفاعل</strong> و<strong>27.7K زيارة</strong> و<strong>3.5K متابعة</strong> و<strong>482 نقرة رابط</strong> و<strong>1,464 جهة اتصال عضوية</strong> (1,428 جديدة). وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -160,7 +160,7 @@ const PORTFOLIO = {
             text: "<strong>قبل:</strong> صفحة قائمة متوقفة بدون عرض واضح أو مسار للعينات. <strong>بعد:</strong> أعددت استراتيجية لثلاث شرائح عملاء، تقويما شهريا، توثيق Google Business، خطة 5 قنوات، سكريبتات Reels وتوجيه تصوير المهندس أمام ماكينات 8 هد ياباني، ودليل الرد السريع لواتساب بينما تولى الفريق التصوير والمتابعة."
           },
           {
-            label: "الزاوية التسويقية لقلب المصانع",
+            label: "كيف أزلنا تردد صاحب المصنع",
             text: "عالج أول Reel أبرز أسباب تردد صاحب المصنع عبر 4 ضمانات عملية: عينة مجانية على قماشه، تسليم في 24 ساعة، كبس حراري مسبق يمنع الكششان، وضمان تعويض 100%."
           },
           {
@@ -209,7 +209,7 @@ const PORTFOLIO = {
           { text: "مايو إلى نوفمبر 2026 | عن بُعد", style: "neutral" }
         ],
         title: "تطوير أعمال DAM وشركات المقاولات والهندسة السعودية",
-        subtitle: "بنيت الحسابات من الصفر (البريف، دراسة البروفايل، الاستراتيجية، الخطط، الأفكار، الكتابة، سكريبتات Reels، والتوجيه، ما عدا المونتاج) عبر Facebook و Instagram و TikTok و X بمحتوى يناسب جمهور كل منصة.",
+        subtitle: "تأسيس وإدارة محتوى حسابات مقاولات وهندسة في الرياض من البداية (ما عدا المونتاج) بإجمالي 178.5K+ مشاهدة عضوية دون ريال إعلانات.",
         metrics: [
           { val: "178.5K+", lbl: "مشاهدات السعودية (ضمن إجمالي 674K+ · 0 إعلانات)" },
           { val: "4.9x", lbl: "متوسط فيديو مقابل صور TikTok (@damalmashru0)" },
@@ -222,7 +222,7 @@ const PORTFOLIO = {
           },
           {
             label: "نتائج @damalmashru والأداء المنتظم + إطلاق GeoDrill",
-            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> إجمالي <strong>160,222 مشاهدة عضوية</strong> (<strong>131,849</strong> عبر 25 Reels على Instagram منها 19 ظاهرة في اللوحة = 129.1K وإحدى حلقات سلسلة حوار مع المهندسين حققت 114K و7,107 إعجاب، + <strong>28,373</strong> عبر 27 منشور على TikTok بمتوسط فيديو أعلى <strong>4.9x</strong> من الصور الثابتة وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> إجمالي <strong>17,264 مشاهدة</strong> (<strong>10,326</strong> عبر 6 فيديوهات TikTok ÷ 12 متابع = <strong>860x</strong> وأعلى فيديو <strong>4,315</strong> و38 مشاركة، + <strong>6,938</strong> عبر 5 Reels ÷ 50 متابع = <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين من الصفر (<strong>29 منشور</strong> و14 مسار Highlight وعرض 19 شريحة وبنك <strong>244 فكرة</strong>؛ مع احتساب مشاهداتها المبكرة 1,007 ضمن الإجمالي <strong>178,493</strong> بدون إبرازها كرقم تسويقي)."
+            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> إجمالي <strong>160,222 مشاهدة عضوية</strong> (<strong>131,849</strong> عبر 25 مقطع Reel على Instagram منها 19 ظاهرة باللوحة = 129.1K، وإحدى حلقات سلسلة حوار مع المهندسين حققت 114K و7,107 إعجاب، + <strong>28,373</strong> عبر 27 منشورا على TikTok بمتوسط فيديو أعلى <strong>4.9x</strong> من الصور وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> إجمالي <strong>17,264 مشاهدة</strong> (<strong>10,326</strong> عبر 6 فيديوهات TikTok ÷ 12 متابعا = <strong>860x</strong> وأعلى فيديو <strong>4,315</strong> و38 مشاركة، + <strong>6,938</strong> عبر 5 Reels ÷ 50 متابعا = <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين (<strong>29 منشورا</strong> و14 مسار Highlight وعرض 19 شريحة وبنك <strong>244 فكرة</strong>، مع 1,007 مشاهدة أولية محسوبة ضمن إجمالي <strong>178,493</strong>)."
           },
           {
             label: "القرار بعد تدقيق يوليو (Meta Insights)",
@@ -243,13 +243,13 @@ const PORTFOLIO = {
             tab: "دعم المشروع (160.2K+)",
             img: "assets/img/saudi-dam-proof.png",
             light: true,
-            note: "لقطات موثقة لدعم المشروع (@damalmashru و @damalmashru0): سلسلة حوار مع المهندسين، واجهة Instagram (69 منشور و 592 متابع)، وشبكة TikTok (28,373 مشاهدة وفارق 4.9x للفيديو)."
+            note: "لقطات موثقة لدعم المشروع (@damalmashru و @damalmashru0): سلسلة حوار مع المهندسين، واجهة Instagram (69 منشورا و592 متابعا)، وشبكة TikTok (28,373 مشاهدة وفارق 4.9x للفيديو)."
           },
           {
             tab: "الأداء المنتظم (17.3K)",
             img: "assets/img/saudi-montazem-proof.png",
             light: true,
-            note: "لقطات موثقة للأداء المنتظم (@almontazem_sa و @amontazem_sa): شبكة Instagram (47 منشور بهوية موحدة)، 5 Reels (6,938 مشاهدة)، و 6 فيديوهات TikTok (10,326 مشاهدة = 860x المتابعين)."
+            note: "لقطات موثقة للأداء المنتظم (@almontazem_sa و @amontazem_sa): شبكة Instagram (47 منشورا بهوية موحدة)، 5 Reels (6,938 مشاهدة)، و6 فيديوهات TikTok (10,326 مشاهدة ÷ 12 متابعا = 860x)."
           },
           {
             tab: "إطلاق GeoDrill (29)",
@@ -294,15 +294,15 @@ const PORTFOLIO = {
         stages: [
           {
             label: "نطاق المشروع والتسليم",
-            text: "أعددت العرض التقديمي بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة عند التسليم كخارطة عمل استراتيجية، وانتهت مهمتي بالتسليم دون المطالبة بنتائج تنفيذ لاحقة."
+            text: "أعددت العرض التقديمي بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة كخطة عمل جاهزة قبل مرحلة التنفيذ، وانتهت مهمتي عند التسليم."
           },
           {
             label: "الزاوية التسويقية والتموضع",
-            text: "استثمرنا خبرة التوريد منذ 1975 والوكالات العالمية (<strong>Stora Enso و Hunton و USI</strong>) لفصل رسالة المقاولين والمشتريات (<strong>B2B</strong>) عن مهندسي الديكور (<strong>MAK Boutique</strong>) ببوابة طلب تسعير واضحة."
+            text: "بنينا على خبرة التوريد منذ 1975 والوكالات العالمية (<strong>Stora Enso و Hunton و USI</strong>) لفصل رسالة المقاولين والمشتريات (<strong>B2B</strong>) عن مهندسي الديكور (<strong>MAK Boutique</strong>) ببوابة طلب تسعير واضحة."
           },
           {
             label: "المخرجات المسلمة",
-            text: "<strong>5 شرائح مشترين</strong>، تحليل <strong>5 إلى 8 منافسين</strong>، خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مسار طلب عروض الأسعار، وخارطة <strong>12 أسبوع</strong>.",
+            text: "<strong>5 شرائح مشترين</strong>، تحليل <strong>5 إلى 8 منافسين</strong>، خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مسار طلب عروض الأسعار، وخارطة <strong>12 أسبوعا</strong>.",
             amber: true
           }
         ],
@@ -427,7 +427,7 @@ const PORTFOLIO = {
         points: [
           { key: "توجيه الإخراج:", text: "توجيه المهندس أثناء التصوير وسط الماكينات لإظهار سرعة التشغيل الواقعية." },
           { key: "عكس المخاطرة:", text: "الكبس المسبق وضمان الاستبدال يعالجان أكبر سببين لخسارة صاحب المصنع." },
-          { key: "توجيه الاستفسارات:", text: "دعوة العينة المجانية مع الريل الأول حققت 1,072 مشاهدة (40 مشاركة و 18 تعليق) وبدأت استفسارات واتساب ورسائل الصفحة (2,280 مشاهدة أسبوعية)." }
+          { key: "توجيه الاستفسارات:", text: "الريل الأول مع عرض العينة المجانية حقق 1,072 مشاهدة (40 مشاركة و18 تعليقا) وبدأ استفسارات واتساب ورسائل الصفحة (2,280 مشاهدة أسبوعية)." }
         ]
       },
       {
@@ -469,7 +469,7 @@ const PORTFOLIO = {
       {
         num: "02",
         title: "إنتاج المحتوى وتوجيه التصوير",
-        text: "انطلاقا من الاستراتيجية أكتب البوستات والكاروسيل وسكريبتات Reels بالمصرية والخليجية مع دعم الإنجليزية، وأوجه التصوير الميداني مع فريق التصميم."
+        text: "بناء على الخطة أكتب البوستات والكاروسيل وسكريبتات Reels بالمصرية والخليجية مع دعم الإنجليزية، وأوجه التصوير الميداني بالتعاون مع التصميم."
       },
       {
         num: "03",
@@ -486,7 +486,7 @@ const PORTFOLIO = {
         },
         {
           title: "تأسيس الحسابات الجديدة وتنشيط القائم",
-          text: "أنشأت استراتيجيات وخطط محتوى من الصفر (مثل طيبة جروب ودعم المشروع و GeoDrill)، وأعدت تنشيط صفحات قائمة (مثل المتحدة للطباعة ومقترح MAK)، مدعوما بخبرة بيع مباشر سابقة (116% تارجت في Imtenan)."
+          text: "بنيت استراتيجيات وخطط محتوى من البداية (طيبة جروب، دعم المشروع، GeoDrill)، وأعدت تنشيط صفحات قائمة (المتحدة للطباعة ومقترح MAK)، إلى جانب خبرة مبيعات مباشرة سابقة (116% تارجت في Imtenan)."
         },
         {
           title: "العربية، الإنجليزية، و Ad Copy",
@@ -507,7 +507,7 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "جاهز للعمل مع فريقك أو على مشروعك",
-      desc: "تبحث عن Content Marketing Specialist عن بُعد أو بدوام كامل أو جزئي، أو تتعاقد على خطة ومحتوى لمشروعك؟ ابعت رابط صفحتك أو ملخص الوظيفة على واتساب أو البريد ونبدأ بمراجعة سريعة مجانية خلال 48 ساعة قبل أي التزام.",
+      desc: "تبحث عن Content Marketing Specialist عن بُعد أو بدوام كامل أو جزئي، أو محتاج خطة ومحتوى لمشروعك؟ ابعت رابط صفحتك أو ملخص الوظيفة على واتساب أو البريد وأرد عليك بأول ملاحظتين واضحتين خلال 48 ساعة.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "البريد الإلكتروني", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
@@ -545,9 +545,9 @@ const PORTFOLIO = {
       secondaryCta: "Discuss a Project or Role ↗",
       secondaryHref: "https://wa.me/201140540152",
       meta: [
-        "Strategy-first setup from zero or turnarounds for quiet accounts",
-        "Hands-on across B2B factories, contracting firms, and growing businesses",
-        "Flexible engagement: freelance sprints, retainers, remote, part/full-time, or relocation"
+        "Blank-slate launches or turnarounds for stalled accounts",
+        "Hands-on across B2B factories, contractors, and growing brands",
+        "Freelance sprints, retainers, remote, full/part-time, or relocation"
       ],
       portraitName: "Mahmoud Hosni Ayad",
       portraitTitle: "Content Marketer · Copywriter"
@@ -595,7 +595,7 @@ const PORTFOLIO = {
           { text: "Since Jul 2026 (Ongoing) | $0 Ad Spend", style: "neutral" }
         ],
         title: "Tiba Group TG (Plastic Toy Factory)",
-        subtitle: "Built all 4 factory channels completely from zero followers and turned buyer questions into 1,464 organic Messenger contacts on $0 ads.",
+        subtitle: "Launched all 4 factory channels with zero prior audience and turned buyer questions into 1,464 organic Messenger contacts on $0 ad spend.",
         metrics: [
           { val: "1,464", lbl: "Organic Messenger Contacts (1.5K Total)" },
           { val: "478.2K", lbl: "Organic FB Views (478,201 · $0 Ads)" },
@@ -603,8 +603,8 @@ const PORTFOLIO = {
         ],
         stages: [
           {
-            label: "Launch From Zero & My Role",
-            text: "The factory had zero prior social accounts or followers. I launched all 4 brand-new pages from scratch (Facebook, Instagram, TikTok, LinkedIn), owning strategy, calendars, copy, Reel scripts, comment workflows, and KPI reviews alongside designers and sales."
+            label: "Starting From Scratch & My Role",
+            text: "The factory had no social pages or audience yet. I launched all 4 channels (Facebook, Instagram, TikTok, LinkedIn), owning strategy, calendars, copy, Reel scripts, comment workflows, and KPI reviews alongside designers and sales."
           },
           {
             label: "The Angle That Drove Organic Reach",
@@ -612,7 +612,7 @@ const PORTFOLIO = {
           },
           {
             label: "Verified Organic Results (Jul 1 through Dec 23, 2026)",
-            text: "Meta Insights logged <strong>478,201 organic Facebook views</strong>: <strong>356,225</strong> Reels (39) + <strong>87,733</strong> Photos (31) + <strong>19,106</strong> multi-photo + <strong>9,122</strong> links + <strong>3,568</strong> others + <strong>2,429</strong> Stories (16) + <strong>19</strong> Live (1-view Meta rounding), plus <strong>17,474 IG-only views</strong> = <strong>495,675 combined (495.7K · $0 ads)</strong>, reaching <strong>206.8K viewers</strong>, <strong>9.6K interactions</strong>, <strong>27.7K visits</strong>, <strong>3.5K follows</strong>, <strong>482 link clicks</strong>, and <strong>1,464 organic Messenger contacts</strong> (1,428 new). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
+            text: "Meta Insights logged <strong>478,201 organic Facebook views</strong>: <strong>356,225</strong> Reels (39) + <strong>87,733</strong> Photos (31) + <strong>19,106</strong> multi-photo + <strong>9,122</strong> links + <strong>3,568</strong> others + <strong>2,429</strong> Stories (16) + <strong>19</strong> Live (1-view rounding difference in Meta), plus <strong>17,474 IG-only views</strong> = <strong>495,675 combined (495.7K · $0 ads)</strong>, reaching <strong>206.8K viewers</strong>, <strong>9.6K interactions</strong>, <strong>27.7K visits</strong>, <strong>3.5K follows</strong>, <strong>482 link clicks</strong>, and <strong>1,464 organic Messenger contacts</strong> (1,428 new). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -731,7 +731,7 @@ const PORTFOLIO = {
           { text: "May to Nov 2026 | Riyadh Remote", style: "neutral" }
         ],
         title: "DAM Business Development & Saudi Accounts",
-        subtitle: "Built from scratch (brief, company profile study, strategy, content plan, ideas, copy, Reel scripts, and shoot direction; everything except editing), tailored per platform across Facebook, Instagram, TikTok, and X.",
+        subtitle: "Launched and managed multi-platform Riyadh B2B accounts end to end (except video editing), generating 178.5K+ organic views across IG and TikTok on $0 ad spend.",
         metrics: [
           { val: "178.5K+", lbl: "Saudi Views (Part of 674K+ Total · $0 Ads)" },
           { val: "4.9x", lbl: "Avg. Video vs. Photo on TikTok (@damalmashru0)" },
@@ -744,11 +744,11 @@ const PORTFOLIO = {
           },
           {
             label: "Dam Almashru, Al Montazem & GeoDrill Launch",
-            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>160,222 organic views</strong> (<strong>131,849</strong> across 25 IG Reels, 19 shown in collage = 129.1K incl. one 114K episode with 7,107 likes, + <strong>28,373</strong> across 27 TikTok posts where videos averaged <strong>4.9x</strong> photo views, top video <strong>4,870</strong> / 36 saves). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,264 views</strong> (<strong>10,326</strong> across 6 TikTok videos ÷ 12 followers = <strong>860x</strong>, top video <strong>4,315</strong> / 38 shares, + <strong>6,938</strong> across 5 IG Reels ÷ 50 followers = <strong>138x</strong>). <strong>GeoDrill:</strong> Dual-track B2B launch from zero (<strong>29 published posts</strong>, 14 Highlights, 19-slide deck, <strong>244-item</strong> content bank; 1,007 early views counted in the <strong>178,493</strong> total only)."
+            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>160,222 organic views</strong> (<strong>131,849</strong> across 25 IG Reels, 19 shown in collage = 129.1K incl. one 114K episode with 7,107 likes, + <strong>28,373</strong> across 27 TikTok posts where videos averaged <strong>4.9x</strong> photo views, top video <strong>4,870</strong> / 36 saves). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,264 views</strong> (<strong>10,326</strong> across 6 TikTok videos ÷ 12 followers = <strong>860x</strong>, top video <strong>4,315</strong> / 38 shares, + <strong>6,938</strong> across 5 IG Reels ÷ 50 followers = <strong>138x</strong>). <strong>GeoDrill:</strong> Dual-track B2B launch (<strong>29 published posts</strong>, 14 Highlights, 19-slide deck, <strong>244-item</strong> content bank, plus 1,007 early launch views included in the <strong>178,493</strong> total)."
           },
           {
             label: "Strategic Shift From July Meta Audit",
-            text: "A 14-day @damalmashru Meta audit showed <strong>2 Reels brought 4.6K views vs. 118</strong> for static posts (<strong>39x</strong>, <strong>97.2% non-followers</strong>) across July's <strong>9 posts</strong>, pivoting subsequent plans to engineer dialogue and contract-check Reels.",
+            text: "A 14-day @damalmashru Meta audit showed <strong>2 Reels brought 4.6K views vs. 118</strong> for static posts (<strong>39x</strong>, <strong>97.2% non-followers</strong>) across July's <strong>9 posts</strong>, shifting later calendars toward engineer Q&A and contract-check Reels.",
             amber: true
           }
         ],
@@ -789,7 +789,7 @@ const PORTFOLIO = {
             tab: "IG Highlights (24)",
             img: "assets/img/dam-highlights-plan.png",
             light: true,
-            note: "5 profile Highlight tracks (24 planned stories across About, Services, Projects, Consult, Systems) with interactive polls."
+            note: "5 profile Highlight tracks (24 planned stories across About, Services, Projects, Consult, Systems) with poll stickers."
           },
           {
             tab: "GeoDrill Setup (38)",
@@ -807,7 +807,7 @@ const PORTFOLIO = {
           { text: "KSA Timber B2B & Retail Boutique", style: "neutral" }
         ],
         title: "MAK Co. (Mokbel A. Al Khalaf Sons | Timber & Building Materials)",
-        subtitle: "Prepared and presented a B2B & retail content strategy for a Saudi supplier operating since 1975, approved by leadership upon handover.",
+        subtitle: "B2B and retail content strategy for a Saudi supplier operating since 1975, approved by leadership as a ready-to-launch plan.",
         metrics: [
           { val: "Since 1975", lbl: "Saudi Supply Heritage" },
           { val: "4 Channels", lbl: "B2B & Retail Channel Plan" },
@@ -866,7 +866,7 @@ const PORTFOLIO = {
           bullets: [
             "Audit your business, competitors, and buyer questions to sharpen positioning",
             "Map content pillars, channel roles, and a practical monthly publishing calendar",
-            "Review Meta Insights performance to double down on formats bringing inquiries"
+            "Review Meta Insights performance to scale the formats driving inquiries"
           ],
           foot: "Engagement: One-off setup sprint, monthly retainer, or in-house team"
         },
@@ -878,7 +878,7 @@ const PORTFOLIO = {
           bullets: [
             "Write posts & carousels in Egyptian and Gulf Arabic plus English business copy",
             "Write Reel scripts & on-site shoot direction showcasing real factory/project proof",
-            "Craft Ad Copy & Hooks plus WhatsApp quick-reply scripts to qualify inquiries"
+            "Write ad copy, hooks, and WhatsApp quick-reply scripts to qualify inquiries"
           ],
           foot: "Engagement: Script/copy packages, ongoing monthly care, or remote role"
         }
@@ -980,7 +980,7 @@ const PORTFOLIO = {
     processHeader: {
       eyebrow: "How I Work",
       title: "How I build account strategy before writing the first post",
-      lead: "I start from buyer questions and competitor gaps to map the strategy first, then produce posts and Reels focused on clear inquiries."
+      lead: "I start from buyer questions and competitor gaps to map the plan first, then produce posts and Reels built to turn attention into inquiries."
     },
     processSteps: [
       {
@@ -996,7 +996,7 @@ const PORTFOLIO = {
       {
         num: "03",
         title: "Inquiry flows & analytics review",
-        text: "I connect content and comment prompts to WhatsApp, Messenger, and Google Business flows, reviewing Meta Insights regularly to scale formats bringing clear inquiries."
+        text: "I connect content and comment prompts to WhatsApp, Messenger, and Google Business flows, reviewing Meta Insights regularly to scale what converts."
       }
     ],
     collab: {
@@ -1008,7 +1008,7 @@ const PORTFOLIO = {
         },
         {
           title: "New brand launches & existing rebuilds",
-          text: "Built strategies from zero for Tiba Group, Dam Almashru, and GeoDrill and relaunched active companies (United Print, MAK proposal), backed by prior retail quota attainment (116% at Imtenan)."
+          text: "Launched accounts for Tiba Group, Dam Almashru, and GeoDrill and rebuilt active brands (United Print, MAK proposal), backed by a direct-sales track record (hitting 116% of monthly quota at Imtenan)."
         },
         {
           title: "Arabic, English & Ad Copy",
@@ -1029,7 +1029,7 @@ const PORTFOLIO = {
     ],
     cta: {
       title: "Ready to start with your team or on your project",
-      desc: "Hiring a Content Marketing Specialist (full-time, part-time, remote, or relocation), or looking for a freelance strategist? Send your page link or brief on WhatsApp or Email to start with a free 48-hour account review before any commitment.",
+      desc: "Hiring a Content Marketing Specialist (full-time, part-time, remote, or relocation) or need a freelance strategist? Send your page link or role brief on WhatsApp or email and I will reply with two concrete observations within 48 hours.",
       items: [
         { type: "WhatsApp", val: "+20 114 054 0152", url: "https://wa.me/201140540152", ltr: true },
         { type: "Email", val: "hosni9167@gmail.com", url: "mailto:hosni9167@gmail.com", ltr: true },
