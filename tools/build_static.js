@@ -49,11 +49,13 @@ function renderDocument(lang) {
   <meta property="og:locale:alternate" content="${ogAltLocale}" />
   <meta property="og:title" content="${escAttr(t.docTitle)}" />
   <meta property="og:description" content="${escAttr(t.metaDescription)}" />
-  <meta property="og:image" content="${baseUrl}assets/img/mahmoud-portrait.jpg" />
+  <meta property="og:image" content="${baseUrl}assets/img/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escAttr(t.docTitle)}" />
   <meta name="twitter:description" content="${escAttr(t.metaDescription)}" />
-  <meta name="twitter:image" content="${baseUrl}assets/img/mahmoud-portrait.jpg" />
+  <meta name="twitter:image" content="${baseUrl}assets/img/og-cover.png" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23165B4C'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='22' fill='%23FFFFFF'%3EMHA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

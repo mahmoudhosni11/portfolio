@@ -1,46 +1,77 @@
 {
-  "lastVerified": "2026-12-16",
-  "cvSyncReminder": "Keep 01_ATS_Companies and 02_Visual_Direct synced manually with these canonical metrics; omit Date of birth and keep Meta Ads Copy & Hooks.",
+  "lastVerified": "2026-12-24",
+  "cvSyncReminder": "Keep the unified 1-page Master CV synced manually with these canonical metrics; omit Date of birth and keep Meta Ads Copy & Hooks.",
   "metrics": {
-    "tiba_organic_views": {
-      "display": "463.3K+",
-      "exact": "463,344",
-      "breakdown": "344,417 (37 Reels) + 86,770 (28 Photos) + 18,719 (Multi photo) + 7,763 (Links) + 3,493 (Others) + 2,163 (11 Stories) + 19 (Live) = 463,344",
-      "period": "Jul 1 - Dec 16, 2026",
+    "combined_egypt_saudi": {
+      "display": "674K+",
+      "exact": "674,167",
+      "breakdown": "Tiba Group TG (478,201 FB + 17,474 incremental IG = 495,675) + Saudi accounts (~178,492: DAM Almashru ~160,222 + Al Montazem 17,263 + GeoDrill 1,007) = ~674,167",
       "paidSplit": "From ads: 0 (0%)",
-      "source": "assets/img/tg-organic.png, assets/img/tg-results.png, assets/img/tg-formats.png"
+      "source": "Meta Insights (Dec 23) + public IG/TikTok Reel & video counts (Dec 24)"
+    },
+    "tiba_organic_views": {
+      "display": "478.2K",
+      "exact": "478,201",
+      "ig_incremental": "17,474",
+      "combined_display": "495.7K",
+      "combined_exact": "495,675",
+      "period": "Jul 1 - Dec 23, 2026",
+      "paidSplit": "From ads: 0 (0%)",
+      "source": "assets/img/tg-organic.png (Dec 23 Content overview), Meta Insights"
     },
     "tiba_viewers": {
-      "display": "198.4K",
-      "exact": "198,418",
-      "period": "Jul 1 - Dec 16, 2026",
-      "source": "assets/img/tg-results.png, assets/img/tg-organic.png"
+      "display": "206.8K",
+      "exact": "206,811",
+      "period": "Jul 1 - Dec 23, 2026",
+      "source": "Meta Insights (Dec 23)"
     },
     "tiba_three_second_views": {
-      "display": "138.7K",
-      "period": "Jul 1 - Dec 16, 2026",
+      "display": "141.8K",
+      "period": "Jul 1 - Dec 23, 2026",
       "source": "assets/img/tg-organic.png"
     },
+    "tiba_interactions": {
+      "display": "9.6K",
+      "period": "Jul 1 - Dec 23, 2026",
+      "source": "assets/img/tg-organic.png"
+    },
+    "tiba_visits": {
+      "display": "27.7K",
+      "period": "Jul 1 - Dec 23, 2026",
+      "source": "Meta Insights (Dec 23)"
+    },
+    "tiba_follows": {
+      "display": "3.5K",
+      "period": "Jul 1 - Dec 23, 2026",
+      "source": "Meta Insights (Dec 23)"
+    },
+    "tiba_link_clicks": {
+      "display": "482",
+      "period": "Jul 1 - Dec 23, 2026",
+      "source": "Meta Insights (Dec 23)"
+    },
     "tiba_watch_time": {
-      "display": "26d 9h",
-      "period": "Jul 1 - Dec 16, 2026",
+      "display": "27d",
+      "period": "Jul 1 - Dec 23, 2026",
       "source": "assets/img/tg-organic.png"
     },
     "tiba_organic_contacts": {
-      "display": "1,452",
+      "display": "1,464",
       "totalContacts": "1.5K",
       "conversationsStarted": "1.6K",
-      "newContacts": "1,414",
-      "period": "Jul 1 - Dec 14, 2026",
+      "newContacts": "1,428",
+      "period": "Jul 1 - Dec 23, 2026",
       "paidSplit": "Paid: 0 (0%)",
-      "source": "assets/img/tg-messaging.png"
+      "source": "Meta Insights Messaging (Dec 23)"
     },
     "tiba_published_counts": {
-      "reels": "37",
-      "photos": "28",
-      "feedCoreTotal": "65",
-      "stories": "11",
-      "source": "assets/img/tg-formats.png"
+      "reels": "39",
+      "reels_views": "356,225",
+      "photos": "31",
+      "photos_views": "87,733",
+      "stories": "16",
+      "stories_views": "2,429",
+      "source": "Meta Insights Formats (Dec 23)"
     },
     "tiba_top_posts": {
       "post1_views": "61.7K+",
@@ -51,7 +82,34 @@
       "post3_views": "50.7K+",
       "post3_exact_table": "50,745",
       "post3_comments": "273",
-      "source": "assets/img/tg-reel1-stats.png, assets/img/tg-organic.png, assets/img/ig-tg-post3.jpg"
+      "source": "assets/img/tg-reel1-stats.png, assets/img/ig-tg-post3.jpg"
+    },
+    "saudi_verified_organic": {
+      "total_display": "178.5K",
+      "total_exact": "178,492",
+      "dam_almashru_total": "160,222",
+      "dam_almashru_ig_views": "131,849",
+      "dam_almashru_ig_reels": "25",
+      "dam_almashru_ig_top_reel": "114K",
+      "dam_almashru_ig_top_likes": "7,107",
+      "dam_almashru_ig_top_comments": "22",
+      "dam_almashru_tt_views": "28,373",
+      "dam_almashru_tt_posts": "27",
+      "dam_almashru_tt_lift": "4.9x",
+      "dam_almashru_tt_top": "4,870",
+      "dam_almashru_tt_top_saves": "36",
+      "almontazem_total": "17,263",
+      "almontazem_ig_views": "6,938",
+      "almontazem_ig_reels": "5",
+      "almontazem_ig_ratio": "138x",
+      "almontazem_tt_views": "10,325",
+      "almontazem_tt_videos": "6",
+      "almontazem_tt_ratio": "860x",
+      "almontazem_tt_top": "4,314",
+      "almontazem_tt_top_shares": "38",
+      "geodrill_launch_posts": "29",
+      "geodrill_accounts": "2",
+      "note": "Do not headline small GeoDrill view counts (881 / 126); present GeoDrill as a dual-track B2B brand launch from zero."
     },
     "united_print_reel1": {
       "views": "1,072",
@@ -118,7 +176,7 @@
       "competitors_range": "5 to 8",
       "platforms": "4",
       "roadmap_weeks": "12",
-      "source": "MAK - البريف والاستراتيجية الشاملة.xlsx, MAK - Full Strategy.xlsx, assets/img/mak-channels.png, assets/img/mak-roadmap.png"
+      "source": "MAK Strategy Decks, assets/img/mak-channels.png, assets/img/mak-roadmap.png"
     },
     "imtenan_sales": {
       "quota": "116%",

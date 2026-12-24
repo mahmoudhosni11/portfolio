@@ -60,6 +60,7 @@ const usedImgs = new Set();
   PORTFOLIO[l].copySamples.forEach(s => usedImgs.add(path.basename(s.img)));
 });
 usedImgs.add("mahmoud-portrait.jpg");
+usedImgs.add("og-cover.png");
 
 const imgDir = path.join(ROOT_DIR, "assets", "img");
 const diskImgs = new Set(fs.readdirSync(imgDir));
@@ -76,6 +77,7 @@ if (!fs.existsSync(pdfPath) || fs.statSync(pdfPath).size < 10000) fail("Missing 
 const numbersData = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, "numbers.json"), "utf8"));
 const m = numbersData.metrics;
 const coreTokens = [
+  m.combined_egypt_saudi.display,
   m.tiba_organic_views.display,
   m.tiba_organic_views.exact,
   m.tiba_viewers.display,
@@ -85,6 +87,10 @@ const coreTokens = [
   m.tiba_published_counts.photos,
   m.tiba_top_posts.post1_views,
   m.tiba_top_posts.post1_non_followers,
+  m.saudi_verified_organic.dam_almashru_ig_top_reel,
+  m.saudi_verified_organic.dam_almashru_ig_top_likes,
+  m.saudi_verified_organic.dam_almashru_tt_lift,
+  m.saudi_verified_organic.almontazem_tt_ratio,
   m.united_print_reel1.views,
   m.united_print_reel1.age_35_44,
   m.united_print_7days.views,
@@ -102,14 +108,14 @@ coreTokens.forEach(tok => {
   if (!arDisk.includes(tok)) fail(`index.html missing core metric "${tok}" from numbers.json`);
   if (!enDisk.includes(tok)) fail(`en/index.html missing core metric "${tok}" from numbers.json`);
 });
-if (!arDisk.includes("26 يوم و 9 س")) fail('index.html missing Arabic watch time "26 يوم و 9 س"');
-if (!enDisk.includes(m.tiba_watch_time.display)) fail('en/index.html missing watch time "26d 9h"');
+if (!arDisk.includes("27 يوم")) fail('index.html missing Arabic watch time "27 يوم"');
+if (!enDisk.includes(m.tiba_watch_time.display)) fail('en/index.html missing watch time "27d"');
 
 // Check meta/og descriptions specifically include headline proof numbers
 [PORTFOLIO.ar.metaDescription, PORTFOLIO.en.metaDescription].forEach((desc, i) => {
   const tag = i === 0 ? "ar" : "en";
   if (desc.length > 160) fail(`Meta description (${tag}) too long (${desc.length} > 160 chars)`);
-  ["463.3K+", "1,452"].forEach(k => {
+  ["674K+", "1,464"].forEach(k => {
     if (!desc.includes(k)) fail(`Meta description (${tag}) missing key metric ${k}`);
   });
 });
@@ -118,7 +124,8 @@ if (!enDisk.includes(m.tiba_watch_time.display)) fail('en/index.html missing wat
 const forbiddenGlobal = [
   "\u2014", "\u2013", "\u0640",
   "+2,320%", "+2,326%", "+15,800%", "93%+", "35.9%", "~64", "36 Reels",
-  "463,021", "463.0K", "1,064", "2,275", "34.1%", "138.6K", "12 ستوري", "12 Stories",
+  "463,021", "463.0K", "463,344", "463.3K", "1,452", "138.7K", "37 Reels", "28 Photos", "11 Stories", "26d 9h", "26 يوم و 9 س",
+  "1,064", "2,275", "34.1%", "138.6K", "12 ستوري", "12 Stories",
   "1 يونيو", "Jun 1", "(B1+)", "مسكت الاستراتيجية", "شوف دراسات",
   "Sales Leads", "المؤسسات الكبرى", "enterprise plans",
   "Meta Ads Manager (Setup", "Setup & Ad Copy", "61K+",
@@ -156,9 +163,11 @@ if (errors.length) {
 
 console.log("ALL STATIC & METRIC CHECKS PASSED!");
 console.log("\n=== CV SYNC CHECKLIST (from numbers.json · lastVerified " + numbersData.lastVerified + ") ===");
-console.log("  [Tiba TG]   Views: " + m.tiba_organic_views.display + " (" + m.tiba_organic_views.exact + " | $0 ads) | Viewers: " + m.tiba_viewers.display);
-console.log("  [Tiba TG]   Contacts: " + m.tiba_organic_contacts.display + " organic Messenger | Formats: " + m.tiba_published_counts.reels + " Reels, " + m.tiba_published_counts.photos + " Photos");
+console.log("  [Combined]  Views: " + m.combined_egypt_saudi.display + " (" + m.combined_egypt_saudi.exact + " | $0 ads)");
+console.log("  [Tiba TG]   FB Views: " + m.tiba_organic_views.display + " (" + m.tiba_organic_views.exact + " | $0 ads) | +IG = " + m.tiba_organic_views.combined_display + " | Viewers: " + m.tiba_viewers.display);
+console.log("  [Tiba TG]   Contacts: " + m.tiba_organic_contacts.display + " organic Messenger | Formats: " + m.tiba_published_counts.reels + " Reels, " + m.tiba_published_counts.photos + " Photos, " + m.tiba_published_counts.stories + " Stories");
 console.log("  [Tiba TG]   Engagement: " + m.tiba_three_second_views.display + " 3s views | Watch time: " + m.tiba_watch_time.display + " | Top Reel non-followers: " + m.tiba_top_posts.post1_non_followers);
+console.log("  [Saudi]     Total: ~" + m.saudi_verified_organic.total_display + " | Top Reel: " + m.saudi_verified_organic.dam_almashru_ig_top_reel + " (" + m.saudi_verified_organic.dam_almashru_ig_top_likes + " likes) | TikTok lift: " + m.saudi_verified_organic.dam_almashru_tt_lift + " | Al Montazem TT: " + m.saudi_verified_organic.almontazem_tt_ratio);
 console.log("  [United P.] Reel #1: " + m.united_print_reel1.views + " views | Decision-makers (35-44): " + m.united_print_reel1.age_35_44 + " | 7d views: " + m.united_print_7days.views + " (" + m.united_print_7days.reels_share_of_views + " Reels) | 28d Shares: " + m.united_print_28d_interactions.shares);
 console.log("  [DAM Audit] " + m.dam_july_audit.ratio + " (" + m.dam_july_audit.reels_views + " vs " + m.dam_july_audit.static_views + ", 14d window, " + m.dam_july_audit.non_followers + " non-followers)");
 console.log("  [GeoDrill]  Bank: " + m.geodrill_deliverables.master_bank_total + " items (" + m.geodrill_deliverables.geotech_bank + " Geotech + " + m.geodrill_deliverables.contracting_bank + " Contracting + " + m.geodrill_deliverables.shared_tiktok + " TikTok)");
