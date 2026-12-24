@@ -17,8 +17,8 @@ const PORTFOLIO = {
     },
     hero: {
       badge: "القاهرة (GMT+2) · متاح عن\u00A0بُعد عالميا، فريلانس، دوام كامل أو جزئي، والسفر",
-      titleHtml: 'استراتيجية محتوى السوشيال ميديا <span class="accent">تحوّل حساباتك لاستفسارات شراء.</span>',
-      subHtml: 'أساعد الشركات والمصانع والعلامات التجارية على تأسيس صفحاتها من الصفر أو تنشيط الحسابات القائمة لجلب استفسارات شراء، عبر بناء خطة المحتوى أولا ثم كتابة البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات التواصل.',
+      titleHtml: 'خطة محتوى قبل أول بوست، <span class="accent">عشان حساباتك تجيب استفسارات شراء.</span>',
+      subHtml: 'أساعد الشركات والمصانع على تأسيس صفحاتها من الصفر أو تحريك حساباتها الواقفة، بالتركيز على أسئلة المشتري في البوستات وسكريبتات <span class="ltr-num">Reels</span> ومسارات الرد لواتساب.',
       primaryCta: "استعرض دراسات الحالة",
       secondaryCta: "تواصل لمشروع أو وظيفة ↗",
       secondaryHref: "https://wa.me/201140540152",
@@ -86,7 +86,7 @@ const PORTFOLIO = {
           },
           {
             label: "الزاوية التسويقية وبناء الثقة",
-            text: "بدل كلام الترويج المعتاد، بنيت سكريبتات Reels على أكثر 3 اعتراضات تهم التاجر (العدد الصافي بالقطعة، متانة الخامة ضد الكسر، وسرعة الشحن) عبر <strong>39 Reels</strong> و<strong>31 صورة</strong> و<strong>16 ستوري</strong>، مما دفع التفاعل العضوي واكتشاف غير المتابعين."
+            text: "بدل كلام الترويج المعتاد، بنيت سكريبتات Reels على أكثر 3 اعتراضات تهم التاجر (العدد الصافي بالقطعة، متانة الخامة ضد الكسر، وسرعة الشحن) عبر <strong>39 Reels</strong> و<strong>31 صورة</strong> و<strong>16 ستوري</strong>، وده اللي حرّك التفاعل العضوي ووصول غير المتابعين."
           },
           {
             label: "النتائج العضوية (1 يوليو حتى 23 ديسمبر 2026)",
@@ -539,8 +539,8 @@ const PORTFOLIO = {
     },
     hero: {
       badge: "Cairo (GMT+2) · Open to global remote, freelance, full/part-time & relocation",
-      titleHtml: 'Social media strategy and content <span class="accent">that bring you buyer inquiries.</span>',
-      subHtml: 'I help B2B firms, factories, and consumer brands launch social pages from zero or turn quiet accounts into steady buyer inquiries through strategy-first planning, <span class="ltr-num">Reel</span> scripts, and conversion copy.',
+      titleHtml: 'Strategy first. Content that <span class="accent">brings real buyer inquiries.</span>',
+      subHtml: 'I help B2B firms, factories, and brands launch from zero or wake up quiet pages using buyer objection research, <span class="ltr-num">Reel</span> scripts, and direct copy that sends people to WhatsApp and Messenger.',
       primaryCta: "Case Studies & Results",
       secondaryCta: "Discuss a Project or Role ↗",
       secondaryHref: "https://wa.me/201140540152",
