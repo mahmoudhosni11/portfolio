@@ -34,12 +34,12 @@ const PORTFOLIO = {
       {
         num: "674K+",
         label: "مشاهدة عضوية مجمعة (مصر والسعودية · 0 إعلانات)",
-        source: "طيبة جروب TG + حسابات DAM بالسعودية · حتى 23 ديسمبر"
+        source: "مايو - ديسمبر 2026 · طيبة جروب TG + حسابات DAM بالسعودية"
       },
       {
         num: "1,464",
-        label: "جهة اتصال عضوية عبر Messenger (0 إعلانات)",
-        source: "مصنع طيبة جروب · 1 يوليو - 23 ديسمبر 2026"
+        label: "جهة اتصال عضوية عبر Messenger (في أقل من 6 أشهر)",
+        source: "طيبة جروب TG · 1 يوليو - 23 ديسمبر 2026 (0 إعلانات)"
       },
       {
         num: "178.5K+",
@@ -73,7 +73,7 @@ const PORTFOLIO = {
           { text: "منذ يوليو 2026 (مستمر) | 0 إعلانات", style: "neutral" }
         ],
         title: "مصنع طيبة جروب TG (Tiba Group)",
-        subtitle: "أسسنا الصفحات الأربع للمصنع من الصفر (0 متابعين) وحوّلنا أسئلة التجار إلى 1,464 جهة اتصال عضوية على Messenger.",
+        subtitle: "أسسنا الصفحات الأربع للمصنع من الصفر (0 متابعين) وحوّلنا أسئلة التجار إلى 1,464 جهة اتصال عضوية على Messenger في أقل من 6 أشهر.",
         metrics: [
           { val: "1,464", lbl: "جهة اتصال على Messenger (1.5K إجمالي)" },
           { val: "478.2K", lbl: "مشاهدة FB عضوية (478,201 · 0 إعلانات)" },
@@ -209,7 +209,7 @@ const PORTFOLIO = {
           { text: "مايو إلى نوفمبر 2026 | عن بُعد", style: "neutral" }
         ],
         title: "تطوير أعمال DAM وشركات المقاولات والهندسة السعودية",
-        subtitle: "تأسيس وإدارة محتوى حسابات مقاولات وهندسة في الرياض من البداية (ما عدا المونتاج) بإجمالي 178.5K+ مشاهدة عضوية دون ريال إعلانات.",
+        subtitle: "تأسيس وإدارة محتوى حسابات مقاولات وهندسة في الرياض (مايو - نوفمبر 2026، ما عدا المونتاج) بإجمالي 178.5K+ مشاهدة عضوية دون ريال إعلانات.",
         metrics: [
           { val: "178.5K+", lbl: "مشاهدات السعودية (ضمن إجمالي 674K+ · 0 إعلانات)" },
           { val: "4.9x", lbl: "متوسط فيديو مقابل صور TikTok (@damalmashru0)" },
@@ -556,12 +556,12 @@ const PORTFOLIO = {
       {
         num: "674K+",
         label: "Combined organic views (Egypt & KSA · $0 ads)",
-        source: "Tiba Group TG + DAM Saudi accounts · through Dec 23"
+        source: "May - Dec 2026 · Tiba Group TG + DAM Saudi accounts"
       },
       {
         num: "1,464",
-        label: "Organic Messenger contacts ($0 ads)",
-        source: "Tiba Group TG · Jul 1 - Dec 23, 2026"
+        label: "Organic Messenger contacts (under 6 months)",
+        source: "Tiba Group TG · Jul 1 - Dec 23, 2026 ($0 ads)"
       },
       {
         num: "178.5K+",
@@ -595,7 +595,7 @@ const PORTFOLIO = {
           { text: "Since Jul 2026 (Ongoing) | $0 Ad Spend", style: "neutral" }
         ],
         title: "Tiba Group TG (Plastic Toy Factory)",
-        subtitle: "Launched all 4 factory channels with zero prior audience and turned buyer questions into 1,464 organic Messenger contacts on $0 ad spend.",
+        subtitle: "Launched all 4 factory channels with zero prior audience and turned buyer questions into 1,464 organic Messenger contacts in under 6 months on $0 ad spend.",
         metrics: [
           { val: "1,464", lbl: "Organic Messenger Contacts (1.5K Total)" },
           { val: "478.2K", lbl: "Organic FB Views (478,201 · $0 Ads)" },
@@ -731,7 +731,7 @@ const PORTFOLIO = {
           { text: "May to Nov 2026 | Riyadh Remote", style: "neutral" }
         ],
         title: "DAM Business Development & Saudi Accounts",
-        subtitle: "Launched and managed multi-platform Riyadh B2B accounts end to end (except video editing), generating 178.5K+ organic views across IG and TikTok on $0 ad spend.",
+        subtitle: "Launched and managed multi-platform Riyadh B2B accounts over May - Nov 2026 (except video editing), generating 178.5K+ organic views across IG and TikTok on $0 ad spend.",
         metrics: [
           { val: "178.5K+", lbl: "Saudi Views (Part of 674K+ Total · $0 Ads)" },
           { val: "4.9x", lbl: "Avg. Video vs. Photo on TikTok (@damalmashru0)" },
