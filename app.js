@@ -42,9 +42,9 @@ const PORTFOLIO = {
         source: "مصنع طيبة جروب · 1 يوليو - 23 ديسمبر 2026"
       },
       {
-        num: "114K",
-        label: "أعلى Reel سعودي عضوي (7,107 إعجاب · 0 إعلانات)",
-        source: "@damalmashru · تأسيس من الصفر بدون إعلانات"
+        num: "178.5K+",
+        label: "مشاهدة عضوية بحسابات السعودية (IG + TikTok · 0 إعلانات)",
+        source: "@damalmashru و@almontazem_sa وGeoDrill · تأسيس من الصفر"
       },
       {
         num: "39x",
@@ -249,7 +249,7 @@ const PORTFOLIO = {
             tab: "خطة Highlights (24)",
             img: "assets/img/dam-highlights-plan.png",
             light: true,
-            note: "تخطيط 5 مسارات Highlights لإنستجرام (24 ستوري مخططة): من نحن، خدماتنا، مشاريعنا، استشارة مجانية، وأنظمة مع استيكرات تفاعلية."
+            note: "تخطيط 5 مسارات Highlights لإنستجرام (24 ستوري مخططة): من نحن، خدماتنا، مشاريعنا، استشارة مجانية، وأنظمة مع استيكرات استطلاع وأسئلة."
           },
           {
             tab: "تأسيس GeoDrill (38)",
@@ -546,9 +546,9 @@ const PORTFOLIO = {
         source: "Tiba Group TG · Jul 1 - Dec 23, 2026"
       },
       {
-        num: "114K",
-        label: "Top Saudi organic Reel (7,107 likes · $0 ads)",
-        source: "@damalmashru · Built from zero, $0 paid ads"
+        num: "178.5K+",
+        label: "Saudi organic views (IG + TikTok · $0 ads)",
+        source: "@damalmashru, @almontazem_sa & GeoDrill · Built from zero"
       },
       {
         num: "39x",
@@ -780,7 +780,7 @@ const PORTFOLIO = {
         stages: [
           {
             label: "Engagement & Handover",
-            text: "Prepared and presented alongside the business development team. MAK leadership approved the strategic deck upon delivery as an actionable blueprint; execution and post-handover revenue sit outside this engagement."
+            text: "Prepared and presented alongside the business development team. MAK leadership approved the strategic deck upon delivery as an actionable plan; execution and post-handover revenue sit outside this engagement."
           },
           {
             label: "Positioning Focus",
