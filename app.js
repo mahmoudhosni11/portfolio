@@ -43,8 +43,8 @@ const PORTFOLIO = {
       },
       {
         num: "178.5K+",
-        label: "مشاهدة عضوية بحسابات السعودية (IG + TikTok · 0 إعلانات)",
-        source: "@damalmashru و@almontazem_sa وGeoDrill · تأسيس من الصفر"
+        label: "منها مشاهدات السعودية (IG + TikTok · 0 إعلانات)",
+        source: "@damalmashru و@almontazem_sa وGeoDrill (ضمن إجمالي 674K+)"
       },
       {
         num: "39x",
@@ -90,7 +90,7 @@ const PORTFOLIO = {
           },
           {
             label: "النتائج العضوية (1 يوليو حتى 23 ديسمبر 2026)",
-            text: "سجلت Meta Insights إجمالي <strong>478,201 مشاهدة فيسبوك عضوية</strong> إضافة إلى <strong>17,474 مشاهدة Instagram</strong> غير مكررة (الإجمالي <strong>495.7K</strong> مقابل <strong>0 إعلانات</strong>): <strong>356,225</strong> للريلز و<strong>87,733</strong> للصور و<strong>2,429</strong> للستوري، مع <strong>206.8K مشاهد</strong> و<strong>9.6K تفاعل</strong> و<strong>27.7K زيارة</strong> و<strong>3.5K متابعة</strong> و<strong>482 نقرة رابط</strong> و<strong>1,464 جهة اتصال عضوية</strong> (1,428 جديدة). وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
+            text: "سجلت Meta Insights إجمالي <strong>478,201 مشاهدة فيسبوك عضوية</strong>: <strong>356,225</strong> للريلز (39 ريل) + <strong>87,733</strong> للصور (31 صورة) + <strong>19,106</strong> صور متعددة + <strong>9,122</strong> روابط + <strong>3,568</strong> صيغ أخرى + <strong>2,429</strong> للستوري (16 ستوري) + <strong>19</strong> للبث المباشر (فرق 1 بسبب تقريب Meta)، إضافة إلى <strong>17,474 مشاهدة Instagram</strong> غير مكررة = <strong>495,675 مشاهدة (495.7K · 0 إعلانات)</strong>، مع <strong>206.8K مشاهد</strong> و<strong>9.6K تفاعل</strong> و<strong>27.7K زيارة</strong> و<strong>3.5K متابعة</strong> و<strong>482 نقرة رابط</strong> و<strong>1,464 جهة اتصال عضوية</strong> (1,428 جديدة). وتصدرت المنشورات بأرقام <strong>61.7K+</strong> (<strong>96.6%</strong> غير متابعين) و<strong>53.7K+</strong> و<strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -211,9 +211,9 @@ const PORTFOLIO = {
         title: "تطوير أعمال DAM وشركات المقاولات والهندسة السعودية",
         subtitle: "بنيت الحسابات من الصفر (البريف، دراسة البروفايل، الاستراتيجية، الخطط، الأفكار، الكتابة، سكريبتات Reels، والتوجيه، ما عدا المونتاج) عبر Facebook و Instagram و TikTok و X بمحتوى يناسب جمهور كل منصة.",
         metrics: [
-          { val: "178.5K+", lbl: "مشاهدات عضوية بالسعودية (IG + TikTok · 0 إعلانات)" },
-          { val: "4.9x", lbl: "تفوق الفيديو على الصور في TikTok (@damalmashru0)" },
-          { val: "860x", lbl: "وصول TikTok مقابل المتابعين (@amontazem_sa)" }
+          { val: "178.5K+", lbl: "مشاهدات السعودية (ضمن إجمالي 674K+ · 0 إعلانات)" },
+          { val: "4.9x", lbl: "متوسط فيديو مقابل صور TikTok (@damalmashru0)" },
+          { val: "860x", lbl: "مجموع مشاهدات TikTok ÷ 12 متابع (@amontazem_sa)" }
         ],
         stages: [
           {
@@ -222,7 +222,7 @@ const PORTFOLIO = {
           },
           {
             label: "نتائج @damalmashru والأداء المنتظم + إطلاق GeoDrill",
-            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> نحو <strong>160.2K+ مشاهدة عضوية</strong> (131,849 على Instagram منها <strong>114K</strong> في إحدى حلقات سلسلة حوار مع المهندسين وحققت 7,107 إعجاب، و<strong>28,373</strong> على TikTok بفارق <strong>4.9x</strong> للفيديو مقابل الصور وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ) مع 5 مسارات Highlights (24 ستوري). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> حقق <strong>17,264 مشاهدة</strong> (<strong>10,326</strong> على TikTok بنسبة <strong>860x</strong> من المتابعين وأعلى فيديو <strong>4,315</strong> و38 مشاركة، و<strong>6,938</strong> على Instagram بنسبة <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين من الصفر (<strong>29 منشورا</strong> عبر حسابين متخصصين، عرض 19 شريحة، وبنك <strong>244 بندا</strong>)."
+            text: "<strong>دعم المشروع (@damalmashru / @damalmashru0):</strong> إجمالي <strong>160,222 مشاهدة عضوية</strong> (<strong>131,849</strong> عبر 25 Reels على Instagram منها 19 ظاهرة في اللوحة = 129.1K وإحدى حلقات سلسلة حوار مع المهندسين حققت 114K و7,107 إعجاب، + <strong>28,373</strong> عبر 27 منشور على TikTok بمتوسط فيديو أعلى <strong>4.9x</strong> من الصور الثابتة وأعلى فيديو <strong>4,870</strong> مشاهدة و36 حفظ). <strong>الأداء المنتظم (@almontazem_sa / @amontazem_sa):</strong> إجمالي <strong>17,264 مشاهدة</strong> (<strong>10,326</strong> عبر 6 فيديوهات TikTok ÷ 12 متابع = <strong>860x</strong> وأعلى فيديو <strong>4,315</strong> و38 مشاركة، + <strong>6,938</strong> عبر 5 Reels ÷ 50 متابع = <strong>138x</strong>). <strong>GeoDrill:</strong> إطلاق مزدوج لقطاعين من الصفر (<strong>29 منشور</strong> و14 مسار Highlight وعرض 19 شريحة وبنك <strong>244 فكرة</strong>؛ مع احتساب مشاهداتها المبكرة 1,007 ضمن الإجمالي <strong>178,493</strong> بدون إبرازها كرقم تسويقي)."
           },
           {
             label: "القرار بعد تدقيق يوليو (Meta Insights)",
@@ -565,8 +565,8 @@ const PORTFOLIO = {
       },
       {
         num: "178.5K+",
-        label: "Saudi organic views (IG + TikTok · $0 ads)",
-        source: "@damalmashru, @almontazem_sa & GeoDrill · Built from zero"
+        label: "incl. Saudi organic views (IG + TikTok · $0 ads)",
+        source: "@damalmashru, @almontazem_sa & GeoDrill (part of 674K+)"
       },
       {
         num: "39x",
@@ -612,7 +612,7 @@ const PORTFOLIO = {
           },
           {
             label: "Verified Organic Results (Jul 1 through Dec 23, 2026)",
-            text: "Meta Insights logged <strong>478,201 organic Facebook views</strong> plus <strong>17,474 incremental Instagram views</strong> (<strong>495.7K combined</strong>, <strong>$0 ads</strong>): <strong>356,225</strong> Reels, <strong>87,733</strong> Photos, and <strong>2,429</strong> Stories, reaching <strong>206.8K viewers</strong>, <strong>9.6K interactions</strong>, <strong>27.7K visits</strong>, <strong>3.5K follows</strong>, <strong>482 link clicks</strong>, and <strong>1,464 organic Messenger contacts</strong> (1,428 new). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
+            text: "Meta Insights logged <strong>478,201 organic Facebook views</strong>: <strong>356,225</strong> Reels (39) + <strong>87,733</strong> Photos (31) + <strong>19,106</strong> multi-photo + <strong>9,122</strong> links + <strong>3,568</strong> others + <strong>2,429</strong> Stories (16) + <strong>19</strong> Live (1-view Meta rounding), plus <strong>17,474 IG-only views</strong> = <strong>495,675 combined (495.7K · $0 ads)</strong>, reaching <strong>206.8K viewers</strong>, <strong>9.6K interactions</strong>, <strong>27.7K visits</strong>, <strong>3.5K follows</strong>, <strong>482 link clicks</strong>, and <strong>1,464 organic Messenger contacts</strong> (1,428 new). Top posts reached <strong>61.7K+</strong> (<strong>96.6%</strong> non-followers), <strong>53.7K+</strong>, and <strong>50.7K+</strong>.",
             amber: true
           }
         ],
@@ -733,9 +733,9 @@ const PORTFOLIO = {
         title: "DAM Business Development & Saudi Accounts",
         subtitle: "Built from scratch (brief, company profile study, strategy, content plan, ideas, copy, Reel scripts, and shoot direction; everything except editing), tailored per platform across Facebook, Instagram, TikTok, and X.",
         metrics: [
-          { val: "178.5K+", lbl: "Saudi Organic Views (IG + TikTok · $0 Ads)" },
-          { val: "4.9x", lbl: "TikTok Video vs. Photo Lift (@damalmashru0)" },
-          { val: "860x", lbl: "TikTok Reach vs. Followers (@amontazem_sa)" }
+          { val: "178.5K+", lbl: "Saudi Views (Part of 674K+ Total · $0 Ads)" },
+          { val: "4.9x", lbl: "Avg. Video vs. Photo on TikTok (@damalmashru0)" },
+          { val: "860x", lbl: "Total TikTok Views ÷ 12 Followers (@amontazem_sa)" }
         ],
         stages: [
           {
@@ -744,7 +744,7 @@ const PORTFOLIO = {
           },
           {
             label: "Dam Almashru, Al Montazem & GeoDrill Launch",
-            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>~160.2K+ organic views</strong> (131,849 on Instagram including one <strong>114K</strong> episode in the engineer Q&A series with 7,107 likes, plus <strong>28,373</strong> on TikTok with a <strong>4.9x</strong> video vs. photo lift and top video at <strong>4,870</strong> views / 36 saves) and 5 Highlights (24 stories). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,264 views</strong> (<strong>10,326</strong> TikTok = <strong>860x</strong> followers, top video <strong>4,315</strong> / 38 shares + <strong>6,938</strong> IG = <strong>138x</strong> followers). <strong>GeoDrill:</strong> Dual-track B2B launch from zero (<strong>29 published posts</strong> across 2 specialized accounts, 19-slide deck, and <strong>244-item</strong> content bank)."
+            text: "<strong>Dam Almashru (@damalmashru / @damalmashru0):</strong> <strong>160,222 organic views</strong> (<strong>131,849</strong> across 25 IG Reels, 19 shown in collage = 129.1K incl. one 114K episode with 7,107 likes, + <strong>28,373</strong> across 27 TikTok posts where videos averaged <strong>4.9x</strong> photo views, top video <strong>4,870</strong> / 36 saves). <strong>Al Montazem (@almontazem_sa / @amontazem_sa):</strong> <strong>17,264 views</strong> (<strong>10,326</strong> across 6 TikTok videos ÷ 12 followers = <strong>860x</strong>, top video <strong>4,315</strong> / 38 shares, + <strong>6,938</strong> across 5 IG Reels ÷ 50 followers = <strong>138x</strong>). <strong>GeoDrill:</strong> Dual-track B2B launch from zero (<strong>29 published posts</strong>, 14 Highlights, 19-slide deck, <strong>244-item</strong> content bank; 1,007 early views counted in the <strong>178,493</strong> total only)."
           },
           {
             label: "Strategic Shift From July Meta Audit",
