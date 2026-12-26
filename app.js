@@ -864,13 +864,13 @@ const PORTFOLIO = {
           },
           {
             tab: "4-Platform Plan",
-            img: "assets/img/mak-channels.png",
+            img: "assets/img/mak-channels-en.png",
             light: true,
             note: "Channel split: LinkedIn (B2B buyers), Instagram (Boutique HPL/MFC), TikTok (wholesalers), and X (company news)."
           },
           {
             tab: "12-Week Action Plan",
-            img: "assets/img/mak-roadmap.png",
+            img: "assets/img/mak-roadmap-en.png",
             light: true,
             note: "Recommended 4-stage rollout roadmap delivered inside the MAK strategy proposal."
           }
