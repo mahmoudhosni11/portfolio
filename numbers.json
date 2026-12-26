@@ -172,11 +172,13 @@
     },
     "mak_proposal": {
       "founded": "1975",
-      "personas": "5",
-      "competitors_range": "5 to 8",
+      "personas": "4 B2B (+ MAK Boutique)",
+      "competitors_range": "5",
       "platforms": "4",
       "roadmap_weeks": "12",
-      "source": "MAK Strategy Decks, assets/img/mak-channels.png, assets/img/mak-roadmap.png"
+      "market_est": "$4.1B by 2029 (2.2% CAGR, 85% B2B)",
+      "sheets": "6",
+      "source": "MAK - Full Strategy.xlsx (6 sheets), assets/img/mak-channels.png, assets/img/mak-roadmap.png, assets/img/mak-competitors.png, assets/img/mak-swot-rfq.png"
     },
     "imtenan_sales": {
       "quota": "116%",

@@ -285,24 +285,24 @@ const PORTFOLIO = {
           { text: "أخشاب ومواد بناء B2B & Retail | السعودية", style: "neutral" }
         ],
         title: "شركة MAK (مقبل الخلف وأبناؤه للأخشاب ومواد البناء)",
-        subtitle: "استراتيجية محتوى وحضور رقمي لمؤسسة توريد قائمة منذ 1975، تم إعدادها واعتمادها كخارطة عمل تفصل بين التوريد للشركات والديكور.",
+        subtitle: "استراتيجية تسويق وتحول رقمي B2B (6 شيتات) لمؤسسة توريد قائمة منذ 1975، تم اعتمادها كخارطة عمل تفصل بين المقاولين ومشاريع الديكور قبل التنفيذ.",
         metrics: [
-          { val: "منذ 1975", lbl: "خبرة وتوريد بالسعودية" },
-          { val: "4 منصات", lbl: "توزيع B2B ومشاريع الديكور" },
-          { val: "12 أسبوع", lbl: "خارطة تنفيذ من 4 مراحل" }
+          { val: "1975", lbl: "سنة التأسيس بالسعودية" },
+          { val: "5", lbl: "منافسين مسمّين بالخطة" },
+          { val: "12", lbl: "أسبوع تنفيذ (4 مراحل)" }
         ],
         stages: [
           {
             label: "نطاق المشروع والتسليم",
-            text: "أعددت العرض التقديمي بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة كخطة عمل جاهزة قبل مرحلة التنفيذ، وانتهت مهمتي عند التسليم."
+            text: "أعددت الاستراتيجية كاملة بالتعاون مع فريق تطوير الأعمال، واعتمدت إدارة MAK الوثيقة كخطة عمل جاهزة قبل مرحلة التنفيذ، وانتهت مهمتي عند التسليم دون ادعاء تنفيذ برمجة الموقع أو الإعلانات."
           },
           {
             label: "الزاوية التسويقية والتموضع",
-            text: "بنينا على خبرة التوريد منذ 1975 والوكالات العالمية (<strong>Stora Enso و Hunton و USI</strong>) لفصل رسالة المقاولين والمشتريات (<strong>B2B</strong>) عن مهندسي الديكور (<strong>MAK Boutique</strong>) ببوابة طلب تسعير واضحة."
+            text: "بنينا على خبرة التوريد منذ 1975 ومستودعات الرياض وجدة والدمام والوكالات العالمية (<strong>Stora Enso و Hunton و USI</strong>) لفصل رسالة المقاولين والمشتريات (<strong>B2B</strong>) عن مهندسي الديكور (<strong>MAK Boutique</strong>) وتحويل الموقع من كتالوج صامت إلى بوابة طلب تسعير <strong>RFQ</strong> مربوطة بنظام <strong>CRM</strong>."
           },
           {
-            label: "المخرجات المسلمة",
-            text: "<strong>5 شرائح مشترين</strong>، تحليل <strong>5 إلى 8 منافسين</strong>، خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مسار طلب عروض الأسعار، وخارطة <strong>12 أسبوعا</strong>.",
+            label: "المخرجات المسلمة (6 شيتات)",
+            text: "بريف الشركة و<strong>4 شرائح مشترين B2B</strong> (زائد مسار الديكور)، تحليل <strong>SWOT</strong>، مقارنة <strong>5 منافسين بالاسم</strong> وبيانات السوق (<strong dir=\"ltr\">$4.1B</strong> بحلول 2029)، خطة <strong>4 منصات</strong> (LinkedIn و Instagram و TikTok و X)، مواصفات <strong>B2B Portal</strong>، و<strong>Company Profile</strong>، و<strong>CRM</strong>، وخارطة <strong>12 أسبوعا</strong>.",
             amber: true
           }
         ],
@@ -317,6 +317,18 @@ const PORTFOLIO = {
             note: "الشريحة الافتتاحية للعرض التقديمي الرسمي المسلم لإدارة شركة MAK."
           },
           {
+            tab: "مصفوفة 5 منافسين",
+            img: "assets/img/mak-competitors.png",
+            light: true,
+            note: "تحليل التهديد وخطة المواجهة ضد مصدَر و ITCO والراشد ومدار وبن يماني (بيانات السوق: Data Bridge)."
+          },
+          {
+            tab: "SWOT وبوابة RFQ",
+            img: "assets/img/mak-swot-rfq.png",
+            light: true,
+            note: "ملخص SWOT ومواصفات الأصول الرقمية الأربعة المقترحة (B2B Portal و Company Profile و CRM والتصوير الميداني)."
+          },
+          {
             tab: "خطة المنصات الأربع",
             img: "assets/img/mak-channels.png",
             light: true,
@@ -326,7 +338,7 @@ const PORTFOLIO = {
             tab: "خارطة 12 أسبوع",
             img: "assets/img/mak-roadmap.png",
             light: true,
-            note: "خارطة 12 أسبوع الموصى بها في العرض المسلّم لإدارة MAK عبر 4 مراحل."
+            note: "خارطة 12 أسبوع الموصى بها في العرض المسلم لإدارة MAK عبر 4 مراحل."
           }
         ]
       }
@@ -807,24 +819,24 @@ const PORTFOLIO = {
           { text: "KSA Timber B2B & Retail Boutique", style: "neutral" }
         ],
         title: "MAK Co. (Mokbel A. Al Khalaf Sons | Timber & Building Materials)",
-        subtitle: "B2B and retail content strategy for a Saudi supplier operating since 1975, approved by leadership as a ready-to-launch plan.",
+        subtitle: "Full 6-sheet B2B marketing and digital-transformation strategy for a Saudi supplier operating since 1975, approved by leadership before execution.",
         metrics: [
           { val: "Since 1975", lbl: "Saudi Supply Heritage" },
-          { val: "4 Channels", lbl: "B2B & Retail Channel Plan" },
-          { val: "12 wks", lbl: "4-Phase Action Plan" }
+          { val: "5 Rivals", lbl: "Named Competitor Matrix" },
+          { val: "12 wks", lbl: "4-Phase Rollout Plan" }
         ],
         stages: [
           {
             label: "Engagement & Handover",
-            text: "Prepared and presented alongside the business development team. MAK leadership approved the strategic deck upon delivery as an actionable plan; execution and post-handover revenue sit outside this engagement."
+            text: "Prepared and presented alongside the business development team. MAK leadership approved the full strategy deck upon delivery as a ready-to-launch plan. Execution and development work sit outside this engagement."
           },
           {
             label: "Positioning Focus",
-            text: "Operating since 1975 with major warehouses and global agencies (<strong>Stora Enso, Hunton, USI</strong>), the strategy separated messaging for B2B contractors and procurement leads from retail interior designers (<strong>MAK Boutique</strong>)."
+            text: "Operating since 1975 with warehouses in Riyadh, Jeddah, and Dammam plus global agencies (<strong>Stora Enso, Hunton, USI</strong>), the strategy separated B2B contractors and procurement leads from interior designers (<strong>MAK Boutique</strong>) and specified turning a static catalog into an <strong>RFQ B2B portal</strong> tied to a <strong>CRM</strong>."
           },
           {
-            label: "Deliverables Handed Over",
-            text: "<strong>5 buyer personas</strong>, competitive benchmarking across <strong>5 to 8 suppliers</strong>, a <strong>4-platform plan</strong> (LinkedIn, Instagram, TikTok, X), quote-request flow, and a <strong>12-week rollout</strong> roadmap.",
+            label: "Deliverables Handed Over (6 Sheets)",
+            text: "Company brief and <strong>4 B2B buyer personas</strong> (plus retail decor track), <strong>SWOT</strong> diagnosis, <strong>5 named competitors</strong> (Masdar, ITCO, Al Rashed, Madar, Bin Yamani) with market sizing (<strong>$4.1B</strong> by 2029), a <strong>4-platform plan</strong> (LinkedIn, Instagram, TikTok, X), <strong>B2B Portal / Company Profile / CRM</strong> specs, and a <strong>12-week rollout</strong> roadmap.",
             amber: true
           }
         ],
@@ -837,6 +849,18 @@ const PORTFOLIO = {
             img: "assets/img/mak-deck-cover.jpg",
             light: false,
             note: "Opening slide of the presentation delivered to MAK leadership."
+          },
+          {
+            tab: "5-Competitor Matrix",
+            img: "assets/img/mak-competitors-en.png",
+            light: true,
+            note: "Threats and counter-positioning across Masdar, ITCO, Al Rashed, Madar, and Bin Yamani (Data Bridge sizing)."
+          },
+          {
+            tab: "SWOT & RFQ Portal",
+            img: "assets/img/mak-swot-rfq-en.png",
+            light: true,
+            note: "SWOT diagnosis paired with proposed B2B Portal (RFQ), Company Profile, CRM, and field photography upgrades."
           },
           {
             tab: "4-Platform Plan",
